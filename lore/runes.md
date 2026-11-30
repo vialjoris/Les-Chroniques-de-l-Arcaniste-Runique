@@ -1,5 +1,25 @@
 # Inventaire runique
 
+## Accessoires au chapitre 13 du II — DEC-240/243
+
+**Texte validé, synchronisation documentaire ; import/recette à attester.**
+Source `docs/conversation/30_11_2026_2.txt:6480`, validation 7025 ; décisions
+auteur 4115–4117 puis 5638 (« pas besoin de detaillé l’anneau »).
+
+| ID documentaire stable | Nature et provenance | État au 13 / vie 10 | Données et limites |
+|---|---|---|---|
+| `L2-V10-ACC001` | Anneau offert par Ray, accessoire déjà porté au 12 | Retiré mais **conservé en possession d’Hasol** | Pas détruit, rendu ni vendu ; l’attachement n’établit pas une provenance matérielle de la première vie |
+| `L2-V10-ACC002` | Anneau légué à Hasol par maître Orven lors de sa retraite, selon la mention finale validée | **Porté en remplacement** de `L2-V10-ACC001` | Identifiant documentaire choisi pour cet accessoire distinct, pas une rune ; caractéristiques absentes, aucun chiffre inventé |
+
+Ces deux accessoires n’occupent pas des emplacements runiques. Aucun affixe,
+rareté, étoile, amélioration, recalcul de statistiques, perte d’Aimant ou de
+contenu n’est déduit de ce remplacement. Aucune scène de don rétroactive ajoutée
+au 8. Aucun gain chiffré ni changement de rune individuelle établi pendant les
+ellipses ; promesse de fabriquer des runes pour la filleule ≠ don effectif.
+Porteuse et historique synchronisés dans `personnages.md` ;
+[manifeste de la suite](../docs/reception_suite_30_11_2026.md).
+Les mentions « aucun chapitre 13 ajouté » ci-dessous concernent le lot antérieur.
+
 ## Livre II — chapitres 8–12, intégration du 30 novembre 2026
 
 **CANON raconté, GO local d'intégration du plan [`../docs/plan_integration_conversation_30_11_2026.md`](../docs/plan_integration_conversation_30_11_2026.md).** Source unique de provenance : `docs/conversation/30_11_2026.txt` (ci-dessous, les numéros sont ses lignes, pas celles du manuscrit). Sélection : 8, 2967–4629 ; 9, 11424–13272 ; 10, 27211–30661 ; 11 V2, 36978–39918 ; 12, 41151–42655 avec XI remplacée par 42702–42750 et cadrage final 43228–43249. Les anciennes notices « aucun chapitre 8 », « à préparer » et « pas de validation actuelle du 5 » sont historiques ; tous les chapitres déjà commités et les nouveaux textes jusqu'au 12 sont validés selon la confirmation locale. Aucun chapitre 13 ajouté.

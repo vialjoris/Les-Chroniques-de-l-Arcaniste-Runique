@@ -1,4 +1,4 @@
-"""Contrats métier de l'import borné des douze chapitres du livre II."""
+"""Contrats métier de l'import borné des treize chapitres du livre II."""
 
 from collections import Counter
 from pathlib import Path
@@ -131,22 +131,23 @@ class ImportLivreIITests(unittest.TestCase):
         cls.windows = {window.attrs["data-window-id"]: window
                        for window in cls.document.windows}
 
-    def test_sommaire_ancres_et_douze_chapitres_structures(self):
+    def test_sommaire_ancres_et_treize_chapitres_structures(self):
         titles = re.findall(r"^## (Chapitre (\d+) — [^\n]+)$", self.source, re.M)
-        self.assertEqual([number for _, number in titles], list(map(str, range(1, 13))))
+        self.assertEqual([number for _, number in titles], list(map(str, range(1, 14))))
         links = re.findall(r"^(\d+)\. \[([^\n]+)\]\(#chapitre-(\d+)\)$", self.source, re.M)
         self.assertEqual(links, [(number, title, number) for title, number in titles])
         self.assertEqual(re.findall(r'<span id="chapitre-(\d+)"></span>', self.source),
-                         list(map(str, range(1, 13))))
+                         list(map(str, range(1, 14))))
         expected = {1: 9, 2: 12, 3: 18, 4: 12, 5: 13, 6: 13, 7: 16,
-                    8: 15, 9: 20, 10: 20, 11: 27, 12: 14}
+                    8: 15, 9: 20, 10: 20, 11: 27, 12: 14, 13: 18}
         for number, count in expected.items():
             sections = re.findall(r"^### ([IVX]+)\.", self.parts[number], re.M)
             self.assertEqual(len(sections), count)
             roman = ("I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII "
                      "XIX XX XXI XXII XXIII XXIV XXV XXVI XXVII").split()
             self.assertEqual(sections, roman[:count])
-        self.assertNotRegex(self.source, r"(?im)^#+\s*(?:\*\*)?Chapitre\s+13\b")
+        self.assertEqual(sum(expected.values()), 207)
+        self.assertNotRegex(self.source, r"(?im)^#+\s*(?:\*\*)?Chapitre\s+14\b")
 
     def test_chapitre_1_valide_reste_identique_a_la_reference_preexistante(self):
         self.assertEqual(hashlib.sha256(self.parts[1].encode()).hexdigest(),
@@ -196,7 +197,7 @@ class ImportLivreIITests(unittest.TestCase):
         self.assertEqual(dream.count("Hasol ouvrit brutalement les yeux."), 1)
         self.assertIn("Ce garçon ne pouvait être que le petit cousin", dream)
 
-    def test_secrets_vision_et_classe_iseria_absents_du_texte_et_alternatives_1_a_12(self):
+    def test_secrets_vision_et_classe_iseria_absents_du_texte_et_alternatives_de_tous_les_chapitres(self):
         for number, body in chapters(self.source).items():
             with self.subTest(chapitre=number):
                 document = Document(body)

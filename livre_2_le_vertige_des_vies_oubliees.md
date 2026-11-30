@@ -16,6 +16,7 @@
 10. [Chapitre 10 — La force d'un groupe](#chapitre-10)
 11. [Chapitre 11 — Le soleil et les ténèbres](#chapitre-11)
 12. [Chapitre 12 — Trente-huit lettres](#chapitre-12)
+13. [Chapitre 13 — La liberté retrouvée](#chapitre-13)
 
 ---
 
@@ -26270,13 +26271,13 @@ Hasol se tourna vers Ténébria.
 
 — En revanche, il va peut-être falloir te trouver un lit un peu plus grand !
 
-Ténébria contempla le berceau avant de laisser échapper un rire.
+Ténébria contempla le berceau avant d'esquisser un sourire amusé.
 
 — Effectivement.
 
 Armin observa ses deux filles.
 
-Leurs rires emplissaient une pièce dans laquelle, depuis de nombreuses années, il n'y avait plus eu de voix d'enfant.
+Le rire d'Hasol emplissait une pièce dans laquelle, depuis de nombreuses années, il n'y avait plus eu de voix d'enfant.
 
 Iseria se rapprocha de lui et lui saisit la main.
 
@@ -26376,7 +26377,7 @@ Ténébria secoua doucement la tête.
 
 — Eh bien ! Nous avons énormément de choses à nous raconter !
 
-Ténébria éclata de rire.
+Ténébria lui adressa un large sourire.
 
 Hasol s'allongea sur son lit.
 
@@ -26421,3 +26422,1363 @@ Rester auprès de sa famille.
 Elle ferma lentement les yeux.
 
 — Bonne nuit, petite sœur…
+
+---
+
+<span id="chapitre-13"></span>
+
+## Chapitre 13 — La liberté retrouvée
+
+*Dixième vie — Hasol, 34 ans — Ténébria, 38 ans.*
+
+### I. Où est passée grande sœur ?
+
+Le lendemain matin, Hasol ouvrit lentement les yeux.
+
+— Bonjour, grande sœur…
+
+Elle se tourna vers Ténébria, mais celle-ci n'était plus auprès d'elle.
+
+— Ténébria ?
+
+Hasol se redressa et observa la chambre.
+
+La peluche que sa sœur avait récupérée la veille était soigneusement déposée sur la table de chevet.
+
+Hasol se leva et descendit rejoindre ses parents.
+
+— Vous avez vu grande sœur ?
+
+— Elle n'est pas avec toi ? demanda Iseria.
+
+— Non, je pensais qu'elle vous avait rejoints.
+
+Armin se leva.
+
+— Elle est peut-être dans le jardin.
+
+Après avoir interrogé plusieurs domestiques et parcouru les différentes pièces de la demeure, ils durent se rendre à l'évidence.
+
+Ténébria avait quitté les lieux sans prévenir personne.
+
+— Vous pensez qu'elle est retournée au château ? demanda Hasol.
+
+Armin serra les poings.
+
+— Je vais aller la chercher !
+
+— Armin, attends ! intervint Iseria.
+
+— Mais enfin, nous venons à peine de retrouver notre fille !
+
+— Et nous avions convenu que nous trouverions une solution ensemble, lui rappela son épouse.
+
+Armin poussa un profond soupir.
+
+— Tu as raison…
+
+Hasol retourna dans sa chambre.
+
+Elle contempla la peluche que Ténébria avait laissée derrière elle.
+
+Elle repensa aux paroles que sa sœur avait prononcées la veille.
+
+*Je ne veux plus retourner au château…*
+
+— Mais pourquoi es-tu partie, grande sœur ?
+
+### II. Il a accepté… Enfin, presque
+
+Plusieurs heures s'écoulèrent avant qu'une domestique ne rejoigne la famille dans le salon.
+
+— Madame, votre mère vient d'arriver. Elle est accompagnée de votre fille aînée.
+
+Hasol se précipita vers l'entrée.
+
+— TÉNÉBRIA !
+
+Elle se jeta immédiatement dans les bras de sa sœur.
+
+— Mais où étais-tu passée ?! Tu nous as fait une peur bleue !
+
+— Je suis désolée, petite sœur.
+
+Iseria et Armin les rejoignirent rapidement.
+
+— Maman ? Que s'est-il passé ?
+
+Carmela poussa un profond soupir.
+
+— Eh bien… Ta fille aînée vient de saccager une partie du palais impérial.
+
+Un silence s'installa.
+
+— Elle a fait quoi ?! s'exclama Hasol.
+
+— Et elle était à deux doigts de tuer l'empereur lorsque je suis intervenue.
+
+Tous les regards se tournèrent vers Ténébria.
+
+Cette dernière détourna légèrement les yeux.
+
+— Heureusement, poursuivit Carmela, j'ai réussi à la raisonner. Nous en avons également profité pour récupérer ses affaires personnelles.
+
+Iseria observa les bagages que les domestiques déchargeaient.
+
+— Ses affaires personnelles ?
+
+— L'empereur a accepté qu'elle vive désormais auprès de vous.
+
+Carmela marqua une courte pause.
+
+— Enfin… Disons plutôt qu'il a été forcé d'accepter.
+
+Hasol écarquilla les yeux.
+
+— Ça veut dire que grande sœur va vivre ici ?!
+
+— Effectivement, ma chérie.
+
+Hasol se jeta une nouvelle fois dans les bras de Ténébria.
+
+— C'est génial !
+
+Armin esquissa un immense sourire.
+
+Iseria, en revanche, conservait une expression particulièrement sérieuse.
+
+— Venez, nous devons discuter.
+
+### III. Ce que Carmela ignorait
+
+Toute la famille s'installa dans le salon principal.
+
+Iseria contempla longuement sa fille aînée.
+
+— Ténébria, j'aimerais que tu nous expliques ce qui t'a poussée à agir de cette manière.
+
+La Mage astrale demeura silencieuse quelques instants.
+
+— Vous n'avez aucune idée de ce que j'ai vécu là-bas.
+
+Carmela fronça les sourcils.
+
+— Que veux-tu dire, ma chérie ?
+
+— Depuis mon enfance, chacun de mes déplacements était surveillé. Je ne pouvais choisir ni mes activités ni les personnes que je fréquentais. Même aujourd'hui, je devais obtenir une autorisation pour me rendre à la bibliothèque.
+
+Elle serra les poings.
+
+— Et lorsque je désobéissais, j'étais punie.
+
+Iseria se remémora leur conversation de la veille.
+
+— De quelle manière, ma chérie ?
+
+Ténébria se frotta instinctivement les poignets.
+
+— Il me faisait enfermer dans une pièce entièrement plongée dans l'obscurité, pieds et mains enchaînés.
+
+Le visage d'Iseria pâlit.
+
+— Quoi… ?
+
+Carmela contempla sa petite-fille avec effroi.
+
+— Une pièce obscure ? Je n'ai jamais entendu parler de cela !
+
+— Il ne souhaitait certainement pas que tu sois au courant.
+
+— Mais pourquoi ne m'en as-tu jamais parlé ?
+
+Ténébria releva les yeux.
+
+— Parce que j'avais peur des conséquences.
+
+Carmela demeura sans voix.
+
+— Durant toutes ces années, j'ai cru que cet homme était mon père. Je pensais que je devais lui obéir, quelles que soient ses exigences.
+
+La voix de Ténébria devint progressivement plus tremblante.
+
+— Et hier, j'ai découvert que mes véritables parents m'aimaient… Que j'avais une petite sœur… Que j'aurais pu avoir une vie complètement différente !
+
+Elle serra les poings.
+
+— Tout ça à cause d'une prophétie ! Comment vouliez-vous que je reste calme après avoir découvert tout cela ?!
+
+Armin tremblait de colère.
+
+Iseria, quant à elle, ne parvenait plus à retenir ses larmes.
+
+— Dans chacune de mes lettres… Je te disais que j'espérais que tu étais heureuse…
+
+Ténébria baissa les yeux.
+
+— Je sais, maman.
+
+— Si seulement j'avais su…
+
+Iseria éclata en sanglots.
+
+Ténébria se leva et rejoignit sa mère.
+
+— Tu n'y es pour rien.
+
+Iseria la prit immédiatement dans ses bras.
+
+Carmela demeurait profondément bouleversée.
+
+— Je n'aurais jamais imaginé que mon propre fils puisse te faire subir de telles choses…
+
+Armin se leva brusquement.
+
+— Cet homme…
+
+Iseria lui saisit la main.
+
+— Chéri, souviens-toi de notre conversation d'hier.
+
+Armin ferma les yeux et inspira profondément.
+
+Il contempla ses deux filles.
+
+Puis il se rassit auprès d'elles.
+
+— Tu as raison… Ma place est ici, auprès de ma famille.
+
+Iseria lui adressa un sourire.
+
+Cette fois, elle n'avait eu besoin d'utiliser aucune compétence.
+
+Hasol rejoignit Ténébria.
+
+— Grande sœur, promets-moi une chose.
+
+— Laquelle ?
+
+— La prochaine fois que tu as un problème, viens nous en parler. Tu n'as plus besoin de tout affronter toute seule.
+
+Ténébria contempla successivement les membres de sa famille.
+
+— C'est promis.
+
+Carmela se leva.
+
+— Je vais avoir une très longue discussion avec mon fils. Il y a visiblement beaucoup de choses qu'il a omis de me raconter.
+
+### IV. Une nouvelle demeure
+
+Hasol accompagna Ténébria dans l'aile principale de la demeure.
+
+— Tu pourrais prendre cette chambre ! Elle est juste à côté de la mienne !
+
+Ténébria observa les lieux.
+
+La pièce était spacieuse et disposait de grandes fenêtres donnant sur le jardin.
+
+— Elle me plaît beaucoup.
+
+— On pourrait installer une grande bibliothèque contre ce mur !
+
+— Une très grande bibliothèque, dans ce cas.
+
+— Évidemment !
+
+Iseria les rejoignit.
+
+— Si quelque chose ne te convient pas, nous pourrons le changer, ma chérie.
+
+— Merci, maman. Pour le moment, cela me convient parfaitement.
+
+Lorsque les domestiques eurent apporté ses affaires, Ténébria entreprit de les ranger avec l'aide de sa sœur.
+
+Hasol retourna quelques instants dans sa propre chambre avant de revenir avec la peluche que Ténébria avait laissée sur la table de chevet.
+
+— Tu as oublié quelqu'un !
+
+Ténébria récupéra délicatement la peluche.
+
+— Merci, petite sœur.
+
+Elle la déposa sur son nouveau lit.
+
+Iseria contempla la scène depuis l'entrée de la chambre.
+
+Trente-huit ans plus tôt, elle rêvait de pouvoir élever sa première fille auprès d'elle.
+
+Elle ne pourrait jamais retrouver toutes ces années perdues.
+
+Mais désormais, elle pourrait en partager de nouvelles.
+
+### V. Une liberté encore inconnue
+
+Au cours des jours suivants, Ténébria découvrit progressivement le quotidien de la famille Shun.
+
+Elle partageait les repas de ses parents, discutait longuement avec son père et passait régulièrement du temps dans l'atelier d'Hasol.
+
+Un matin, elle rejoignit sa mère dans le salon.
+
+— Maman ?
+
+— Oui, ma chérie ?
+
+— Est-ce que je pourrais me rendre à la bibliothèque aujourd'hui ?
+
+— Bien sûr.
+
+Ténébria acquiesça, mais demeura immobile.
+
+Iseria releva les yeux.
+
+— Il y a autre chose ?
+
+— Non… Je voulais simplement avoir ton autorisation.
+
+Iseria posa son ouvrage, légèrement surprise.
+
+— Mais enfin, Ténébria, ma chérie, tu n'as pas besoin de mon autorisation pour te rendre à la bibliothèque. Tu es une adulte, non ?
+
+— Oui… Mais au palais, je devais toujours obtenir une autorisation avant de sortir.
+
+Le sourire d'Iseria s'effaça légèrement.
+
+— Tu as trente-huit ans, ma chérie. Tu es libre de faire ce que tu souhaites. Préviens-nous simplement de tes absences pour que nous ne nous inquiétions pas.
+
+Ténébria esquissa un sourire.
+
+— Dans ce cas, je vais me rendre à la bibliothèque. Je rentrerai probablement pour le dîner.
+
+— Bonne lecture, ma chérie !
+
+En quittant la demeure, Ténébria aperçut Hasol qui revenait de son atelier.
+
+— Tu vas quelque part, grande sœur ?
+
+— À la bibliothèque.
+
+— Tu veux que je t'accompagne ?
+
+— Pas aujourd'hui. J'ai quelques recherches à effectuer.
+
+— D'accord ! À ce soir !
+
+Hasol poursuivit son chemin.
+
+Ténébria franchit les portes de la demeure familiale.
+
+Aucun chasseur ne l'attendait pour l'accompagner.
+
+Elle n'avait aucun compte à rendre concernant les ouvrages qu'elle souhaitait consulter, les personnes auxquelles elle désirait parler ou les endroits où elle comptait se rendre.
+
+Elle pouvait même changer d'avis en cours de route.
+
+Ces choses paraissaient certainement insignifiantes aux yeux de la plupart des gens.
+
+Mais pour Ténébria, elles représentaient une liberté qu'elle n'avait jamais connue.
+
+### VI. Le prix de la désobéissance
+
+Quelques jours plus tard, Yoon arriva à la demeure Shun, le visage marqué par la fatigue.
+
+— Hasol… J'ai besoin de ton aide.
+
+— Qu'est-ce qui t'arrive ?
+
+— C'est mon frère…
+
+Hasol perdit immédiatement son sourire.
+
+— Il lui est arrivé quelque chose ?
+
+— L'empereur le tient pour responsable du départ de Ténébria. Il l'accuse d'avoir manqué à son devoir.
+
+— Mais grande sœur a désormais l'autorisation de vivre ici !
+
+— Cela ne change rien aux accusations portées contre lui. Il est actuellement en attente de son procès.
+
+Des larmes montèrent aux yeux de Yoon.
+
+— Hasol… Il est dans un état pitoyable. Il est même incapable de combattre…
+
+— Mais qu'est-ce qu'ils lui ont fait ?!
+
+Yoon baissa les yeux.
+
+— L'empereur l'a torturé.
+
+Ténébria, qui se trouvait à proximité, avait entendu l'intégralité de leur conversation.
+
+— À cause de moi… ?
+
+Yoon se tourna vers elle.
+
+— L'empereur estime que mon frère aurait dû empêcher ton départ.
+
+Ténébria demeura silencieuse.
+
+Elle se remémora les nombreuses occasions durant lesquelles Zio avait tenté de la dissuader de quitter le palais.
+
+Elle avait toujours pensé qu'il cherchait simplement à satisfaire l'empereur.
+
+— Est-ce que nous pouvons lui rendre visite ? demanda Hasol.
+
+— Je vais essayer d'obtenir une autorisation.
+
+— Je viendrai également, déclara Ténébria.
+
+Hasol se tourna vers sa sœur.
+
+— J'ai besoin de lui parler, ajouta la Mage astrale.
+
+### VII. Deux prisonniers de la même autorité
+
+Lorsque Hasol et Ténébria furent autorisées à rendre visite à Zio, elles eurent toutes les deux beaucoup de mal à dissimuler leur effroi.
+
+— ZIO !
+
+Hasol se précipita vers lui.
+
+Le Gardien tenta de lui adresser un sourire.
+
+— Ne fais pas cette tête, Hasol…
+
+— Mais regarde dans quel état tu es !
+
+Ténébria demeura légèrement en retrait.
+
+Zio remarqua finalement sa présence.
+
+— Ténébria…
+
+— Pourquoi ne m'as-tu jamais dit que tu risquais de subir de telles punitions ?
+
+Zio poussa un profond soupir.
+
+— Je n'avais pas le choix, Ténébria. Tout comme toi.
+
+La Mage astrale demeura silencieuse.
+
+— Yoon m'a raconté ce que tu avais découvert au sujet de ta famille, poursuivit-il. Je tenais à ce que tu saches que j'ignorais absolument tout de cette histoire.
+
+— Tu ignorais que l'empereur n'était pas mon père ?
+
+— Oui. Je ne savais rien non plus des punitions qu'il t'infligeait.
+
+Ténébria baissa les yeux.
+
+— J'ai toujours pensé que tu n'étais qu'un espion chargé de surveiller mes faits et gestes.
+
+— Je comprends pourquoi tu pensais cela. Mais crois-moi, si j'avais pu choisir, ma vie aurait été bien différente.
+
+Zio marqua une courte pause.
+
+— Chaque fois que je souhaitais passer du temps auprès de ma sœur, on me rappelait que mon devoir était de rester auprès de toi.
+
+Ténébria releva lentement les yeux.
+
+— C'est pour cette raison que tu étais toujours aussi distant avec moi ?
+
+— J'aurais simplement aimé pouvoir accompagner Yoon. Combattre à ses côtés, participer à sa progression et être présent lorsqu'elle avait besoin de moi.
+
+Il contempla Ténébria.
+
+— Pendant que je combattais à tes côtés, je savais que ma sœur risquait sa vie dans d'autres portails. Et je ne pouvais rien y faire.
+
+La Mage astrale repensa aux nombreuses années durant lesquelles elle avait combattu avec lui.
+
+Elle se souvenait de son manque d'enthousiasme, de ses réponses parfois froides et des rares conversations qu'ils avaient partagées en dehors des raids.
+
+Elle avait toujours interprété son comportement comme du mépris.
+
+Elle en comprenait désormais la véritable raison.
+
+Sans le savoir, elle avait été l'obstacle qui l'empêchait de vivre auprès de sa propre sœur.
+
+Elle comprenait d'autant mieux sa frustration maintenant qu'elle avait elle-même retrouvé Hasol.
+
+— Finalement… Nous étions tous les deux prisonniers de ses décisions.
+
+Zio acquiesça.
+
+— Effectivement.
+
+Ténébria s'approcha du Gardien.
+
+— Je suis désolée de t'avoir mal jugé durant toutes ces années.
+
+— Tu n'as pas à t'excuser. Tu n'étais pas plus responsable de cette situation que moi.
+
+Hasol essuya ses larmes avant de reprendre la parole.
+
+— Bon ! Il est hors de question que je laisse l'empereur te condamner !
+
+Ténébria acquiesça.
+
+— Je suis du même avis. Il ne sera pas puni pour une décision que j'ai prise.
+
+Hasol se tourna vers sa sœur.
+
+— On va aller voir mamie !
+
+— Excellente idée.
+
+Avant de quitter la pièce, Ténébria se tourna une dernière fois vers Zio.
+
+— Lorsque tu seras rétabli, j'aimerais que nous combattions de nouveau ensemble.
+
+Zio parut surpris.
+
+— Seulement si tu en as envie, bien entendu, ajouta-t-elle. Et cette fois, nos petites sœurs pourront nous accompagner.
+
+Le Gardien esquissa un sourire.
+
+— Dans ces conditions, ce serait avec plaisir.
+
+Ténébria lui rendit son sourire.
+
+Pour la première fois, ils envisageaient de combattre ensemble sans que personne ne le leur impose.
+
+### VIII. L'intervention de Carmela
+
+Les deux sœurs se rendirent auprès de leur grand-mère.
+
+Hasol lui raconta ce qu'elles venaient de découvrir.
+
+Carmela les écouta attentivement sans les interrompre.
+
+— Il est donc en attente d'un procès…
+
+— Oui ! répondit Hasol. Mais il n'a rien fait de mal !
+
+Ténébria prit la parole.
+
+— C'est moi qui ai décidé de quitter le palais. Zio n'était même pas au courant de mes intentions.
+
+Carmela contempla sa petite-fille.
+
+— Tu souhaites témoigner en sa faveur ?
+
+— S'il le faut.
+
+— Très bien.
+
+Hasol se rapprocha de sa grand-mère.
+
+— Tu peux l'aider, mamie ?
+
+Carmela poussa un profond soupir.
+
+— Je vais me renseigner sur les accusations qui ont été retenues contre lui.
+
+— Merci !
+
+Ténébria demeurait particulièrement sérieuse.
+
+— Grand-mère, je refuse que quelqu'un d'autre soit puni pour mes décisions.
+
+Carmela lui saisit délicatement la main.
+
+— Je comprends, ma chérie. Mais laisse-moi m'occuper de cette affaire. Une nouvelle confrontation avec l'empereur ne ferait qu'aggraver la situation de Zio.
+
+Ténébria acquiesça à contrecœur.
+
+Depuis ses retrouvailles avec sa véritable famille, elle avait découvert une succession de vérités qu'on lui avait dissimulées.
+
+Elle n'était visiblement pas la seule dont l'empereur avait sacrifié le bonheur au profit de ses ambitions.
+
+### IX. Des retrouvailles à la bibliothèque
+
+Au cours des semaines suivantes, Ténébria poursuivit ses visites à la bibliothèque.
+
+Un après-midi, alors qu'elle recherchait plusieurs ouvrages consacrés aux anciennes familles de chasseurs, elle aperçut un visage familier.
+
+— Ray ?
+
+Le Mage releva les yeux.
+
+— Ténébria ? Je ne pensais pas te croiser ici.
+
+— Je viens régulièrement à la bibliothèque. Et toi ?
+
+— J'effectue quelques recherches sur les anciennes lignées.
+
+Ténébria observa les ouvrages disposés devant lui.
+
+— Je connais celui-ci. En revanche, les informations contenues dans son troisième volume sont bien plus détaillées.
+
+— Il existe un troisième volume ?
+
+— Bien sûr ! Attends, je vais te le chercher.
+
+Quelques instants plus tard, Ténébria revint avec l'ouvrage en question.
+
+Ray parcourut rapidement les premières pages.
+
+— Effectivement… C'est exactement ce que je recherchais.
+
+— Ravie d'avoir pu t'aider.
+
+Ray observa les ouvrages que Ténébria avait elle-même sélectionnés.
+
+— Tu t'intéresses également à l'histoire des premières familles de chasseurs ?
+
+— Entre autres. Je m'intéresse à énormément de sujets.
+
+— Il semblerait que nous ayons plusieurs centres d'intérêt en commun.
+
+Ténébria esquissa un sourire.
+
+— C'est ce que j'avais cru comprendre lors de notre dernier raid.
+
+— Yoon semblait d'ailleurs particulièrement désespérée de nous entendre parler de caractéristiques. Elle m'a presque interdit d'aborder le sujet depuis.
+
+— Vraiment ?
+
+— Je crois qu'elle a peur que Hasol et moi finissions par remplacer toutes nos conversations par des tableaux de caractéristiques.
+
+Ténébria éclata de rire.
+
+Elle parut elle-même surprise par sa réaction.
+
+Ray lui adressa un sourire.
+
+— Enfin, maintenant que nous sommes trois, je crains que sa situation ne s'améliore pas.
+
+Ténébria sourit de nouveau avant de prendre place auprès de lui.
+
+Leur conversation se poursuivit durant plusieurs heures.
+
+Ils abordèrent l'histoire des chasseurs, l'apparition des premières runes et les nombreuses interrogations qui entouraient encore l'origine de certaines compétences.
+
+Ray fut particulièrement impressionné par la quantité d'informations que Ténébria était capable de restituer de mémoire.
+
+De son côté, la Mage astrale appréciait la manière dont le mage analysait les différentes informations dont ils disposaient.
+
+Lorsqu'ils remarquèrent l'heure, la journée touchait déjà à sa fin.
+
+— Tu comptes revenir demain ? demanda Ténébria.
+
+— C'était effectivement mon intention.
+
+— Dans ce cas, nous pourrons poursuivre notre conversation.
+
+— Avec plaisir.
+
+### X. Aujourd'hui, j'ai rigolé
+
+Ce soir-là, en rentrant à la demeure familiale, Ténébria rejoignit sa petite sœur dans son atelier.
+
+— Hasol ?
+
+— Oui, grande sœur ?
+
+— Tu sais… Aujourd'hui, j'ai rigolé.
+
+Hasol releva les yeux de ses runes.
+
+— Ah bon ?
+
+— Oui. Et en rentrant, j'ai essayé de me souvenir de la dernière fois où cela m'était arrivé…
+
+Ténébria marqua une courte pause.
+
+— Mais je n'en ai aucun souvenir.
+
+Hasol posa la rune qu'elle tenait entre ses mains.
+
+— Tu veux dire que tu n'avais jamais éclaté de rire auparavant ?
+
+— Pas que je m'en souvienne. C'est étrange, n'est-ce pas ? À trente-huit ans…
+
+Hasol se leva et prit tendrement sa sœur dans ses bras.
+
+— Alors, j'espère que tu rigoleras encore plein de fois, grande sœur !
+
+Ténébria esquissa un sourire.
+
+— Je l'espère aussi, petite sœur.
+
+— Mais qu'est-ce qui t'a fait rire ?
+
+— Une conversation que j'ai eue à la bibliothèque.
+
+— Tu as rencontré quelqu'un ?
+
+— Oui. Quelqu'un avec qui je partage beaucoup de centres d'intérêt.
+
+— C'est génial !
+
+Ténébria sourit avant de souhaiter une bonne soirée à sa sœur.
+
+En regagnant sa chambre, elle repensa à sa journée.
+
+Elle avait déjà envie de retourner à la bibliothèque le lendemain.
+
+Au fil des jours, ses rencontres avec Ray devinrent de plus en plus fréquentes.
+
+Il leur arrivait également de quitter la bibliothèque pour poursuivre leurs conversations autour d'un repas.
+
+Ténébria appréciait particulièrement ces moments.
+
+Elle découvrait progressivement une autre facette de l'homme qu'elle avait rencontré durant le raid.
+
+Elle pouvait exprimer librement ses opinions, le contredire et plaisanter avec lui.
+
+Et surtout, elle avait elle-même choisi de le fréquenter.
+
+### XI. Les deux princesses
+
+Quelques semaines plus tard, alors qu'ils quittaient la bibliothèque, Ténébria proposa à Ray de l'accompagner.
+
+— Ça te dirait de venir prendre le thé chez moi ?
+
+— Avec plaisir.
+
+— J'aimerais également te présenter ma famille.
+
+Ray parut légèrement surpris.
+
+— Ta famille ?
+
+— Oui. Il s'est passé énormément de choses depuis notre dernier raid.
+
+Ténébria lui adressa un sourire.
+
+— Je t'expliquerai.
+
+Lorsqu'ils arrivèrent à la demeure Shun, Hasol était installée dans le salon en compagnie de Yoon.
+
+— Hasol ! Je suis rentrée !
+
+— Grande sœur !
+
+— Regarde avec qui je suis !
+
+Hasol se leva avant d'apercevoir l'homme qui accompagnait Ténébria.
+
+— Ray ?!
+
+— Hasol ?!
+
+Ray observa successivement les deux femmes.
+
+— Attends… Grande sœur ?
+
+Yoon, qui assistait à la scène, éclata de rire.
+
+— Décidément, les deux princesses ont les mêmes goûts !
+
+— YOON ! s'exclama Hasol.
+
+Ténébria contempla sa petite sœur avec amusement.
+
+— Je crois que nous avons quelques explications à lui donner.
+
+— Depuis quand vous vous fréquentez ? demanda Hasol.
+
+— Quelques semaines. Nous nous retrouvons régulièrement à la bibliothèque.
+
+Hasol écarquilla les yeux.
+
+— Attends… C'est Ray qui t'avait fait rire l'autre jour ?!
+
+— Effectivement.
+
+— Et tu ne m'en as jamais parlé ?!
+
+— Je ne pensais pas avoir besoin de te faire un rapport sur chacune de mes rencontres, petite sœur.
+
+— Ce n'est pas ce que je voulais dire !
+
+Yoon éclata une nouvelle fois de rire.
+
+Ray semblait toujours aussi perplexe.
+
+— Quelqu'un pourrait m'expliquer ce qui se passe ?
+
+Hasol saisit le bras de Ténébria.
+
+— Figure-toi que nous sommes véritablement sœurs !
+
+— Vous êtes sœurs ?
+
+— Oui ! Ténébria est la première fille de mes parents !
+
+Ray contempla longuement les deux Astrales.
+
+Il se remémora leur précédent raid, durant lequel les deux femmes portaient des tenues identiques.
+
+— Cela explique beaucoup de choses…
+
+— N'est-ce pas ?!
+
+Hasol lui raconta alors les circonstances de leurs retrouvailles et lui expliqua que Ténébria vivait désormais auprès de leurs parents.
+
+— Je comprends mieux pourquoi tu parlais régulièrement de ta petite sœur, déclara Ray en se tournant vers Ténébria.
+
+— Et moi, je comprends pourquoi tu semblais si impressionné par les connaissances de cette fameuse artisane runique dont tu me parlais.
+
+Hasol afficha un immense sourire.
+
+— C'est génial ! Ça veut dire qu'on pourra passer encore plus de temps tous ensemble !
+
+Yoon se rapprocha discrètement de son amie.
+
+— Je crois surtout que ta grande sœur apprécie particulièrement Ray.
+
+— Yoon, arrête !
+
+— Je n'ai pourtant rien dit de mal…
+
+Hasol observa sa sœur qui avait déjà repris sa conversation avec Ray.
+
+Elle ne l'avait encore jamais vue aussi à l'aise auprès d'un homme extérieur à leur famille.
+
+Elle repensa à leur conversation dans son atelier.
+
+*Tu sais… Aujourd'hui, j'ai rigolé.*
+
+Un sourire apparut sur son visage.
+
+Elle était heureuse que Ray ait pu offrir à sa sœur un moment de bonheur dont elle avait été privée durant tant d'années.
+
+### XII. Combattre par choix
+
+Au cours des semaines suivantes, Hasol et Ténébria consacrèrent une partie de leur temps à préparer leurs prochaines expéditions.
+
+Elles avaient déjà pu constater l'efficacité de leur complémentarité lors de leur précédent raid.
+
+Hasol souhaitait désormais exploiter pleinement les possibilités que leur offrait Croissance Astrea astrale.
+
+Elle avait également accepté de retirer l'anneau qu'elle portait depuis tant d'années, le remplaçant par celui que maître Orven lui avait légué lors de son départ à la retraite. Elle conserva néanmoins précieusement son ancien anneau.
+
+Ray participa à plusieurs des préparatifs des deux Astrales.
+
+Le Mage semblait particulièrement intéressé par les nouvelles possibilités offertes par leur coopération.
+
+— Il va falloir qu'on organise régulièrement des raids ensemble, expliqua Hasol.
+
+— Effectivement, répondit Ténébria. Mes compteurs ne progresseront pas si je combats en ton absence.
+
+— Et avec ta compétence de vol de vie, je pourrai continuer à combattre bien plus longtemps !
+
+Ténébria esquissa un sourire.
+
+— À condition que tu n'en profites pas pour prendre des risques inutiles.
+
+— Mais non !
+
+— Hasol…
+
+— Bon… Je ferai attention.
+
+Ray observa les deux sœurs avec amusement.
+
+— Il faudra tout de même prendre en considération les situations dans lesquelles Hasol ne pourra pas infliger de dégâts à ses adversaires.
+
+— C'est justement ce à quoi je réfléchissais, répondit Ténébria.
+
+Les deux chasseurs reprirent leurs échanges.
+
+Hasol profita de ces discussions pour constater à quel point Ténébria et Ray s'entendaient bien.
+
+Il leur arrivait de poursuivre leurs conversations alors même qu'elle avait quitté son atelier.
+
+Un soir, Hasol retrouva sa sœur dans le salon.
+
+— Tu t'entends vraiment bien avec Ray, grande sœur !
+
+— Effectivement. C'est quelqu'un de particulièrement intéressant.
+
+Hasol lui adressa un sourire malicieux.
+
+— Intéressant, hein ?
+
+Ténébria releva les yeux de son ouvrage.
+
+— Ne commence pas à faire comme Yoon !
+
+Hasol éclata de rire.
+
+— Je n'ai encore rien dit !
+
+— Mais je vois parfaitement où tu veux en venir.
+
+Ténébria secoua doucement la tête avant de reprendre sa lecture.
+
+Hasol s'installa auprès d'elle.
+
+— Tu sais, je suis vraiment heureuse que tu aies rencontré quelqu'un avec qui tu peux partager ta passion pour les livres.
+
+Ténébria releva de nouveau les yeux.
+
+— Merci, petite sœur.
+
+— Et quand Zio sera rétabli, on pourra peut-être enfin organiser un raid tous ensemble.
+
+Ténébria referma son ouvrage.
+
+— J'aimerais beaucoup.
+
+Elle repensa à la promesse qu'elle avait faite au Gardien.
+
+Cette fois, ils pourraient combattre aux côtés de leurs petites sœurs respectives.
+
+Du moins, elle l'espérait.
+
+### XIII. Une nouvelle vie
+
+Plusieurs mois s'écoulèrent.
+
+Un matin, Hasol reçut un message de Steve lui annonçant que Yoon venait de donner naissance à leur enfant.
+
+— GRANDE SŒUR !
+
+Ténébria releva brusquement les yeux de son ouvrage.
+
+— Qu'est-ce qui se passe ?
+
+— JE SUIS MARRAINE !
+
+— Yoon a accouché ?
+
+— Oui ! C'est une petite fille !
+
+Ténébria sourit.
+
+— Toutes mes félicitations, petite sœur.
+
+— Tu viens avec moi ?!
+
+— Laisse-moi au moins le temps de me préparer !
+
+Lorsqu'elles arrivèrent, Steve les accueillit avec un immense sourire.
+
+Yoon était installée confortablement, sa fille endormie dans ses bras.
+
+— Alors, marraine ? Tu viens faire connaissance avec ta filleule ?
+
+Hasol s'approcha, les yeux brillants.
+
+— Elle est tellement mignonne…
+
+— Tu veux la prendre ?
+
+— Je peux ?
+
+— Évidemment !
+
+Yoon lui confia délicatement sa fille.
+
+Hasol contempla longuement le nourrisson.
+
+Une étrange émotion l'envahit.
+
+Sans comprendre pourquoi, elle sentit une larme couler sur sa joue.
+
+— Hasol ? demanda Yoon.
+
+— Ce n'est rien… Je suis tellement heureuse pour toi.
+
+Ténébria observa sa petite sœur en silence.
+
+Hasol caressa délicatement la joue du nourrisson.
+
+— Je te promets que je serai la meilleure marraine du monde.
+
+— Je n'en ai jamais douté, répondit Yoon.
+
+Hasol releva les yeux.
+
+— Et je vais te fabriquer les meilleures runes du monde !
+
+Yoon éclata de rire.
+
+— Laisse-lui au moins le temps d'avoir seize ans !
+
+— Ça me laisse justement le temps de lui préparer un équipement exceptionnel !
+
+Ténébria ne put s'empêcher de rire.
+
+— Pauvre enfant…
+
+Steve contempla sa fille avec un sourire.
+
+Yoon observa ensuite Hasol.
+
+— J'aurais tellement aimé que mon frère puisse être là…
+
+Le sourire d'Hasol disparut légèrement.
+
+— Ne t'inquiète pas, Yoon. Mamie fait tout son possible pour l'aider.
+
+— Je sais…
+
+Yoon contempla sa fille.
+
+— J'espère simplement qu'il pourra bientôt faire sa connaissance.
+
+Hasol lui adressa un sourire rassurant.
+
+— Bien sûr qu'il pourra !
+
+Elle baissa les yeux vers le nourrisson.
+
+— Tu as un oncle formidable, tu sais ?
+
+### XIV. Pas cette fois
+
+Quelques semaines plus tard, Hasol se réveilla brusquement, le cœur battant.
+
+— Non… Pas elle…
+
+Elle venait de faire un nouveau cauchemar.
+
+Elle avait aperçu Yoon, effondrée, tenant dans ses bras le corps sans vie de sa fille.
+
+Steve tentait désespérément de la réconforter.
+
+Hasol porta ses mains à son visage.
+
+Elle pouvait encore entendre les sanglots de son amie.
+
+— Non… Ça ne se produira pas…
+
+Elle ferma les yeux et tenta de se remémorer les différents éléments de son cauchemar.
+
+Elle se souvenait notamment de la date à laquelle le drame devait se produire.
+
+Cette date approchait.
+
+Hasol se rendit dans la chambre de sa sœur.
+
+Elle frappa doucement à la porte.
+
+— Grande sœur ? Tu dors ?
+
+Quelques instants plus tard, Ténébria lui ouvrit.
+
+— Hasol ? Qu'est-ce qui se passe ?
+
+La jeune femme avait les yeux remplis de larmes.
+
+— J'ai encore fait un cauchemar…
+
+Ténébria l'invita immédiatement à entrer.
+
+Hasol lui raconta ce qu'elle venait de voir.
+
+— Je ne veux pas que ma filleule meure…
+
+Ténébria lui saisit délicatement la main.
+
+— Est-ce que tu as pu déterminer les circonstances de sa mort ?
+
+— Non… Mais je connais la date.
+
+— Dans ce cas, nous avons encore le temps d'agir.
+
+Hasol releva les yeux.
+
+— Tu crois qu'on peut empêcher ça ?
+
+— Nous avons déjà vu certaines de nos visions se réaliser. Rien ne nous oblige à rester spectatrices.
+
+Hasol essuya ses larmes.
+
+— Tu as raison.
+
+Elle serra la main de sa sœur.
+
+— Cette fois, je ne laisserai pas ça se produire.
+
+### XV. Fais-moi confiance
+
+Le jour concerné par son cauchemar, Hasol se rendit auprès de Yoon.
+
+Après avoir passé un moment avec sa filleule, elle aborda finalement la raison de sa visite.
+
+— Yoon, j'aimerais te demander quelque chose.
+
+— Je t'écoute.
+
+— Cette nuit, est-ce que tu pourrais rester éveillée auprès de ta fille ?
+
+Yoon la regarda avec étonnement.
+
+— Toute la nuit ?
+
+— Oui.
+
+— Mais pourquoi ?
+
+Hasol hésita.
+
+— Je ne peux pas vraiment te l'expliquer… Mais s'il te plaît, fais-moi confiance.
+
+Yoon remarqua l'expression particulièrement sérieuse de son amie.
+
+— Hasol, tu commences à m'inquiéter.
+
+— Promets-moi simplement que tu veilleras sur elle cette nuit. Même si elle semble aller parfaitement bien.
+
+— Tu penses qu'il pourrait lui arriver quelque chose ?
+
+Hasol baissa les yeux.
+
+— J'ai peur que ce soit le cas…
+
+Yoon observa longuement son amie.
+
+Elle connaissait Hasol depuis suffisamment longtemps pour savoir qu'elle ne lui aurait jamais adressé une telle demande sans raison.
+
+— Très bien. Je te le promets.
+
+— Merci…
+
+Hasol serra son amie dans ses bras.
+
+— Merci de me faire confiance.
+
+Avant de quitter les lieux, Hasol contempla une dernière fois sa filleule.
+
+Elle espérait de tout son cœur que son cauchemar ne se réaliserait pas.
+
+De retour à la demeure familiale, elle rejoignit Ténébria.
+
+— Elle m'a promis de rester éveillée cette nuit.
+
+— C'est une bonne chose.
+
+— J'espère que ça suffira…
+
+Ténébria posa une main sur son épaule.
+
+— Tu as fait ce que tu pouvais, petite sœur.
+
+Hasol acquiesça.
+
+Elle eut néanmoins beaucoup de difficultés à trouver le sommeil cette nuit-là.
+
+### XVI. Un bouquet de fleurs
+
+Le lendemain matin, Hasol travaillait dans son atelier lorsqu'une domestique vint l'informer de l'arrivée de Yoon.
+
+Elle la rejoignit rapidement à l'entrée de la demeure.
+
+— Yoon ? Tout va bien ?
+
+Yoon tenait un magnifique bouquet de fleurs entre ses mains.
+
+Sans prononcer le moindre mot, elle le tendit à Hasol avant de la prendre dans ses bras.
+
+— Merci… Merci infiniment, Hasol…
+
+— Qu'est-ce qui s'est passé ?
+
+Des larmes coulèrent sur les joues de Yoon.
+
+— Cette nuit, j'ai suivi tes recommandations. Je suis restée éveillée auprès de ma fille.
+
+Hasol retint son souffle.
+
+— À un moment de la nuit, je me suis rendu compte qu'elle ne respirait plus correctement. J'ai dû intervenir et appeler Steve pour obtenir de l'aide.
+
+Yoon essuya ses larmes.
+
+— Nous avons réussi à obtenir rapidement l'aide dont elle avait besoin. Elle va bien maintenant. Mais si j'avais dormi…
+
+Sa voix se brisa.
+
+— Je n'ose même pas imaginer ce qui aurait pu arriver.
+
+Hasol sentit un immense soulagement l'envahir.
+
+— Elle est en vie…
+
+— Oui. Grâce à toi.
+
+Hasol contempla le bouquet de fleurs.
+
+Elle avait réussi.
+
+Cette fois, son cauchemar ne s'était pas réalisé.
+
+Yoon se rapprocha alors de son amie. Après s'être assurée que personne ne pouvait les entendre, elle lui demanda en chuchotant :
+
+— Hasol… Comment tu as su ?
+
+Le sourire d'Hasol disparut progressivement.
+
+Elle détourna les yeux, visiblement mal à l'aise.
+
+— Eh bien… Je…
+
+Yoon attendit patiemment sa réponse.
+
+Hasol contempla quelques instants le bouquet qu'elle tenait entre ses mains.
+
+— Rentre… On va en parler.
+
+— Parler de quoi ?
+
+Hasol et Yoon se retournèrent.
+
+Ténébria venait de les rejoindre.
+
+### XVII. De mystérieux cauchemars
+
+Les trois femmes s'installèrent dans le salon.
+
+Ténébria remarqua immédiatement le bouquet de fleurs que tenait sa petite sœur.
+
+— Il s'est passé quelque chose cette nuit ?
+
+Hasol acquiesça.
+
+— Ma filleule est en vie.
+
+Ténébria poussa un soupir de soulagement.
+
+— Quelle merveilleuse nouvelle !
+
+Yoon observa successivement les deux Astrales.
+
+— Attendez… Tu étais également au courant ?
+
+Ténébria se tourna vers Hasol.
+
+Cette dernière acquiesça lentement.
+
+— Grande sœur, je crois qu'on peut lui en parler.
+
+Hasol posa le bouquet sur la table.
+
+— Yoon, depuis de nombreuses années, il m'arrive de faire d'étranges cauchemars.
+
+— Des cauchemars ?
+
+— Oui. Et parfois, certains événements que j'ai vus dans mes rêves se produisent réellement.
+
+Yoon fronça légèrement les sourcils.
+
+— Tu avais donc rêvé de ce qui allait arriver à ma fille ?
+
+Hasol baissa les yeux.
+
+— Oui…
+
+— Et dans ton cauchemar…
+
+— Elle n'avait pas survécu.
+
+Yoon porta une main à sa bouche.
+
+Ténébria reprit la parole.
+
+— Il m'arrive également de faire des cauchemars similaires.
+
+Yoon écarquilla les yeux.
+
+— Toutes les deux ?!
+
+— Effectivement.
+
+— C'est lié à vos classes ?
+
+— Nous l'ignorons, répondit Ténébria.
+
+Hasol contempla ses mains.
+
+— Le problème, c'est que nos cauchemars ne sont pas toujours suffisamment précis. Il nous est parfois difficile de comprendre ce que nous avons vu ou de déterminer quand cela pourrait se produire.
+
+— C'est terrifiant… murmura Yoon.
+
+— Oui, reconnut Hasol.
+
+Elle releva les yeux vers son amie.
+
+— Mais cette fois, j'ai réussi à empêcher ce que j'avais vu.
+
+Yoon lui saisit les mains.
+
+— Et si tu fais un nouveau cauchemar concernant ma famille, promets-moi de m'en parler.
+
+— Je te le promets.
+
+Yoon prit une nouvelle fois Hasol dans ses bras.
+
+— Merci de m'avoir fait confiance.
+
+Hasol esquissa un sourire.
+
+— C'est plutôt à moi de te remercier.
+
+### XVIII. Des nouvelles inquiétantes
+
+Après leur discussion, Hasol profita de la présence de Yoon pour prendre des nouvelles de son frère.
+
+— Au fait, Yoon, comment va Zio ? Tu as des nouvelles concernant son procès ?
+
+Yoon baissa la tête.
+
+— Ça s'annonce mal…
+
+— Comment ça ?
+
+— Les membres de son ancienne équipe témoignent contre lui.
+
+Ténébria releva brusquement les yeux.
+
+— Son ancienne équipe ?
+
+— Oui. Ils affirment qu'il a manqué à ses obligations envers la famille impériale.
+
+— Mais enfin ! s'exclama Hasol. Il a passé des années à remplir ses obligations !
+
+— Je sais, Hasol… Mais leurs témoignages ne jouent pas en sa faveur.
+
+Ténébria serra les poings.
+
+— Ils savent pourtant parfaitement que Zio n'était pas responsable de mes décisions. Ils ont combattu à nos côtés durant des années !
+
+Yoon poussa un profond soupir.
+
+— J'ai peur de ce qui pourrait lui arriver…
+
+Hasol lui saisit la main.
+
+— On ne va pas l'abandonner, Yoon.
+
+Ténébria acquiesça.
+
+— Je vais témoigner en sa faveur.
+
+— Tu crois que cela suffira ? demanda Yoon.
+
+— Je suis tout de même la principale concernée dans cette affaire. Je compte bien leur expliquer ce qui s'est réellement passé.
+
+Ténébria se leva.
+
+— Je vais également demander à grand-mère où en sont ses démarches. Il est hors de question que Zio soit condamné pour m'avoir laissé retrouver ma famille.
+
+Yoon esquissa un léger sourire.
+
+— Merci, Ténébria.
+
+— Tu n'as pas à me remercier. Ton frère a déjà suffisamment souffert de cette situation.
+
+Hasol contempla le bouquet de fleurs posé sur la table.
+
+Quelques instants auparavant, elle était heureuse d'avoir réussi à empêcher la réalisation de son cauchemar.
+
+Elle avait sauvé sa filleule.
+
+Désormais, elle souhaitait également venir en aide à Zio.
+
+— Ne t'inquiète pas, Yoon. Nous trouverons une solution.
+
+Yoon serra délicatement la main de son amie.
+
+— Je l'espère, Hasol… Je l'espère vraiment.

@@ -1,5 +1,38 @@
 # Le Vertige des vies oubliées — Plan du livre II en seize chapitres
 
+## Suite prioritaire — chapitre 13 validé, DEC-240–245
+
+**État documentaire ; import et recette à attester séparément.** Dernière version
+`docs/conversation/30_11_2026_2.txt:5656–7010`, **18 sections**, « La liberté
+retrouvée », validation auteur **7025**. Import local autorisé, pas rédaction
+du 14, commit/push ou publication. Cible attendue : 13 chapitres / 207 sections /
+199 fenêtres / 398 SVG. [Manifeste](docs/reception_suite_30_11_2026.md).
+
+- **13, vie 10 sans retour :** départ Hasol 34 / Ténébria 38, installation après
+  saccage du palais, sévices révélés à Carmela, visite à Zio torturé ; liberté
+  adulte, retrouvailles avec Ray à la bibliothèque, premier rire et confidence,
+  scène des deux princesses. Anneau Ray retiré/conservé, anneau Orven porté ;
+  projets de raids seulement. Naissance de la fille de Yoon et Steve, cauchemar,
+  avertissement, sauvetage, fleurs, confidence des deux sœurs ; témoins contre Zio.
+- **DEC-245 local :** Ray Mage de feu Commun, trois libellés du 13 à corriger ;
+  trois rires concernés de Ténébria au 12 deviennent sourire/amusement pour
+  préserver le premier éclat au 13. Pas autre révision.
+- **14 futur, aucun texte complet :** auteur 2523/2610 : coupable, sanction en
+  délibération ; abandon de Yoon et de sa fille par Steve, affectation forcée
+  dans une autre ville ; Carmela évite la mort, pas la perpétuité ; sanglots
+  Yoon/Hasol puis DONG. Placement préparatoire : fin de vie 10, 12 DONG + 10 DING,
+  remplaçant sa séparation forcée de Ténébria comme drame. Pas rédaction autorisée.
+- **Vie 11 / 15 :** mort de Zio, Yoon survivante et funérailles conservées,
+  faute de décision auteur remplaçante ; redéfinition proposée par ChatGPT seule.
+  Fin du II préservée, pas nouvelle grille chiffrée de sauvegardes.
+- **Divination :** détails absents du 13 final ; placement ouvert, pas reprise
+  de l’ancienne section 1167–1207. Les réserves ci-dessous les annonçant au 13
+  et les états « aucun texte du 13 » décrivent la préparation précédente.
+
+Croissance exige même groupe, pas même raid seulement. Deux Astrales font
+50 points et deux membres ; ajouter Ray dépasserait 50, minimum donjon trois
+maintenu : modalités ouvertes, aucun groupe permanent ou gain déduit.
+
 ## Référence active — réception du 30 novembre 2026, chapitres 8–12
 
 **Livraison locale achevée : douze chapitres intégrés, 189 sections, 199 fenêtres /
@@ -73,9 +106,9 @@ import encore à réaliser. Aucun chapitre 13, commit ou push.
 - Rêves d’enlèvement de Ténébria, de l’aile secrète et du retrait de Zio du raid ; découverte de deux carnets et **38 lettres**. Hasol reconnaît sa sœur dès la première lettre ; elle lui laisse les trente-sept autres.
 - **Croissance Astrea astrale s’active à cette reconnaissance**, notification simultanée à Ténébria ; propres compteurs, bénéfice lorsque même groupe, pas droit d’entrée en duo au donjon.
 - Réunion avec les parents ; **Emprise mentale demandée/acceptée par Armin**, restrictions levées par Iseria aux retrouvailles. Apprentissage des faits, levée des restrictions et souvenirs retrouvés ne sont pas synonymes. La haine du Griffon persistait sans explication consciente ; nom harmonisé en **Griffon d'Argent** selon DEC-239, sans seconde guilde créée.
-- Les raisons impériales sont abordées via la divination dans XI corrigée ; **son explication détaillée reste réservée au 13**. Les sanglots privés/retrouvailles validés remplacent l’interdit absolu « Ténébria de marbre pendant tout le II », sans supprimer sa future scène avec Ray au III.
+- Les raisons impériales sont abordées via la divination dans XI corrigée ; **explication détaillée absente du 13 final, placement ouvert (DEC-240)**. Les sanglots privés/retrouvailles validés remplacent l’interdit absolu « Ténébria de marbre pendant tout le II », sans supprimer sa future scène avec Ray au III. DEC-245 autorise la retouche des trois rires concernés du 12 en sourire/amusement pour conserver le premier éclat au 13.
 
-### Réserves futures : aucun texte du 13, pas nouvelle grille globale 14–16
+### Réserves du lot 8–12 — historiques pour le 13 après DEC-240–245
 
 - Matériaux 42754–42998 et 43097–43215 : futur seulement. Disparition/retour avec Carmela, révélation des sévices, installation chez les Shun ; Carmela ignorait les maltraitances. Zio torturé, incapable de combattre, en attente de procès ; Yoon avertit Hasol. Issue du procès et découpage précis ouverts.
 - III : carnet collectif Hasol/Ténébria/Samia ; souvenirs complémentaires, mémoire exacte sans interprétation infaillible (342, 5095–5187). Révélations d’âme, Héritage, filiations et fins déjà consignées restent réservées au III.

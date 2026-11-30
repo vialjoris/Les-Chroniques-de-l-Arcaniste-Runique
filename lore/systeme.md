@@ -1,5 +1,31 @@
 # Système LitRPG — Règles runiques
 
+## Suite du 30 novembre — limites du chapitre 13, DEC-240–245
+
+Texte validé `docs/conversation/30_11_2026_2.txt:5656–7010` (validation 7025),
+import/recette à attester séparément. **Aucune nouvelle règle ni fenêtre chiffrée.**
+Ray reste Mage de feu Commun selon l’arbitrage local « Mage », pas changement
+en Stratège. Les projets de raids et la coopération des Astrales ne modifient
+ni les points, ni le minimum de trois en donjon, ni les conditions de Croissance.
+Le vol de vie était déjà expérimenté au 11 : aucune nouvelle acquisition.
+
+**Précision QA de réalisation (source 6474–6488) :** projets de **raids**, aucun
+gain ni entrée en donjon. Croissance Astrea exige le **même groupe**, pas seulement
+le même raid. Deux Astrales = 50 points/2 membres ; ajouter Ray dépasse 50 et le
+minimum donjon de trois membres reste applicable. Modalités concrètes ouvertes,
+aucun groupe permanent déduit. La promesse de runes aux seize ans de la filleule
+(6620–6626) est un dialogue, pas une condition système d’équipement.
+
+Yoon apprend les cauchemars des deux sœurs, pas le nom/mécanisme de Vision.
+Leur origine reste ignorée ; aucun transfert de ce savoir à Steve, Ray ou Zio
+n’est déduit de la confidence 6874–6934.
+Un drame évité ne crée pas de loi universelle de prédiction ou de comptage.
+Aucun compteur Vision, pouvoir médical, souvenir conscient du I, gain chiffré
+pendant les ellipses ou statistique d’anneau déduit. Le remplacement des deux
+accessoires est suivi dans `runes.md`, pas comme un changement d’emplacement.
+Les détails de divination absents du 13 final restent à placer ; aucun ajout
+de classe d’Iseria au II. Voir la [réception](../docs/reception_suite_30_11_2026.md).
+
 ## Règles actives — réception du 30 novembre 2026 et arbitrages locaux
 
 **CANON reçu, GO d’intégration locale des chapitres 8–12 ; pas attestation d’import ni de tests achevés.** Les chapitres déjà commités sont tous validés par confirmation locale, anciennes réserves de lecture comprises. Sources : `docs/conversation/30_11_2026.txt`, [manifeste des textes et décisions](../docs/plan_integration_conversation_30_11_2026.md) ; registre `decisions.md`, entrées du 30 novembre par sujet. Les anciennes sections ci-dessous restent historiques **sur les seuls champs remplacés**, pas permission de changer d’autres mécaniques, de rédiger le 13 ou de publier.

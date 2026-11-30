@@ -1,5 +1,11 @@
 # Audit de transmission — préparation du livre II
 
+**Renvoi de reprise DEC-240–245 :** cet audit conserve sa provenance historique.
+Pour le chapitre 13 du II désormais transmis et validé, consulter la
+[réception de la suite du 30 novembre](reception_suite_30_11_2026.md) : version
+finale 5656–7010 de `conversation/30_11_2026_2.txt`, validation 7025, import local
+autorisé, recette distincte. Aucun 14 complet ni rédaction nouvelle, commit/push.
+
 **Chapitre 1 désormais reçu et validé — DEC-153/154 :** voir [la note d’intégration](integration_livre_2_chapitre_1.md). Aucun chapitre suivant autorisé ; les anciennes notices d’absence de texte décrivent la réception antérieure.
 
 **Dernier complément — DEC-150 à DEC-152 :** voir la section 4 de [l’audit du 24 novembre](integration_mobile_2026_11_24.md) : Révélations de Samia/Yoon au chapitre 2, écart d’âge préservé et maîtrise de la lame d’Hasol constatée par Elric. Préparation uniquement, aucun chapitre autorisé.

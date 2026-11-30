@@ -11,6 +11,7 @@ from lecture_support import (Document, compact, digest, historical_book_ii,
 from test_import_livre_ii import chapters
 from test_bulles_fenetres import rune_row_record
 from test_import_livre_ii import rune_record
+from import_chapitre13_support import before_chapter13_import
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -36,6 +37,7 @@ GRIFFON_EDITS = tuple((old, old.replace("Griffon ardent", "Griffon d'Argent"))
 
 def before_griffon_harmonization(source):
     """Inverser seulement trois paragraphes uniques du 12, puis vérifier tous les octets."""
+    source = before_chapter13_import(source)
     body = chapters(source)[12]
     for before, after in GRIFFON_EDITS:
         if body.count(after) != 1 or source.count(after) != 1:
@@ -107,7 +109,7 @@ class Import30NovembreTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.source = SOURCE.read_bytes().decode("utf-8")
-        cls.parts = chapters(cls.source)
+        cls.parts = chapters(before_chapter13_import(cls.source))
         cls.archive = ARCHIVE.read_bytes().decode("utf-8")
         cls.lines = cls.archive.splitlines(keepends=True)
 
@@ -147,7 +149,7 @@ class Import30NovembreTests(unittest.TestCase):
         for before, after in GRIFFON_EDITS:
             self.assertEqual(restored.count(before), 1)
             restored = restored.replace(before, after, 1)
-        self.assertEqual(restored, self.source)
+        self.assertEqual(restored, before_chapter13_import(self.source))
 
     def test_dec239_refuse_retour_ancien_nom_deplacement_doublon_et_autre_prose(self):
         before, after = GRIFFON_EDITS[0]
@@ -156,7 +158,8 @@ class Import30NovembreTests(unittest.TestCase):
             self.source.replace(after, "", 1).replace("## Chapitre 1 —", after + "\n\n## Chapitre 1 —", 1),
             self.source.replace(after, after + "\n\n" + after, 1),
             self.source.replace(after, after.replace("brève accalmie", "longue accalmie"), 1),
-            self.source + "\nAjout non autorisé.\n",
+            self.source.replace('\n---\n\n<span id="chapitre-13"></span>',
+                                '\nAjout non autorisé.\n\n---\n\n<span id="chapitre-13"></span>', 1),
         )
         for index, mutation in enumerate(mutations):
             with self.subTest(mutation=index), self.assertRaises(ValueError):
@@ -234,7 +237,7 @@ class Import30NovembreTests(unittest.TestCase):
             with self.subTest(chapitre=number):
                 self.assertNotRegex(self.parts[number],
                                     r"(?im)^\s*(?:#+\s*)?(?:\*\*)?(?:Notes avant validation|Illustration|Afficher|Passage corrigé)\b")
-        self.assertNotRegex(self.source, r"(?im)^#+\s*(?:\*\*)?Chapitre\s+13\b")
+        self.assertNotRegex(self.source, r"(?im)^#+\s*(?:\*\*)?Chapitre\s+14\b")
         for phrase in ("Zio avait été torturé", "Zio a été torturé"):
             self.assertNotIn(phrase, self.parts[12])
 
@@ -272,13 +275,14 @@ class Import30NovembreTests(unittest.TestCase):
         self.assertNotRegex(attempt, r"PV conservés\s+0 %|PV sacrifiés\s+100 %")
         self.assertRegex(attempt, r"(?i)(?:aucun|pas de|sans)[^.]{0,80}sacrifi|sacrifi[^.]{0,80}(?:pas|aucun)")
 
-    def test_baseline_historique_refuse_13_et_lien_ajoute_altere(self):
+    def test_baseline_historique_refuse_chapitre_duplique_14_et_lien_altere(self):
         for number in (8, 12):
             changed = self.source.replace(f"](#chapitre-{number})", "](#chapitre-99)", 1)
             with self.subTest(chapitre=number), self.assertRaises(ValueError):
                 historical_book_ii(changed)
-        with self.assertRaises(ValueError):
-            historical_book_ii(self.source + "\n## Chapitre 13 — Non autorisé\n")
+        for number in (13, 14):
+            with self.subTest(chapitre=number), self.assertRaises(ValueError):
+                historical_book_ii(self.source + f"\n## Chapitre {number} — Non autorisé\n")
 
     def test_fiches_10_11_completes_concordent_avec_le_ledger(self):
         lore = (ROOT / "lore/runes.md").read_text(encoding="utf-8")

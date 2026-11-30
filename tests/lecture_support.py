@@ -234,7 +234,7 @@ def before_approved_rune_corrections(source):
 
 
 def historical_book_ii(source):
-    """Isoler les 1–3 intacts ; seuls les liens des ajouts autorisés 4–12 sont retirés.
+    """Isoler les 1–3 intacts ; seuls les liens des ajouts autorisés 4–13 sont retirés.
 
     Longueur issue de livre-II-avant.md, identique à HEAD avant intégration.
     L'empreinte existante du journal de bulles reste la preuve, sans nouvelle baseline.
@@ -244,8 +244,8 @@ def historical_book_ii(source):
         return source
     prefix = source[:boundary.start()]
     numbers = [int(number) for number in re.findall(r'^## Chapitre (\d+) — ', source, re.M)]
-    if numbers not in (list(range(1, 8)), list(range(1, 13))):
-        raise ValueError("Extension II hors du lot autorisé 1–7 ou 1–12")
+    if numbers not in (list(range(1, 8)), list(range(1, 13)), list(range(1, 14))):
+        raise ValueError("Extension II hors des lots autorisés 1–7, 1–12 ou 1–13")
     for number in numbers[3:]:
         title = re.search(rf'^## (Chapitre {number} — [^\n]+)$', source, re.M)
         if title is None:

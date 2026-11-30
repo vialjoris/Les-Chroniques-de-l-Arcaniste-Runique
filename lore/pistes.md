@@ -1,5 +1,17 @@
 # Pistes éditoriales — propositions et questions à retrouver
 
+**Suite prioritaire DEC-240–245 :** 13 « La liberté retrouvée » reçu et validé
+(`30_11_2026_2.txt:5656–7010`, validation 7025), 18 sections, vie 10 sans retour ;
+import local autorisé, recette distincte. [Manifeste](../docs/reception_suite_30_11_2026.md).
+Ray reste Mage de feu Commun ; trois rires concernés de Ténébria au 12 à
+retoucher en sourire/amusement pour préserver le premier éclat du 13, selon
+arbitrages locaux. Procès futur précisé par l’auteur 2523/2610 : culpabilité,
+abandon, affectation forcée de Yoon, perpétuité malgré Carmela ; aucun 14 complet
+ni rédaction nouvelle. Pas suppression du drame de vie 11 sur proposition
+ChatGPT. Divination détaillée absente du 13 final, placement ouvert. Les mentions
+« aucun texte du 13 » et « procès ouvert » ci-dessous sont historiques sur ces
+champs ; les autres inconnues ne sont pas implicitement résolues.
+
 ## Priorité de lecture — réception du 30 novembre 2026
 
 Les rappels ci-dessous sont **historiques sur les champs remplacés**, pas un registre concurrent du canon. Consulter `../PLAN_LIVRE_II.md`, `chronologie.md`, `systeme.md` et les entrées de réception du 30 novembre dans `decisions.md` ; manifeste : `../docs/plan_integration_conversation_30_11_2026.md`. Chapitres 8–12 transmis et validés, intégration locale autorisée ; aucun achèvement d’import/tests certifié ici, aucun texte du 13 ou commit/push.

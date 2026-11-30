@@ -1,5 +1,40 @@
 # Les Chroniques de l’Arcaniste Runique — Guide des agents
 
+**Suite prioritaire — DEC-240–245 :** `docs/conversation/30_11_2026_2.txt` lu
+intégralement (7 046 lignes). Un seul nouveau chapitre : **13 « La liberté
+retrouvée », 5656–7010, 18 sections, validé 7025**. Import local autorisé par la
+nouvelle demande ; pas rédaction du 14, commit/push ou publication. Vie 10,
+départ Hasol 34 / Ténébria 38 ; aucun retour. **État documentaire, import et
+recette à attester séparément** : cible 13 chapitres / 207 sections / 199 fenêtres
+/ 398 SVG attendue, pas contrôlée par cette note. Manifeste :
+`docs/reception_suite_30_11_2026.md` ; clôture indépendante :
+`docs/controle_suite_30_11_2026.md`. Sauvegarde fournie :
+`/tmp/opencode/import-suite-30-11/avant.tar`. Les interdictions du 13 et bilans
+ci-dessous décrivent les lots précédents, pas la portée de ce nouveau GO.
+
+**Arbitrages locaux explicites DEC-245, hors archive :** réponse **« Mage »** :
+Ray reste **Mage de feu Commun**, remplacer les trois « Stratège runique » du
+13 (source 6224, 6282, 6484). Réponse **« Retoucher le chapitre 12 »** : trois
+rires concernés de Ténébria au 12 deviennent sourire/amusement ; conserver le
+premier éclat de rire et sa confidence du soir au 13. Aucun autre changement de
+prose, archives intactes ; application non attestée par cette note.
+
+**Continuité de la suite :** Ténébria adulte autonome, Ray déjà connu au raid,
+romance non officialisée ; Zio torturé et procès en attente au 13. Fille de Yoon
+et Steve née puis sauvée après avertissement d’Hasol ; Yoon apprend les cauchemars
+parfois prémonitoires **des deux sœurs**, origine ignorée, pas Vision ni savoir
+transmis à Steve/Ray/Zio par déduction. Anneau Ray `L2-V10-ACC001` retiré mais
+conservé ; Orven `L2-V10-ACC002` porté, accessoire distinct, aucune statistique
+inventée. Promesse de runes au bébé : dialogue, pas don/fabrication ni condition
+d’âge système. Projets de **raids** seulement, aucun gain ni entrée donjon ;
+Croissance exige même groupe, pas simplement même raid. Deux Astrales = 50 points
+/2 membres, ajouter Ray dépasse 50 ; minimum donjon 3 maintenu, modalités ouvertes,
+aucun groupe permanent déduit. Divination détaillée **absente du 13 final**,
+placement ouvert, pas réintroduction d’ancienne section. Futur 14 : sources
+auteur 2523/2610, culpabilité puis perpétuité de Zio, Carmela évitant la mort,
+abandon de Yoon et sa fille par Steve, affectation forcée, sanglots puis DONG.
+Pas de 14 complet reçu ni suppression du drame de vie 11 sur proposition ChatGPT.
+
 **Livraison locale du 30 novembre 2026 — DEC-215 à DEC-238 :** le livre II contient
 **douze chapitres validés et intégrés, 189 sections, 199 fenêtres / 398 SVG**.
 Les chapitres 8–12 sont importés selon le manifeste, XI du 12 corrigée ; aucun

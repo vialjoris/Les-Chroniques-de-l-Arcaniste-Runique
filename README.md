@@ -8,8 +8,15 @@ Projet de roman de fantasy LitRPG en **trilogie**. Les livres I et II sont prév
 
 ## Documents de référence
 
+**Suite locale du 30 novembre :** chapitre 13 « La liberté retrouvée » validé,
+import autorisé, **recette à attester séparément**. Cible attendue : 13 chapitres /
+207 sections / 199 fenêtres / 398 SVG ; le bilan 12/189 ci-dessous reste celui
+du lot précédent. Aucun 14 complet transmis ni rédaction nouvelle, commit/push
+ou publication autorisés. [Réception et manifeste](docs/reception_suite_30_11_2026.md),
+[contrôle de clôture distinct](docs/controle_suite_30_11_2026.md).
+
 - [`livre_1_l_ascension_d_une_legende_oubliee.md`](livre_1_l_ascension_d_une_legende_oubliee.md) : manuscrit unique du livre I, *L’Ascension d’une légende oubliée* ; chaque chapitre conserve son statut de validation propre.
-- [`livre_2_le_vertige_des_vies_oubliees.md`](livre_2_le_vertige_des_vies_oubliees.md) : manuscrit unique du livre II, *Le Vertige des vies oubliées* ; **douze chapitres validés et intégrés localement**, 189 sections et 199 fenêtres. L’auteur confirme aussi tous les chapitres déjà commités validés. Sélection et périmètre dans le [plan d’intégration](docs/plan_integration_conversation_30_11_2026.md) ; les anciennes notes des chapitres [1](docs/integration_livre_2_chapitre_1.md), [2](docs/integration_livre_2_chapitre_2.md) et [3](docs/integration_livre_2_chapitre_3.md) restent des historiques. Aucun chapitre 13 rédigé ni publication autorisés par cette réception.
+- [`livre_2_le_vertige_des_vies_oubliees.md`](livre_2_le_vertige_des_vies_oubliees.md) : manuscrit unique du livre II, *Le Vertige des vies oubliées*. Dernière suite reçue : chapitre 13 validé, selon l’état et les limites ci-dessus. Les [versions 8–12](docs/plan_integration_conversation_30_11_2026.md) et les anciennes notes des chapitres [1](docs/integration_livre_2_chapitre_1.md), [2](docs/integration_livre_2_chapitre_2.md) et [3](docs/integration_livre_2_chapitre_3.md) restent des historiques de leurs lots.
 - [`PLAN_DIRECTEUR.md`](PLAN_DIRECTEUR.md) : plan narratif, jalons validés et questions ouvertes.
 - [`PLAN_LIVRE_II.md`](PLAN_LIVRE_II.md) : plan validé en seize chapitres pour les vies 2–12, avec une courte conclusion en vie 13 ; paramètres de mise en scène encore à préparer.
 - [`docs/integration_livre_2.md`](docs/integration_livre_2.md) : audit de la nouvelle transmission mobile, décisions retenues et limites.

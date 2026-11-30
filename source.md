@@ -1,5 +1,22 @@
 # Sources et inspirations
 
+## Suite interne du 30 novembre 2026 — DEC-240–245
+
+[`docs/conversation/30_11_2026_2.txt`](docs/conversation/30_11_2026_2.txt),
+7 046 lignes lues intégralement ; pas inspiration externe. Chapitre 13 final
+**5656–7010**, 18 sections, validation auteur **7025** ;
+[manifeste, exclusions et décisions](docs/reception_suite_30_11_2026.md).
+Nouvelle demande : import local du texte transmis, aucune rédaction du 14 ni
+commit/push. Import et recette distincts, pas attestés par cette note.
+Arbitrages locaux **hors archive** : réponses « Mage » et « Retoucher le chapitre
+12 » ; Ray Mage de feu Commun, trois libellés du 13 à corriger ; trois rires
+concernés de Ténébria au 12 deviennent sourire/amusement pour préserver le
+premier éclat au 13. Archives intactes. Procès futur sourcé par **2523/2610**,
+pas chapitre complet ni suppression du drame de vie 11 sur proposition ChatGPT.
+Divination détaillée absente du 13 final, placement ouvert ; anneaux accessoires
+distincts, aucune statistique inventée. Les interdictions du 13 ci-dessous
+restent celles des réceptions antérieures, pas un refus du nouveau GO.
+
 ## Réception du 30 novembre 2026 — livre II et designs
 
 **Source interne, pas inspiration externe :** [conversation du 30 novembre](docs/conversation/30_11_2026.txt), 43 269 lignes à la réception, SHA-256 `4539c4aeaa586d6298aab1ad966c3a32a6f097e983104fc218c280fca41d826a`. La lecture exhaustive répartie, les versions composées retenues, les validations et les exclusions sont consignées dans le [plan d’intégration](docs/plan_integration_conversation_30_11_2026.md). L’auteur confirme localement la validation des chapitres déjà commités et autorise l’intégration locale des chapitres **8–12** validés dans cette conversation. **Cette réception et ce GO ne sont pas une attestation d’intégration achevée**, de synchronisation du lore ou de génération des dérivés. Aucun chapitre 13 ni commit/push autorisé. Les notices antérieures ci-dessous conservent leur valeur historique de provenance, pas celle d’un état courant concurrent.

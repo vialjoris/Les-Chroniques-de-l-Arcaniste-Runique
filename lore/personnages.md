@@ -1,5 +1,31 @@
 # Personnages — Continuité et historique par chapitre
 
+## Référence prioritaire — chapitre 13 du II reçu et validé, DEC-240–245
+
+**État documentaire, pas attestation d’import/recette.** Source
+`docs/conversation/30_11_2026_2.txt:5656–7010`, validation 7025 ;
+[manifeste et limites](../docs/reception_suite_30_11_2026.md). Vie 10 en cours,
+Hasol 34 / Ténébria 38 au départ, plusieurs mois écoulés sans gains chiffrés.
+Les mentions « 13 futur/non importé » du lot 8–12 ci-dessous décrivent ce lot.
+
+| Personnage | État raconté au 13 validé | Limites et savoirs |
+|---|---|---|
+| Hasol | Retire mais conserve l’anneau de Ray `L2-V10-ACC001` ; porte l’anneau d’Orven `L2-V10-ACC002`. Devient marraine de la fille de Yoon, rêve de sa mort et fait prévenir le drame ; reçoit les fleurs et confie ses cauchemars à Yoon | Accessoires distincts des runes, données dans `runes.md` ; aucun recalcul. Émotion inexpliquée devant le bébé, pas souvenir conscient du I. Aucun don de runes effectif, aucun retour temporel |
+| Ténébria | Vit chez les Shun après le saccage du palais et le retour avec Carmela ; sévices dévoilés. Autonomie d’adulte, réconciliation avec Zio ; rapprochement choisi avec Ray, premier éclat de rire et confidence à Hasol ; révèle ses cauchemars à Yoon | Ray déjà connu au raid ; romance non officialisée. DEC-245 autorise de remplacer les trois rires antérieurs concernés du 12 par sourire/amusement ; pas d’effacement général de ses émotions |
+| Ray | Retrouvailles et recherches à la bibliothèque avec Ténébria, rencontre de la famille, préparatifs de raids | **Mage de feu Commun**, cinq points, selon arbitrage local « Mage » ; trois libellés Stratège du 13 à corriger, aucune évolution racontée |
+| Yoon | Accouche d’une fille avec Steve Ardi ; suit l’avertissement d’Hasol, intervient la nuit et obtient de l’aide, enfant sauvée. Informe des témoignages contre Zio | Apprend les cauchemars prémonitoires des deux sœurs, pas le nom/mécanisme de Vision ; demande à être avertie de tout nouveau rêve concernant sa famille |
+| Fille de Yoon et Steve | Naît au 13, section XIII, Hasol marraine ; crise respiratoire rapportée et survie à la section XVI | Prénom, date et cause médicale inconnus ; aucun équipement reçu ; promesse de runes à seize ans = dialogue, pas condition système |
+| Zio | Torturé pour le départ de Ténébria, incapable de combattre, procès en attente pendant les mois du 13 ; visite des sœurs, réconciliation et souhait de combattre avec Yoon | Yoon lui a appris la découverte familiale ; ignorait filiation et punitions de Ténébria. Pas libéré, pas rétabli ni condamné au 13 |
+| Carmela | Découvre les sévices, ramène Ténébria et ses affaires ; entreprend les démarches pour Zio, prévient qu’une confrontation aggraverait son cas | Sa réussite limitée à éviter la mort relève du futur 14, pas du 13 |
+| Armin et Iseria | Accueillent leur fille ; Armin maîtrise sa colère sans nouvelle compétence mentale | Aucun nouveau dévoilement de classe d’Iseria ; les détails de divination ne sont pas ajoutés au 13 final, placement ouvert |
+
+**Futurs distincts, DEC-244 :** culpabilité de Zio puis peine en délibération,
+abandon de Yoon et de sa fille par Steve, affectation forcée dans une autre ville,
+perpétuité malgré l’intervention de Carmela ; sanglots Yoon/Hasol et retour prévu
+en fin de vie 10 au 14. Aucun 14 complet transmis ni rédaction autorisée.
+Le drame déjà établi de vie 11 (Zio mort, Yoon survivante, funérailles) n’est pas
+supprimé par une proposition de redéfinition de ChatGPT.
+
 ## Continuité prioritaire — chapitres 8–12 du II, lot du 30 novembre 2026
 
 **CANON raconté, DEC-215 à DEC-238.** GO local d'intégration et de synchronisation ; tous les textes déjà commités sont confirmés validés, de même que les chapitres retenus jusqu'au **12**. Les anciennes attentes actuelles concernant le 5 et les retouches Croissance du 1 sont levées, sans effacer leurs provenances historiques. Sélection et validations : [`../docs/plan_integration_conversation_30_11_2026.md`](../docs/plan_integration_conversation_30_11_2026.md). Source : `docs/conversation/30_11_2026.txt` ; chapitres 8, 2967–4629 ; 9, 11424–13272 ; 10, 27211–30661 ; 11 **V2**, 36978–39918 ; 12, 41151–42655, **XI remplacée par 42702–42750**, cadrage final 43228–43249. Les notices antérieures « à préparer », « aucun chapitre 8 », placements de morts et révélations à trente ans ne définissent plus l'état des 8–12. Le 13 demeure futur, non importé.

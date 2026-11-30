@@ -1,5 +1,30 @@
 # Chronologie
 
+## Suite active — chapitre 13 du II, DEC-240–245
+
+**CANON reçu et import local autorisé, recette distincte.** Dernière version
+`docs/conversation/30_11_2026_2.txt:5656–7010`, validée 7025 ;
+[manifeste](../docs/reception_suite_30_11_2026.md). Vie 10 continue après
+« Bonne nuit, petite sœur… », Hasol 34 / Ténébria 38 au départ.
+
+| Période / sections | Événements racontés | Limites |
+|---|---|---|
+| Lendemain, I–IV | Disparition de Ténébria, retour avec Carmela après saccage du palais ; révélation des sévices, installation chez les Shun | Pas nouvelle explication détaillée de divination ; placement de ces détails ouvert |
+| Jours suivants, V–VIII | Liberté quotidienne d’adulte ; Yoon annonce la torture de Zio ; visite et réconciliation, démarches de Carmela | Zio blessé, incapable de combattre, procès en attente |
+| Semaines, IX–XII | Retrouvailles Ray/Ténébria à la bibliothèque, premier éclat de rire et confidence du soir ; scène des deux princesses ; retrait conservatoire de l’anneau de Ray, port de celui d’Orven ; préparatifs de raids | Ray Mage de feu Commun ; trois rires concernés du 12 à retoucher en sourire/amusement selon DEC-245. Aucun raid nouveau raconté ni groupe permanent créé |
+| Plusieurs mois, XIII | Naissance de la fille de Yoon et Steve, Hasol marraine | Pas de date ni nouvel âge chiffré ; Zio absent et toujours détenu |
+| Quelques semaines après, XIV–XVIII | Cauchemar, avertissement, veille de Yoon, sauvetage de l’enfant ; fleurs, confidence des deux sœurs ; témoins contre Zio | Aucun retour au 13 ; aucune cause médicale ou rune donnée au bébé |
+
+**Futur 14 — auteur 2523/2610, DEC-244 :** premier jugement coupable, peine
+en délibération ; abandon par Steve et affectation forcée de Yoon dans une autre
+ville ; Carmela évite la mort mais pas la perpétuité. Sanglots de Yoon contre
+Hasol, qui pleure aussi, puis DONG ; placement de travail en fin de vie 10
+(12 DONG + 10 DING), pas chapitre complet ni rédaction autorisée.
+La séparation forcée de Ténébria est remplacée comme drame prévu de vie 10 ;
+le drame de vie 11 (mort de Zio, Yoon survivante et funérailles) reste conservé
+faute de décision auteur le remplaçant. Les propositions de nouvelle grille
+globale ne font pas canon. Les états 8–12 ci-dessous gardent leur provenance.
+
 ## Chronologie active — réception du 30 novembre 2026, chapitres 8–12 validés
 
 **CANON reçu ; GO d’intégration locale actuel.** Tous les chapitres déjà commités sont validés par l’auteur, y compris le 5 et les retouches commitées du 1. Les cinq nouveaux textes sont validés jusqu’au 12. Ce suivi décrit leur continuité reçue, **pas une preuve que leur import, inventaires, dérivés et tests sont achevés**. Manifeste : [`../docs/plan_integration_conversation_30_11_2026.md`](../docs/plan_integration_conversation_30_11_2026.md), source `docs/conversation/30_11_2026.txt`. Registre : `decisions.md`, entrées du 30 novembre par intitulé. Pas de chapitre 13, commit/push ou modification des archives.

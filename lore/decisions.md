@@ -2216,7 +2216,42 @@
 - **Application :** trois substitutions littérales dans la prose du chapitre 12 du II, hors fenêtres ; aucun autre changement narratif. Synchronisation de `../AGENTS.md`, `../PLAN_LIVRE_II.md`, `personnages.md`, `chronologie.md`, `pistes.md` et des notes de réception/intégration/contrôle concernées. Journal et périmètre : `../docs/harmonisation_griffon_argent.md`.
 - **Limites :** livre I, archives de conversation, visuels, fenêtres et dérivés préservés ; aucun nouveau fait, pouvoir, scène du 13, commit/push ou publication. Les résultats des tests de ce sous-lot restent à attester par le contrôle final de l’orchestrateur.
 
+## DEC-240 — Suite mobile : chapitre 13 validé, import local autorisé
+
+- **Statut : CANON reçu, import et recette à attester séparément.** `docs/conversation/30_11_2026_2.txt` lu intégralement, 7 046 lignes ; dernière version **5656–7010**, « La liberté retrouvée », 18 sections, validation auteur **7025 : « je valide »**. Vie 10, départ Hasol 34 / Ténébria 38, aucun retour ni DONG/DING. Nouvelle demande locale : import du texte transmis, pas rédaction du 14 ni commit/push.
+- **Manifeste, versions exclues et limites :** [`../docs/reception_suite_30_11_2026.md`](../docs/reception_suite_30_11_2026.md). Les anciennes interdictions du 13 décrivent les lots précédents. Aucun résultat de tests ou génération de cette suite attesté par la présente entrée.
+- **Divination :** détails absents du 13 final ; ancienne section 1167–1207 remplacée, ne pas la réintroduire. Placement détaillé **À DÉFINIR**, sans révélation anticipée de Vision ou de classe d’Iseria.
+
+## DEC-241 — Autonomie de Ténébria et rapprochement avec Ray
+
+- **Statut : CANON, demandes auteur et version finale validée DEC-240.** Adulte de 38 ans, pas infantilisation (989) ; rencontre autonome et deux princesses (1035), romance préparée au III (1124), correction de continuité (2115 : déjà rencontrés au raid), rire et confidence du soir (4055).
+- **Au 13 :** installation chez les Shun, liberté quotidienne, révélation des sévices à Carmela, réconciliation avec Zio sans reprise effective des combats. Retrouvailles avec Ray à la bibliothèque, échanges choisis et complicité ; aucune romance officialisée ni progression runique chiffrée. Premier éclat de rire conservé selon DEC-245.
+
+## DEC-242 — Naissance et sauvetage de la fille de Yoon, confidence des cauchemars
+
+- **Statut : CANON, auteur 2205, 2316, 2456 et validation finale 7025 de `30_11_2026_2.txt`.** Fille de Yoon et Steve Ardi ; Hasol marraine. Cauchemar de sa mort, avertissement à Yoon, veille nocturne, intervention et aide obtenue ; enfant sauvée. Bouquet, question chuchotée puis confidence des deux Astrales à Yoon. Anciens coéquipiers de Zio témoignent contre lui.
+- **Savoirs :** Yoon sait désormais que les deux sœurs ont des cauchemars parfois prémonitoires ; aucune explication de Vision, de ses charges ou de son mécanisme. Hasol émue sans mémoire conjugale ou maternelle consciente du I. Prénom, date et cause médicale **À DÉFINIR** ; promesse de runes au bébé ≠ fabrication/don effectifs.
+
+## DEC-243 — Deux accessoires d’Hasol au 13 : retrait conservatoire et anneau d’Orven
+
+- **Statut : CANON, auteur 4115–4117, absence de détail demandée 5638 ; mention finale 6480 validée 7025.** L’anneau offert par Ray **`L2-V10-ACC001`** est retiré mais conservé ; celui légué par maître Orven lors de sa retraite est porté.
+- **Identifiant documentaire distinct choisi : `L2-V10-ACC002`.** Accessoire, pas rune d’emplacement. Provenance héritée du texte validé, pas nouvelle scène de don à rédiger au 8. Aucune valeur, rareté, étoile, amélioration ou statistique effective déduite ; pas de perte d’Aimant ou de contenu inventée. Suivi couplé `personnages.md` / `runes.md`.
+
+## DEC-244 — Futur procès : culpabilité, abandon puis perpétuité
+
+- **Statut : CANON futur pour les événements, pas chapitre 14 rédigé.** Décisions auteur `30_11_2026_2.txt:2523,2610` : Zio coupable, sanction en délibération ; Steve abandonne Yoon et leur fille pour ne pas être associé à des traîtres ; Yoon doit remplacer Zio dans une garde rapprochée d’une autre ville ; Carmela évite la mort, pas la perpétuité. Yoon pleure contre Hasol qui pleure aussi, puis DONG.
+- **Placement de travail reçu :** 14, fin de vie 10, 12 DONG + 10 DING dans 2704–2754 ; dernière version du 13 laisse entièrement ces événements pour le 14 (7022). Pas de texte complet à importer ni autorisation de rédaction nouvelle. La phrase conversationnelle 2702 n’est pas utilisée comme validation auteur autonome.
+- **Limites :** remplace la séparation forcée de Ténébria comme drame prévu de vie 10 dans cette préparation ; **ne supprime pas la mort de Zio et les funérailles de vie 11**. Sa « redéfinition » est proposée par ChatGPT, sans nouvel événement auteur arbitré. Motivations des témoins, ville, dates et modalités judiciaires non fixées.
+
+## DEC-245 — Arbitrages locaux : Ray Mage et premier rire au 13
+
+- **Statut : CANON, autorisation explicite locale postérieure à la réception, hors archive mobile.** Réponses auteur à la question de continuité : **« Mage »** et **« Retoucher le chapitre 12 »**.
+- Ray reste **Mage de feu, rang Commun**, cinq points ; remplacer les trois désignations « Stratège runique » du 13 (source 6224, 6282, 6484), sans changement de classe raconté ni nouveau placement de son futur Stratège.
+- Transformer uniquement les trois rires concernés de Ténébria au 12 en sourire/amusement (repères du manuscrit avant import 26273, 26279, 26379), conserver le premier éclat de rire et sa confidence au 13. Archives inchangées ; anciennes formulations historiques remplacées sur ce champ seulement. Application au manuscrit par integration, **non attestée par cette consignation**.
+
 ## Questions de système toujours ouvertes
+
+**Priorité DEC-240–245 :** chapitre 13 validé, intégration locale autorisée ; procès futur précisé, mais pas de 14 complet. Divination détaillée absente du 13, placement ouvert. Aucun gain par ellipse ni statistique des anneaux à inventer. Anciennes limites du lot 8–12 ci-dessous historiques pour l’autorisation du 13.
 
 **Priorité DEC-215–239 :** import local 8–12 autorisé mais réalisation à attester séparément ; Samia Commune jusqu’au III, Dernier Rempart du 10 à 3 % conservés sans PV consommés en cas d’échec faute de Mana. Fragment onirique du I ciblé admis, rangs/équipements datés et PV %/DEF % des pièces validées ne créent pas de tables universelles. Nom Griffon d'Argent résolu par DEC-239 ; paramètres absents et procès futur restent réservés.
 
