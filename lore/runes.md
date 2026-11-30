@@ -1,5 +1,225 @@
 # Inventaire runique
 
+## Livre II — chapitres 8–12, intégration du 30 novembre 2026
+
+**CANON raconté, GO local d'intégration du plan [`../docs/plan_integration_conversation_30_11_2026.md`](../docs/plan_integration_conversation_30_11_2026.md).** Source unique de provenance : `docs/conversation/30_11_2026.txt` (ci-dessous, les numéros sont ses lignes, pas celles du manuscrit). Sélection : 8, 2967–4629 ; 9, 11424–13272 ; 10, 27211–30661 ; 11 V2, 36978–39918 ; 12, 41151–42655 avec XI remplacée par 42702–42750 et cadrage final 43228–43249. Les anciennes notices « aucun chapitre 8 », « à préparer » et « pas de validation actuelle du 5 » sont historiques ; tous les chapitres déjà commités et les nouveaux textes jusqu'au 12 sont validés selon la confirmation locale. Aucun chapitre 13 ajouté.
+
+### Identités et choix de présentation — DEC-179/180
+
+Décisions du lot : **DEC-222** Déchirure, **DEC-223** compagnons, **DEC-224** Hasol, **DEC-226** ventes, **DEC-229/230** Ténébria et ses sorts, **DEC-232/233** lettres/Emprise mentale ; les décisions sont enregistrées dans `decisions.md`, pas renumérotées ici. Contrôle local : **122 fiches comparées champ par champ aux passages retenus**, IDs uniques, nombres de secondaires compatibles avec les raretés choisies, agrégats et étoiles vérifiés ; les générations du manuscrit restent un contrôle distinct.
+
+- Convention existante `L2-V{vie}-{porteur}-Rnnn` conservée ; numérotation documentaire, **pas ordre d'acquisition**. Aucun ID des vies 1–5 n'est réaffecté. Dans les tableaux du 10, les repères locaux R001… recommencent pour chaque personnage et chaque état : les nouvelles pièces reçoivent donc des numéros distincts des anciennes. Les rares bleues restent rares pendant les améliorations.
+- **Raretés sourcées :** les six Énergie 4★ de Yoon sont légendaires orange (9025, 27736–27738) et ses deux Gardien 6★ rares bleues (9025) ; les cadeaux paternels d'Hasol, ici R033 et R039, restent rares bleus ; toutes les pièces de Ténébria sont légendaires orange (38184, validation 32886). **Samia avant optimisation — DEC-238, arbitrage local postérieur : « Trois légendaires, cinq épiques ».** La source auteur 9025 prescrivait les anciennes pièces 6★ violettes à +9/+12 ; l'arbitrage local conserve **épiques violettes `L2-V8-SAM-R001/002/004/005/007`**, et fixe **légendaires orange `L2-V8-SAM-R003/006/008`** pour préserver leurs quatre secondaires déjà présentes à +9. Il remplace le précédent choix délégué bleu des cinq pièces +12 ; **aucune valeur, étoile, amélioration ou identité changée**. **Choix délégués DEC-179 pour les seules raretés absentes :** les autres pièces des tableaux restent choisies rares bleues, notamment les huit nouvelles pièces de Samia après optimisation. Les tableaux ne donnent pas une rareté retrouvée dans l'archive lorsqu'elle est déléguée.
+- Les valeurs, étoiles, améliorations, principales et secondaires ci-dessous sont **transcrites**, non choisies. Aucun affixe CC/DCC ni PA/Mana % ajouté. **PV % et Défense % secondaires sont validés pour ces pièces précises** par les chapitres/fiches approuvés ; cela remplace la réserve ancienne pour ces seuls exemplaires, sans barème général, distribution native, probabilité ni règle d'arrondi inventés. L'ordre source des secondaires est conservé ; il n'établit pas l'ordre chronologique de leurs renforcements.
+- Les mentions isolées « 25 runes / 15 runes / 4 runes » du 10 ne sont pas interprétées comme un code de couleurs. Le bilan vérifiable reste **40 pièces 6★ et quatre 5★** pour Hasol ; les quatre 5★ sont R006/014/022/031. ATK = Attaque, DEF = Défense, VIT = Vitesse, PA = Puissance arcanique, PRÉ = Précision, RÉS = Résistance.
+
+### Journal matériel, vies 6–10
+
+| Chapitre / vie | Événement et suivi | Limites |
+|---|---|---|
+| 8 / vie 6, III–IV | Runes d'atelier examinées, commandes confiées à Hasol pendant la convalescence d'Orven, préparées puis rapportées | Lots non chiffrés ; pas transfert à son équipement, ni héritage de stock lors de la saisie |
+| 8 V / vie 6 | Acquisitions récentes examinées avec Samia ; `L2-V6-HAS-R001` identifie la pièce prise en main (3395–3413), encore en réserve | Ensemble, rareté/couleur, étoiles, amélioration, principale et secondaires/valeurs **À DÉFINIR** : projection annoncée mais non chiffrée. Pas de copie de vie 5, pas de fiche complète publiable inventée |
+| 8 X puis XIII/XV | Nouveau cercle en raid (4013–4031), autres cercles évoqués ensuite ; réserves préparées, améliorations pour futurs emplacements | Totaux avant/après et identité de la pièce équipée non exposés ; ne pas attribuer automatiquement le gain à `L2-V6-HAS-R001` ni fixer un bilan à 36/37 |
+| 8, tout le chapitre | Anneau `L2-V6-ACC001` porté malgré la rupture ; butins triés entre potentiel commercial/équipement et réserve d'Aura | Accessoire, pas rune ; aucun nouveau cadeau répété. Lots sacrificiels séparés des commandes et des runes portées |
+| 9 / vie 7, avant XIII | Améliorations personnelles et commandes ; réserve de butins 4–6★ depuis les violets, sélection par Œil ; Anneau `L2-V7-ACC001` conservé | Pas de stock final ou coût fictif ; aucune transformation ordinaire d'étoiles/rareté |
+| 9 XIII / vie 7 | **44 cercles/44 runes +15**, treize activations ; quatre nouvelles Déchirure préparées et équipées pour les quatre nouveaux cercles | Bilan antérieur 40 par le dialogue, pas acquisition simultanée de quarante-quatre pièces ; fiches de vie 8 non rétroprojetées |
+| 10 VI–IX / vie 8 | Équipements initiaux examinés : Hasol 44, Yoon 8, Ray 12, Samia 8 ; tableaux exhaustifs ci-dessous ; Anneau `L2-V8-ACC001` porté | Cadeaux paternels conservés, R033 et R039 ; aucun nouvel équipement runique de Zio montré |
+| 10 X / vie 8 | Butins 4–6★ sélectionnés, améliorés à +12 puis vendus à prix bas pour financer les compagnons ; premier lot vendu à la fin de la première journée de vente | Lots commerciaux non individualisés ; pas vente prouvée des anciens équipements des compagnons. Fonds restants connus sans montant |
+| 10 XII / vie 8 | Yoon reçoit/équipe `L2-V8-YOO-R009` à `016` ; Ray `L2-V8-RAY-R013` à `024` ; Samia `L2-V8-SAM-R009` à `016`, toutes +15 | Nouvelles pièces distinctes ; anciennes retirées, devenir ultérieur **À DÉFINIR** (ni stock définitif, ni vente/don/destruction affirmés). Hasol finance et améliore, sans s'approprier leurs anciennes runes |
+| 10 XVIII–XX | Aura consomme des pierres du lot sacrificiel, jusqu'au critique ; Infiltration 30 s, Siphon et combats | Aucun débit sur les IDs d'équipement, ni nombre final de sacrifices inventé |
+| 11 / vie 9, IX–XII | Hasol expose 44 cercles et sa fiche ; Ténébria expose 22/22 ; Hasol reconstitue les équipements optimisés de Yoon/Ray/Samia avec les informations du cauchemar (38444–38450) | Identités propres à la vie 9 ci-dessous ; reproduction de fiches n'est pas transport matériel depuis la vie 8 |
+| 11 XVI–XXVI | Sang astral est un **effet temporaire**, pas une rune reçue ; sacrifices d'Aura contre stellaire puis spectral | Les 22 pierres de Ténébria ne sont pas transmises à Hasol après sa mort ; devenir matériel **À DÉFINIR** |
+| 12 / vie 10, IV | Hasol ouvre par Main le bureau et examine un lot de **runes légendaires orange 4★ d'Iseria**, puis referme le tiroir (41479–41493) | Lot non chiffré ; ensembles, améliorations, principales et secondaires/valeurs **À DÉFINIR**. Aucun prélèvement, cadeau, sacrifice, équipement ou révélation de Savoir runique |
+| 12 V–VI / vie 10 | Croissance Astrea astrale reconnue chez les sœurs ; compteurs propres à Ténébria initialisés mais progression inactive hors groupe commun | **Compétence, pas rune matérielle** ; aucun cercle gagné, rétroactivité ou total d'équipement nouveau inventé. Pas de bilan 44/22 imposé après ce retour sans fiche réexposée |
+
+**Vie 7, fiches minimales d'identité :** `L2-V7-HAS-R001` à `008` Vol de vie ; `009` à `016` Arcanique ; `017` à `024` Vitesse ; `025/026` et `037/038` Énergie ; `027/028` et `039/040` Gardien ; `029` à `036` Fatal ; `041` à `044` Déchirure. Toutes équipées +15 au 9 XIII ; **rareté/couleur, étoiles et affixes individuels À DÉFINIR**. Les ranges sont une indexation de l'instantané raconté, sans attribuer les cadeaux paternels aux lignes 033/039 de cette vie par analogie. Composition : 8/8/8/8/4/4/4, treize activations (deux de chacun des six premiers types hors Déchirure, une Déchirure), pas de troisième Fatal.
+
+### Chapitre 10 — Yoon avant optimisation
+
+Propriétaire Yoon, huit pièces équipées au VI ; six Énergie de l'Académie, deux Gardien de provenance non précisée. Source des valeurs : 27585–27685.
+
+| ID | Ensemble | Rareté/couleur | Étoiles | Amélioration | Principale | Secondaires présentes, ordre source | Source |
+|---|---|---|---:|---|---|---|---|
+| `L2-V8-YOO-R001` | Énergie | légendaire (orange) | 4★ | +9 | PV +840 | Défense +58 ; Vitesse +8 ; Mana +60 ; Résistance +12 % | 27593 |
+| `L2-V8-YOO-R002` | Énergie | légendaire (orange) | 4★ | +9 | PV +840 | Défense +72 ; Vitesse +8 ; Mana +60 ; Résistance +10 % | 27605 |
+| `L2-V8-YOO-R003` | Énergie | légendaire (orange) | 4★ | +6 | PV +620 | Défense +46 ; Vitesse +6 ; Mana +40 ; Résistance +8 % | 27617 |
+| `L2-V8-YOO-R004` | Énergie | légendaire (orange) | 4★ | +9 | PV +840 | Défense +64 ; Vitesse +6 ; Mana +80 ; Résistance +9 % | 27629 |
+| `L2-V8-YOO-R005` | Énergie | légendaire (orange) | 4★ | +6 | PV +620 | Défense +52 ; Vitesse +8 ; Mana +40 ; Résistance +7 % | 27641 |
+| `L2-V8-YOO-R006` | Énergie | légendaire (orange) | 4★ | +9 | PV +840 | Défense +60 ; Vitesse +8 ; Mana +60 ; Résistance +11 % | 27653 |
+| `L2-V8-YOO-R007` | Gardien | rare (bleue) | 6★ | +9 | PV +1 280 | Défense +30 ; Vitesse +6 ; Mana +30 | 27665 |
+| `L2-V8-YOO-R008` | Gardien | rare (bleue) | 6★ | +6 | PV +960 | Défense +30 ; Mana +30 | 27677 |
+
+### Chapitre 10 — Ray avant optimisation
+
+Propriétaire Ray, douze pièces équipées au VII ; provenance individuelle non datée, pas douze nouveaux cadeaux d'Hasol déduits de la plaisanterie de Yoon. Source : 27784–27932.
+
+| ID | Ensemble | Rareté/couleur | Étoiles | Amélioration | Principale | Secondaires présentes, ordre source | Source |
+|---|---|---|---:|---|---|---|---|
+| `L2-V8-RAY-R001` | Arcanique | rare (bleue) | 6★ | +15 | PA +1 200 | PV +150 ; Attaque +20 ; Défense +30 ; Vitesse +8 | 27792 |
+| `L2-V8-RAY-R002` | Arcanique | rare (bleue) | 5★ | +15 | PA +600 | PV +200 ; Attaque +25 ; Défense +30 ; Vitesse +6 | 27804 |
+| `L2-V8-RAY-R003` | Arcanique | rare (bleue) | 6★ | +12 | PA +750 | PV +150 ; Attaque +20 ; Défense +30 ; Vitesse +6 | 27816 |
+| `L2-V8-RAY-R004` | Arcanique | rare (bleue) | 6★ | +15 | PA +1 200 | PV +100 ; Attaque +20 ; Défense +15 ; Vitesse +8 | 27828 |
+| `L2-V8-RAY-R005` | Arcanique | rare (bleue) | 5★ | +12 | PA +360 | PV +150 ; Attaque +15 ; Défense +30 ; Vitesse +6 | 27840 |
+| `L2-V8-RAY-R006` | Arcanique | rare (bleue) | 6★ | +15 | PA +1 200 | PV +300 ; Attaque +30 ; Défense +45 ; Vitesse +12 | 27852 |
+| `L2-V8-RAY-R007` | Arcanique | rare (bleue) | 6★ | +12 | PA +750 | PV +150 ; Attaque +20 ; Défense +30 ; Vitesse +6 | 27864 |
+| `L2-V8-RAY-R008` | Arcanique | rare (bleue) | 5★ | +15 | PA +600 | PV +150 ; Attaque +20 ; Défense +15 ; Vitesse +8 | 27876 |
+| `L2-V8-RAY-R009` | Énergie | rare (bleue) | 6★ | +12 | Mana +200 | PV +150 ; Défense +30 ; Vitesse +6 ; PA +60 | 27888 |
+| `L2-V8-RAY-R010` | Énergie | rare (bleue) | 6★ | +15 | Mana +300 | PV +300 ; Défense +45 ; Vitesse +8 ; PA +120 | 27900 |
+| `L2-V8-RAY-R011` | Gardien | rare (bleue) | 6★ | +12 | Défense +118 | PV +150 ; Vitesse +6 ; Mana +40 ; PA +120 | 27912 |
+| `L2-V8-RAY-R012` | Gardien | rare (bleue) | 6★ | +15 | Défense +160 | PV +300 ; Vitesse +8 ; Mana +60 ; PA +120 | 27924 |
+
+### Chapitre 10 — Samia avant optimisation
+
+Propriétaire Samia, huit pièces équipées au VIII ; acquises avec ses récompenses de raids (28144), dates non précisées. Source : 28015–28115.
+
+| ID | Ensemble | Rareté/couleur | Étoiles | Amélioration | Principale | Secondaires présentes, ordre source | Source |
+|---|---|---|---:|---|---|---|---|
+| `L2-V8-SAM-R001` | Fatal | épique (violette) | 6★ | +12 | Attaque +118 | PV +150 ; Défense +30 ; Vitesse +8 ; PA +120 | 28023 |
+| `L2-V8-SAM-R002` | Fatal | épique (violette) | 6★ | +12 | Attaque +118 | PV +150 ; Défense +30 ; Vitesse +8 ; PA +140 | 28035 |
+| `L2-V8-SAM-R003` | Fatal | légendaire (orange) | 6★ | +9 | Attaque +94 | Vitesse +8 ; PA +120 ; Défense +9 % ; Résistance +6 % | 28047 |
+| `L2-V8-SAM-R004` | Fatal | épique (violette) | 6★ | +12 | Attaque +118 | PV +150 ; Défense +30 ; Vitesse +8 ; PA +120 | 28059 |
+| `L2-V8-SAM-R005` | Vitesse | épique (violette) | 6★ | +12 | Vitesse +30 | PV +150 ; Attaque +20 ; PA +120 ; Défense +9 % | 28071 |
+| `L2-V8-SAM-R006` | Vitesse | légendaire (orange) | 6★ | +9 | Attaque +94 | PV +150 ; Vitesse +8 ; PA +120 ; Résistance +6 % | 28083 |
+| `L2-V8-SAM-R007` | Vitesse | épique (violette) | 6★ | +12 | Attaque +118 | PV +150 ; Vitesse +8 ; PA +120 ; Défense +12 % | 28095 |
+| `L2-V8-SAM-R008` | Vitesse | légendaire (orange) | 6★ | +9 | Vitesse +23 | PV +150 ; Attaque +20 ; PA +120 ; Résistance +6 % | 28107 |
+
+### Chapitre 10 — Hasol, quarante-quatre pièces
+
+Propriétaire Hasol, toutes équipées au IX, toutes +15 ; 40 pièces 6★ et quatre 5★. Les cadeaux d'Armin correspondent à `L2-V8-HAS-R033/039` et sont conservés, non remplacés par des pierres optimales. État à +6 antérieur des deux cadeaux : celui déjà établi pour cette trajectoire (Fatal Attaque +70/Vitesse +4/PV +25 ; Gardien Défense +70/PV +30/Mana +20) ; dates des améliorations non fixées. Les autres lignes documentent l'instantané acquis progressivement, sans créer quarante-deux achats datés. Source : 28182–28774.
+
+| ID | Ensemble | Rareté/couleur | Étoiles | Amélioration | Principale | Secondaires présentes, ordre source | Source |
+|---|---|---|---:|---|---|---|---|
+| `L2-V8-HAS-R001` | Vol de vie | rare (bleue) | 6★ | +15 | PA +1 200 | ATK +12 % ; VIT +6 ; DEF +14 % ; PRÉ +10 % | 28214 |
+| `L2-V8-HAS-R002` | Vol de vie | rare (bleue) | 6★ | +15 | ATK +63 % | PA +60 ; VIT +12 ; PV +12 % ; RÉS +8 % | 28226 |
+| `L2-V8-HAS-R003` | Vol de vie | rare (bleue) | 6★ | +15 | PV +63 % | PA +60 ; ATK +24 % ; VIT +3 ; Mana +40 | 28238 |
+| `L2-V8-HAS-R004` | Vol de vie | rare (bleue) | 6★ | +15 | VIT +42 | PA +60 ; ATK +9 % ; Mana +65 ; DEF +15 % | 28250 |
+| `L2-V8-HAS-R005` | Vol de vie | rare (bleue) | 6★ | +15 | PA +1 200 | ATK +21 % ; VIT +13 ; Mana +60 ; DEF +7 % | 28262 |
+| `L2-V8-HAS-R006` | Vol de vie | rare (bleue) | 5★ | +15 | ATK +51 % | PA +100 ; VIT +10 ; PRÉ +12 % ; DEF +6 % | 28274 |
+| `L2-V8-HAS-R007` | Vol de vie | rare (bleue) | 6★ | +15 | DEF +63 % | PA +60 ; ATK +6 % ; VIT +15 ; PV +11 % | 28286 |
+| `L2-V8-HAS-R008` | Vol de vie | rare (bleue) | 6★ | +15 | ATK +63 % | PA +120 ; VIT +9 ; PV +325 ; DEF +5 % | 28298 |
+| `L2-V8-HAS-R009` | Arcanique | rare (bleue) | 6★ | +15 | PA +1 200 | ATK +16 % ; VIT +10 ; DEF +25 ; ATK +20 | 28314 |
+| `L2-V8-HAS-R010` | Arcanique | rare (bleue) | 6★ | +15 | PA +1 200 | ATK +8 % ; VIT +3 ; ATK +20 ; PRÉ +24 % | 28326 |
+| `L2-V8-HAS-R011` | Arcanique | rare (bleue) | 6★ | +15 | ATK +63 % | PA +120 ; VIT +5 ; DEF +8 % ; PRÉ +14 % | 28338 |
+| `L2-V8-HAS-R012` | Arcanique | rare (bleue) | 6★ | +15 | PV +63 % | PA +120 ; ATK +10 % ; VIT +4 ; DEF +13 % | 28350 |
+| `L2-V8-HAS-R013` | Arcanique | rare (bleue) | 6★ | +15 | PA +1 200 | ATK +4 % ; VIT +10 ; DEF +85 ; PV +75 | 28362 |
+| `L2-V8-HAS-R014` | Arcanique | rare (bleue) | 5★ | +15 | ATK +51 % | PA +60 ; VIT +17 ; PV +7 % ; PV +125 | 28374 |
+| `L2-V8-HAS-R015` | Arcanique | rare (bleue) | 6★ | +15 | VIT +42 | PA +120 ; ATK +12 % ; PV +150 ; PRÉ +16 % | 28386 |
+| `L2-V8-HAS-R016` | Arcanique | rare (bleue) | 6★ | +15 | PV +63 % | PA +220 ; ATK +12 % ; VIT +4 ; PRÉ +5 % | 28398 |
+| `L2-V8-HAS-R017` | Vitesse | rare (bleue) | 6★ | +15 | VIT +42 | PA +140 ; ATK +8 % ; DEF +7 % ; RÉS +11 % | 28414 |
+| `L2-V8-HAS-R018` | Vitesse | rare (bleue) | 6★ | +15 | ATK +63 % | PA +200 ; VIT +6 ; DEF +8 % ; DEF +35 | 28426 |
+| `L2-V8-HAS-R019` | Vitesse | rare (bleue) | 6★ | +15 | PA +1 200 | ATK +12 % ; VIT +7 ; Mana +40 ; DEF +55 | 28438 |
+| `L2-V8-HAS-R020` | Vitesse | rare (bleue) | 6★ | +15 | DEF +63 % | PA +80 ; ATK +16 % ; VIT +13 ; PV +7 % | 28450 |
+| `L2-V8-HAS-R021` | Vitesse | rare (bleue) | 6★ | +15 | VIT +42 | PA +160 ; ATK +7 % ; RÉS +6 % ; DEF +11 % | 28462 |
+| `L2-V8-HAS-R022` | Vitesse | rare (bleue) | 5★ | +15 | ATK +51 % | PA +60 ; VIT +9 ; PV +8 % ; ATK +40 | 28474 |
+| `L2-V8-HAS-R023` | Vitesse | rare (bleue) | 6★ | +15 | PA +1 200 | ATK +6 % ; VIT +4 ; RÉS +29 % ; DEF +11 % | 28486 |
+| `L2-V8-HAS-R024` | Vitesse | rare (bleue) | 6★ | +15 | PV +63 % | PA +20 ; ATK +29 % ; VIT +9 ; PV +125 | 28498 |
+| `L2-V8-HAS-R025` | Énergie | rare (bleue) | 6★ | +15 | PV +63 % | PA +200 ; ATK +13 % ; VIT +5 ; Mana +20 | 28514 |
+| `L2-V8-HAS-R026` | Énergie | rare (bleue) | 6★ | +15 | ATK +63 % | PA +100 ; VIT +3 ; Mana +75 ; PV +18 % | 28526 |
+| `L2-V8-HAS-R027` | Gardien | rare (bleue) | 6★ | +15 | DEF +63 % | PA +140 ; ATK +8 % ; VIT +14 ; RÉS +5 % | 28542 |
+| `L2-V8-HAS-R028` | Gardien | rare (bleue) | 6★ | +15 | PA +1 200 | ATK +6 % ; VIT +11 ; DEF +27 % ; PV +11 % | 28554 |
+| `L2-V8-HAS-R029` | Fatal | rare (bleue) | 6★ | +15 | ATK +63 % | PA +40 ; VIT +10 ; Mana +95 ; PV +14 % | 28570 |
+| `L2-V8-HAS-R030` | Fatal | rare (bleue) | 6★ | +15 | PA +1 200 | ATK +8 % ; VIT +11 ; ATK +20 ; DEF +14 % | 28582 |
+| `L2-V8-HAS-R031` | Fatal | rare (bleue) | 5★ | +15 | ATK +51 % | PA +80 ; VIT +4 ; RÉS +15 % ; PV +250 | 28594 |
+| `L2-V8-HAS-R032` | Fatal | rare (bleue) | 6★ | +15 | PV +63 % | PA +160 ; ATK +7 % ; VIT +16 ; ATK +20 | 28606 |
+| `L2-V8-HAS-R033` | Fatal | rare (bleue) | 6★ | +15 | ATK +160 | VIT +8 ; PV +25 ; PA +60 ; RÉS +6 % | 28618 |
+| `L2-V8-HAS-R034` | Fatal | rare (bleue) | 6★ | +15 | VIT +42 | PA +160 ; ATK +6 % ; ATK +30 ; RÉS +5 % | 28632 |
+| `L2-V8-HAS-R035` | Fatal | rare (bleue) | 6★ | +15 | PA +1 200 | ATK +17 % ; VIT +10 ; RÉS +13 % ; DEF +7 % | 28644 |
+| `L2-V8-HAS-R036` | Fatal | rare (bleue) | 6★ | +15 | ATK +63 % | PA +100 ; VIT +14 ; Mana +40 ; PV +100 | 28656 |
+| `L2-V8-HAS-R037` | Énergie | rare (bleue) | 6★ | +15 | PV +63 % | PA +60 ; ATK +25 % ; VIT +8 ; RÉS +7 % | 28672 |
+| `L2-V8-HAS-R038` | Énergie | rare (bleue) | 6★ | +15 | ATK +63 % | PA +100 ; VIT +23 ; PV +8 % ; Mana +30 | 28684 |
+| `L2-V8-HAS-R039` | Gardien | rare (bleue) | 6★ | +15 | DEF +160 | PV +60 ; Mana +20 ; VIT +4 ; RÉS +6 % | 28700 |
+| `L2-V8-HAS-R040` | Gardien | rare (bleue) | 6★ | +15 | PV +63 % | PA +120 ; ATK +13 % ; VIT +10 ; ATK +20 | 28714 |
+| `L2-V8-HAS-R041` | Déchirure | rare (bleue) | 6★ | +15 | ATK +63 % | PA +100 ; VIT +10 ; PV +17 % ; PRÉ +7 % | 28730 |
+| `L2-V8-HAS-R042` | Déchirure | rare (bleue) | 6★ | +15 | PA +1 200 | ATK +5 % ; VIT +13 ; DEF +55 ; PRÉ +8 % | 28742 |
+| `L2-V8-HAS-R043` | Déchirure | rare (bleue) | 6★ | +15 | VIT +42 | PA +100 ; ATK +14 % ; DEF +45 ; ATK +15 | 28754 |
+| `L2-V8-HAS-R044` | Déchirure | rare (bleue) | 6★ | +15 | PA +1 200 | ATK +26 % ; VIT +5 ; PV +5 % ; PV +125 | 28766 |
+
+### Chapitre 10 — Yoon après optimisation
+
+Propriétaire Yoon ; huit nouvelles pièces fournies et améliorées par Hasol, équipées au XII. Les numéros locaux R001–R008 deviennent les IDs R009–R016 ; pas changement matériel d'ensemble ou d'étoiles des six anciennes Énergie 4★.
+
+| ID | Ensemble | Rareté/couleur | Étoiles | Amélioration | Principale | Secondaires présentes, ordre source | Source |
+|---|---|---|---:|---|---|---|---|
+| `L2-V8-YOO-R009` | Vitesse | rare (bleue) | 6★ | +15 | PV +63 % | Vitesse +16 ; Mana +80 ; Défense +12 % ; Résistance +6 % | 29220 |
+| `L2-V8-YOO-R010` | Vitesse | rare (bleue) | 6★ | +15 | PV +63 % | Vitesse +12 ; Mana +60 ; Défense +12 % ; PA +120 | 29232 |
+| `L2-V8-YOO-R011` | Vitesse | rare (bleue) | 6★ | +15 | PV +63 % | Vitesse +14 ; Mana +100 ; Défense +9 % ; Résistance +12 % | 29244 |
+| `L2-V8-YOO-R012` | Vitesse | rare (bleue) | 6★ | +15 | PV +63 % | Vitesse +16 ; Mana +80 ; Défense +12 % ; Résistance +9 % | 29256 |
+| `L2-V8-YOO-R013` | Énergie | rare (bleue) | 6★ | +15 | PV +63 % | Vitesse +12 ; Mana +80 ; Défense +12 % ; Résistance +12 % | 29268 |
+| `L2-V8-YOO-R014` | Énergie | rare (bleue) | 6★ | +15 | PV +63 % | Vitesse +14 ; Mana +60 ; Défense +15 % ; PA +120 | 29280 |
+| `L2-V8-YOO-R015` | Énergie | rare (bleue) | 6★ | +15 | PV +63 % | Vitesse +16 ; Mana +100 ; Défense +9 % ; Résistance +9 % | 29292 |
+| `L2-V8-YOO-R016` | Énergie | rare (bleue) | 6★ | +15 | PV +63 % | Vitesse +16 ; Mana +80 ; Défense +12 % ; Résistance +12 % | 29304 |
+
+### Chapitre 10 — Ray après optimisation
+
+Propriétaire Ray ; douze nouvelles pièces fournies et améliorées par Hasol, équipées au XII. Numéros locaux R001–R012 → IDs R013–R024 ; les anciennes ne sont pas converties en Vitesse.
+
+| ID | Ensemble | Rareté/couleur | Étoiles | Amélioration | Principale | Secondaires présentes, ordre source | Source |
+|---|---|---|---:|---|---|---|---|
+| `L2-V8-RAY-R013` | Vitesse | rare (bleue) | 6★ | +15 | PA +1 200 | Vitesse +16 ; Mana +100 ; PV +12 % ; Défense +12 % | 29407 |
+| `L2-V8-RAY-R014` | Vitesse | rare (bleue) | 6★ | +15 | PA +1 200 | Vitesse +12 ; Mana +120 ; PV +9 % ; Défense +15 % | 29419 |
+| `L2-V8-RAY-R015` | Vitesse | rare (bleue) | 6★ | +15 | PA +1 200 | Vitesse +16 ; Mana +80 ; PV +15 % ; Défense +9 % | 29431 |
+| `L2-V8-RAY-R016` | Vitesse | rare (bleue) | 6★ | +15 | PA +1 200 | Vitesse +14 ; Mana +100 ; PV +12 % ; Défense +12 % | 29443 |
+| `L2-V8-RAY-R017` | Vitesse | rare (bleue) | 6★ | +15 | PA +1 200 | Vitesse +12 ; Mana +120 ; PV +9 % ; Défense +15 % | 29455 |
+| `L2-V8-RAY-R018` | Vitesse | rare (bleue) | 6★ | +15 | PA +1 200 | Vitesse +16 ; Mana +100 ; PV +12 % ; Défense +12 % | 29467 |
+| `L2-V8-RAY-R019` | Vitesse | rare (bleue) | 6★ | +15 | PA +1 200 | Vitesse +14 ; Mana +80 ; PV +15 % ; Défense +12 % | 29479 |
+| `L2-V8-RAY-R020` | Vitesse | rare (bleue) | 6★ | +15 | PA +1 200 | Vitesse +16 ; Mana +100 ; PV +12 % ; Défense +9 % | 29491 |
+| `L2-V8-RAY-R021` | Arcanique | rare (bleue) | 6★ | +15 | PA +1 200 | Vitesse +12 ; Mana +120 ; PV +12 % ; Défense +15 % | 29503 |
+| `L2-V8-RAY-R022` | Arcanique | rare (bleue) | 6★ | +15 | PA +1 200 | Vitesse +16 ; Mana +100 ; PV +15 % ; Défense +12 % | 29515 |
+| `L2-V8-RAY-R023` | Arcanique | rare (bleue) | 6★ | +15 | PA +1 200 | Vitesse +14 ; Mana +100 ; PV +12 % ; Défense +12 % | 29527 |
+| `L2-V8-RAY-R024` | Arcanique | rare (bleue) | 6★ | +15 | PA +1 200 | Vitesse +16 ; Mana +120 ; PV +9 % ; Défense +15 % | 29539 |
+
+### Chapitre 10 — Samia après optimisation
+
+Propriétaire Samia ; huit nouvelles pièces fournies et améliorées par Hasol, équipées au XII. Numéros locaux R001–R008 → IDs R009–R016. Principales modifiées par remplacement des pierres, pas par transformation d'affixes de l'ancien équipement.
+
+| ID | Ensemble | Rareté/couleur | Étoiles | Amélioration | Principale | Secondaires présentes, ordre source | Source |
+|---|---|---|---:|---|---|---|---|
+| `L2-V8-SAM-R009` | Fatal | rare (bleue) | 6★ | +15 | Attaque +63 % | Attaque +40 ; Vitesse +16 ; PA +180 ; PV +12 % | 29640 |
+| `L2-V8-SAM-R010` | Fatal | rare (bleue) | 6★ | +15 | Attaque +63 % | Attaque +30 ; Vitesse +12 ; PA +240 ; Défense +15 % | 29652 |
+| `L2-V8-SAM-R011` | Fatal | rare (bleue) | 6★ | +15 | Attaque +63 % | Attaque +45 ; Vitesse +16 ; PA +120 ; PV +12 % | 29664 |
+| `L2-V8-SAM-R012` | Fatal | rare (bleue) | 6★ | +15 | Attaque +63 % | Attaque +30 ; Vitesse +14 ; PA +180 ; Défense +15 % | 29676 |
+| `L2-V8-SAM-R013` | Vitesse | rare (bleue) | 6★ | +15 | Attaque +63 % | Attaque +40 ; Vitesse +16 ; PA +180 ; PV +12 % | 29688 |
+| `L2-V8-SAM-R014` | Vitesse | rare (bleue) | 6★ | +15 | Attaque +63 % | Attaque +30 ; Vitesse +12 ; PA +240 ; Défense +15 % | 29700 |
+| `L2-V8-SAM-R015` | Vitesse | rare (bleue) | 6★ | +15 | Attaque +63 % | Attaque +45 ; Vitesse +16 ; PA +120 ; PV +12 % | 29712 |
+| `L2-V8-SAM-R016` | Vitesse | rare (bleue) | 6★ | +15 | Attaque +63 % | Attaque +40 ; Vitesse +16 ; PA +180 ; Défense +15 % | 29724 |
+
+### Chapitre 11 — Ténébria, vingt-deux pièces
+
+Propriétaire/porteuse Ténébria, équipement fourni sans libre choix des pierres ni des ensembles (38204–38216). Toutes **légendaires orange, 6★, +15**, équipées au IX ; six activations : deux Vitesse, deux Arcanique, une Déchirure, une Énergie. Source : 37752–38184. Les valeurs sont celles de la fiche validée à 20 250 PV, pas l'ancien brouillon à 15 880.
+
+| ID | Ensemble | Rareté/couleur | Étoiles | Amélioration | Principale | Secondaires présentes, ordre source | Source |
+|---|---|---|---:|---|---|---|---|
+| `L2-V9-TEN-R001` | Vitesse | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +16 ; PV +300 ; DEF +60 ; Mana +80 | 37764 |
+| `L2-V9-TEN-R002` | Vitesse | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +18 ; PV +225 ; Mana +100 ; PRÉ +12 % | 37782 |
+| `L2-V9-TEN-R003` | Vitesse | légendaire (orange) | 6★ | +15 | VIT +42 | PA +100 ; PV +250 ; Mana +120 ; RÉS +8 % | 37800 |
+| `L2-V9-TEN-R004` | Vitesse | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +14 ; DEF +45 ; Mana +100 ; PRÉ +10 % | 37818 |
+| `L2-V9-TEN-R005` | Vitesse | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +16 ; DEF +60 ; Mana +80 ; RÉS +10 % | 37836 |
+| `L2-V9-TEN-R006` | Vitesse | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +20 ; PV +275 ; PRÉ +12 % ; RÉS +8 % | 37854 |
+| `L2-V9-TEN-R007` | Vitesse | légendaire (orange) | 6★ | +15 | VIT +42 | PA +140 ; DEF +55 ; PRÉ +8 % ; RÉS +12 % | 37872 |
+| `L2-V9-TEN-R008` | Vitesse | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +12 ; Mana +120 ; PRÉ +12 % ; RÉS +8 % | 37890 |
+| `L2-V9-TEN-R009` | Arcanique | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +16 ; PV +225 ; DEF +50 ; PRÉ +10 % | 37910 |
+| `L2-V9-TEN-R010` | Arcanique | légendaire (orange) | 6★ | +15 | VIT +42 | PA +120 ; PV +250 ; DEF +60 ; RÉS +10 % | 37928 |
+| `L2-V9-TEN-R011` | Arcanique | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +18 ; PV +300 ; DEF +45 ; Mana +100 | 37946 |
+| `L2-V9-TEN-R012` | Arcanique | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +14 ; PV +200 ; Mana +100 ; PRÉ +12 % | 37964 |
+| `L2-V9-TEN-R013` | Arcanique | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +16 ; PV +250 ; Mana +120 ; RÉS +8 % | 37982 |
+| `L2-V9-TEN-R014` | Arcanique | légendaire (orange) | 6★ | +15 | VIT +42 | PA +80 ; DEF +60 ; Mana +80 ; PRÉ +10 % | 38000 |
+| `L2-V9-TEN-R015` | Arcanique | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +12 ; DEF +55 ; Mana +100 ; RÉS +10 % | 38018 |
+| `L2-V9-TEN-R016` | Arcanique | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +20 ; PV +275 ; PRÉ +10 % ; RÉS +8 % | 38036 |
+| `L2-V9-TEN-R017` | Déchirure | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +16 ; DEF +60 ; PRÉ +12 % ; RÉS +10 % | 38056 |
+| `L2-V9-TEN-R018` | Déchirure | légendaire (orange) | 6★ | +15 | VIT +42 | PA +160 ; Mana +120 ; PRÉ +10 % ; RÉS +10 % | 38074 |
+| `L2-V9-TEN-R019` | Déchirure | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +14 ; PV +225 ; Mana +100 ; PRÉ +10 % | 38092 |
+| `L2-V9-TEN-R020` | Déchirure | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +18 ; PV +225 ; Mana +80 ; RÉS +10 % | 38110 |
+| `L2-V9-TEN-R021` | Énergie | légendaire (orange) | 6★ | +15 | PA +1 200 | VIT +16 ; DEF +50 ; Mana +100 ; PRÉ +12 % | 38130 |
+| `L2-V9-TEN-R022` | Énergie | légendaire (orange) | 6★ | +15 | VIT +42 | PA +120 ; DEF +60 ; Mana +100 ; RÉS +8 % | 38148 |
+
+### Reconstitution de vie 9 et limites de vie 10
+
+**Chapitre 11 XII, reconstitution racontée, 38442–38450 :** les nouvelles pièces de Yoon sont `L2-V9-YOO-R009` à `016`, celles de Ray `L2-V9-RAY-R013` à `024`, celles de Samia `L2-V9-SAM-R009` à `016`. **Leurs fiches complètes sont définies par correspondance numéro pour numéro avec les tableaux « après optimisation » de vie 8 ci-dessus**, puisqu'Hasol reconstitue précisément cet équipement grâce à ses informations oniriques. C'est une référence interne à une fiche, pas un réemploi d'identité matérielle. Même propriétaire, même ensemble/rareté/couleur/étoiles/+15/principale/secondaires et valeurs pour ces états seulement. Anciennes pièces de vie 9 : `L2-V9-YOO-R001` à `008`, `L2-V9-RAY-R001` à `012`, `L2-V9-SAM-R001` à `008`, retirées lors de cette reconstitution ; leurs **fiches antérieures ne sont pas réexposées**, ne pas importer automatiquement les valeurs des tableaux « avant ». Aucun devenir final n'est inventé.
+
+**Hasol vie 9 :** `L2-V9-HAS-R001` à `044`, 44/44 à la rencontre (37734), composition déjà contrôlée de 13 activations, fiche de plus de cent mille PV et PA à peine inférieure à Ténébria (38230). Les détails individuels n'étant pas réaffichés, **choix délégué DEC-179 de présentation pour ce seul instantané : correspondance numéro pour numéro des fiches complètes avec le tableau Hasol de vie 8**, y compris cadeaux paternels 033/039 et quatre 5★. Ce choix est déclaré ici, pas présenté comme une seconde transcription retrouvée ; il n'ajoute ni acquisition ni renforcement raconté. Anneau de cette vie : `L2-V9-ACC001`. Les consommations d'Aura restent un lot distinct.
+
+**Vie 10 au 12 :** Anneau `L2-V10-ACC001` dans la continuité des sauvegardes, mais aucun nouvel inventaire exhaustif montré ; ne pas transformer la correspondance précédente en règle universelle inter-vies. Les pierres d'Iseria restent dans leur tiroir, sans IDs artificiels par exemplaire. La future connaissance de sa collection et de Savoir runique au III n'est pas déjà acquise par cet examen.
+
 ## Livre II — vies 3–5, réception intégrale du 28 novembre 2026
 
 **Suivi des faits racontés des chapitres 4–7, intégration autorisée localement.** Source : `docs/conversation/28_11_2026.txt`, 17 431 lignes lues ; 4 : 2662–4286 avec XII remplacée par 4803–5115 (validation 6407–6410), 5 : 6412–7624 et compléments Zio/témoignage ; 6 : 9498–10816 (validé 10828) ; 7 : 13941–15839 (validé 15854). Le journal de porteurs/savoirs est synchronisé dans `personnages.md`. Les annonces antérieures « aucune acquisition/changement par consignation » ne décrivent que leurs lots historiques, pas cette intégration.

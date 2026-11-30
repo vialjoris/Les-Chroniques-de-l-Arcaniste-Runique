@@ -1,6 +1,18 @@
 # LES CHRONIQUES DE L'ARCANISTE RUNIQUE
 ## Dossier de transmission à Codex — plan narratif, canon et trajectoires
 
+**Réception prioritaire du 30 novembre 2026 :** les anciens états du II ci-dessous
+(trois chapitres, versions futures 4–12, grille et secrets antérieurs) sont des
+repères historiques, pas le périmètre courant. L’auteur confirme tous les textes
+déjà commités validés et autorise l’intégration locale des chapitres 8–12 reçus,
+sans chapitre 13 rédigé ni commit/push. Appliquer le manifeste dans
+[`docs/plan_integration_conversation_30_11_2026.md`](docs/plan_integration_conversation_30_11_2026.md)
+et les références actives du [plan du II](PLAN_LIVRE_II.md). **Samia reste Commune
+jusqu’au III** ; au II, Dernier Rempart est tenté avec **3 % de PV conservés**,
+mais échoue faute de Mana sans sacrifice de PV. Le réglage fatal du I reste
+**0 % conservés**. Cette notice n’atteste pas l’achèvement technique de l’import :
+la note de réception et les contrôles du lot en rendent compte séparément.
+
 **Actualisation prioritaire — DEC-171/178 à DEC-184 :** les chapitres 1 à 3 du II sont intégrés dans leur source distincte ; les ajouts Croissance III/VII du chapitre 1 restent à relire. Le chapitre 3 validé raconte le jalon de 32 cercles/32 runes en vie 2 à vingt-cinq ans, sans rétablir l’ancien objectif retiré de fin du II. Aucun chapitre 4 ni publication autorisé. Les fiches runiques complètes et la continuité DEC-180 restent obligatoires.
 
 **État prioritaire — DEC-153/154 :** chapitre 1 du II validé et intégré dans sa source distincte, avec correction ciblée d’Iseria, raccord d’âge de Samia et distinction d’Aura/porteur. Voir `docs/integration_livre_2_chapitre_1.md`. Les anciennes notices de préparation sans chapitre sont historiques pour ce seul chapitre ; le II ne rejoint pas le manuscrit du I et aucun chapitre 2 n’est autorisé.

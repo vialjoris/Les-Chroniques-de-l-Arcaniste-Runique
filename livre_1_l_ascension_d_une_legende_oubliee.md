@@ -53144,7 +53144,10 @@ Une dernière fois.
   <p>Libère une explosion dont la puissance dépend des points de vie sacrifiés par le lanceur.</p>
   <p>PV conservés</p>
   <h3>0&nbsp;%</h3>
+  <p>Taux de sacrifice</p>
+  <h3>100&nbsp;%</h3>
   <p>Sacrifice total — Puissance maximale</p>
+  <p>L'utilisation de cette compétence entraînera la mort du lanceur.</p>
   </details>
 </div>
 

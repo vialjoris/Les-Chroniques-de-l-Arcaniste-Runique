@@ -1,0 +1,14 @@
+{
+  "provenance": "/tmp/opencode/integration-30-11-yjSbU2/worktree.tar : livre_2_le_vertige_des_vies_oubliees.md avant import 8–12",
+  "source_sha256": "9bf169520974e06d1329a16477a3eaac1cd2aa8e0be44e49b0bd60c068294480",
+  "borne": "Du titre ## Chapitre à la fin explicite *Fin du chapitre…* incluse ; chapitre 1 sans formule de fin : jusqu'au séparateur précédant l'ancre du 2 (dernier LF narratif inclus). Sans normalisation des octets UTF-8 ; sommaire et ancre suivante exclus.",
+  "chapters": {
+    "1": "6a4c414339c3b1aba740b00b94c52e62ea384fb3207abcfd2c5ab4d80038fc30",
+    "2": "6becbf5619706a3af64013df91a0d292f870d9121c32480c74c9519040720816",
+    "3": "a9f3571d12b4e213431973784912a1b7a4ced2ddcea737b168dd650665b89f76",
+    "4": "b4445d5a8a21c897a2cb6e2c50282bd3b53336f3842c1a1281d8e4c0e7099b66",
+    "5": "ca572d56dfaec514c6c99e451eeafebc247995806b94c12ef036fd2fb2695c5d",
+    "6": "513432c5d8f5948e0ffacc7d8c83b783e4eaa3cc86203cd1d1c884fc7d8893b5",
+    "7": "2130cee7c0d5779059a8c158224e53102e995eaa63a24b6efe6ca578a95e69e9"
+  }
+}

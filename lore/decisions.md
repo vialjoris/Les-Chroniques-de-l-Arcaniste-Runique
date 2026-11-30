@@ -1339,9 +1339,9 @@
 
 ## DEC-124 — Armin sauvé par les vacances et indice d’Iseria
 
-- **Statut : CANON pour la solution et la révélation limitée ; CONTRADICTION de nom à arbitrer.** Auteur 75430 : dans la vie où Armin est sauvé, Iseria révèle que le « griffon ardent » est lié à sa famille ; Hasol écoute son père sans en apprendre davantage. Auteur 75557 : annuler le voyage commercial et partir tous les trois en vacances pour apaiser l’ambiance familiale.
+- **Statut historique : CANON pour la solution et la révélation limitée ; ancienne contradiction de nom résolue par DEC-239.** Auteur 75430 : dans la vie où Armin est sauvé, Iseria révèle que le « griffon ardent » est lié à sa famille ; Hasol écoute son père sans en apprendre davantage. Auteur 75557 : annuler le voyage commercial et partir tous les trois en vacances pour apaiser l’ambiance familiale.
 - Compatible avec R5/vie 6 de DEC-080. Pas d’escorte améliorée comme solution, pas de catastrophe sur la route abandonnée affirmée sans validation, destination/durée **À DÉFINIR**.
-- **Griffon Ardent / Griffon d’Argent : CONTRADICTION** avec le nom du I/DEC-080. Ni renommage rétroactif ni seconde guilde inventée. Mémoire effacée d’Armin et généalogie impériale détaillée ne sont pas validées par l’intervention d’Iseria.
+- **Griffon Ardent / Griffon d’Argent : ancienne CONTRADICTION, résolue par DEC-239.** Addendum local : nom canonique Griffon d'Argent ; citation historique ci-dessus conservée, aucune seconde guilde. Mémoire effacée d’Armin et généalogie impériale détaillée ne sont pas validées par l’intervention d’Iseria.
 
 ## DEC-125 — Progression accélérée et instinct artisanal d’Hasol au II
 
@@ -1875,7 +1875,7 @@
 
 - **Statut : CANON comme orientation auteur ; modalités À DÉFINIR.** Citation du 27 novembre : « j'aimerais éviter un retour a 16 ans dans le livre 2 ».
 - **Réserve :** âge/état de remplacement, vies visées et portée au retour final vers la vie 13 restent ouverts. L’option de l’assistant de garder l’ultime retour à seize ans n’a pas reçu de réponse ; ne pas la transformer en choix auteur. Ne pas supprimer automatiquement la conclusion du II ou le début du III existants.
-- **Grille :** DEC-145/147/149 restent une base historique de travail, incomplète pour la nouvelle trajectoire ; champs affectés à réviser conjointement avec le plan. Vérifier Ray rare en vie 4, Aimant, Révélation, niveaux/cercles et mémoire sans nouvelle mécanique de conservation, nouvel âge ou nombre de vies/DING déduit.
+- **Grille :** DEC-145/147/149 restent une base historique de travail, incomplète pour la nouvelle trajectoire ; champs affectés à réviser conjointement avec le plan. **Addendum DEC-214 :** Ray Commun aux 6–7, ancien placement rare dès vie 4 remplacé. Vérifier Aimant, Révélation, niveaux/cercles et mémoire sans nouvelle mécanique de conservation, nouvel âge ou nombre de vies/DING déduit.
 - **Provenance/fichiers :** session et note communes DEC-187 ; rappels dans `AGENTS.md`, plan II, chronologie, personnages et note de questions dans `systeme.md`. Aucune modification de rune, statistique, manuscrit ou sauvegarde chiffrée dans ce lot.
 
 ## DEC-192 — Accord de principe de l’indice éditorial Iseria au II
@@ -2068,7 +2068,157 @@
 - **Points de raid :** Ray 5 + Yoon 20 + Zio 10 = **35** ; avec Hasol 25 et Samia 5, **65 points de raid**, pas un groupe permanent admissible à 50. Aucun effectif total du raid ni relèvement des plafonds déduit.
 - **Portée :** synchronisation documentaire uniquement ; aucun manuscrit, archive, dérivé, code ou test modifié par cet arbitrage. Ni acquisition ni changement d’inventaire runique ; `lore/runes.md` reste inchangé pour cette décision. Aucun commit/push.
 
+## DEC-215 — Réception du 30 novembre, validations locales et GO d’intégration 8–12
+
+- **Statut : CANON éditorial et autorisation locale, pas attestation d’import.** L’auteur confirme dans l’échange local de préparation que tous les chapitres déjà commités sont validés, ainsi que la nouvelle conversation jusqu’au chapitre 12. Son « ok go » local autorise l’exécution du plan. Ces confirmations locales ne sont pas des citations de la conversation mobile et ne prouvent pas une validation mobile autonome du 5 antérieurement introuvable. Les anciennes attentes littéraires du 5 et des retouches commitées du 1 sont désormais historiques.
+- **Réception :** `../docs/conversation/30_11_2026.txt`, 43 269 lignes, lecture intégrale répartie entre quatre agents (1–11000 / 11001–22000 / 22001–33000 / 33001–43269). SHA-256 reçu : `4539c4aeaa586d6298aab1ad966c3a32a6f097e983104fc218c280fca41d826a`. Manifeste fusionné : `../docs/plan_integration_conversation_30_11_2026.md`. Dans les entrées DEC-216–237, les lignes sans autre chemin renvoient à cette conversation. Son nom daté ne date pas les validations.
+- **Sources retenues :** 8 « Les signes que l’on ne voit pas », 2967–4629, quinze sections, validé 4796 ; 9 « Le poids des secrets », 11424–13272, vingt sections, validé 13328/13344 ; 10 « La force d’un groupe », 27211–30661, vingt sections, validé 30875 ; 11 « Le soleil et les ténèbres », V2 36978–39918, vingt-sept sections, validé 39930 ; 12 « Trente-huit lettres », 41151–42655, quatorze sections, remplacer XI 42209–42298 par 42702–42750, cadrage final 43228–43249, validation auteur 43249.
+- **Périmètre :** intégrer localement 8–12 dans l’unique manuscrit II ; ne pas réimporter 4–7. Départ observé : sept chapitres et 36 fenêtres/72 SVG du II ; ce bilan et les 112 tests de préparation ne prouvent pas la réussite du nouveau lot. Corrections ciblées journalisées, références couplées personnages/runes et dérivés à contrôler après réalisation par les agents responsables. Préserver les modifications utilisateur, archives, images originales et fixtures historiques. Aucun chapitre 13, commit, push, déploiement ou publication autorisé.
+- **Exclusions :** ouverture du 9 accolée au 8 (4631–4771), variantes antérieures, notes hors manuscrit (4773–4794, 13274–13293, 30663–30667, 39920–39928, 42657–42672), instruction d’illustration 29196 et autres fragments de rendu. Scènes 42754–42998 et 43097–43215 réservées au futur 13, pas ajoutées au 12. Aucune réécriture générale du I ni nouvelle grille 13–16 déduite.
+
+## DEC-216 — Sixième vie : Orven guéri, atelier saisi, Zéphyr perdu
+
+- **Statut : CANON du chapitre 8 validé (4796).** Sources auteur 415, 2139–2502 ; texte retenu 2967–4629. L’infusion d’Iseria sauve Orven, mais l’impôt négligé conduit à une saisie impériale punitive. Démarches d’Hasol et de Carmela infructueuses. Orven refuse un nouvel atelier, attaché au souvenir de son épouse, puis prend sa retraite ; ne pas confondre guérison, survie et restitution de l’atelier.
+- **Zéphyr :** mort au raid bleu, colère de Samia et culpabilité d’Hasol sans retour temporel (DEC-207 conservé). Le 8 clôt la vie 6 par le séisme et la mort d’Armin : **12 DONG + 6 DING**, pas un retour provoqué par Zéphyr.
+- **Raccord autorisé :** mentionner l’impôt au 7 XIII dans la conversation Orven/Zéphyr/Hasol, demandes 2135, 4792/4811 ; exception ciblée à la conservation du chapitre, à journaliser précisément, pas révision générale.
+
+## DEC-217 — Septième vie : Armin sauvé, Elric amputé, cousin perdu
+
+- **Statut : CANON des chapitres 8–9 retenus.** Sources 2369, 2638–2833, 6008 et chapitre 9 11424–13272 ; raccord Académie validé par l’auteur 11022. Armin voyage seul ; son détour de condoléances apparaît dans le rêve du 9. Monts de Valdren : nom délégué ; séisme et éboulements, pas attaque ou complot commercial déduit.
+- **Indices :** rencontre Elric/Armin ; blessure au wyvern minimisée, venin conduisant à l’amputation. Hasol entend des rumeurs, passe à l’Académie puis découvre l’amputation au domicile d’Elric (11802–11906). Le cousin meurt lors de sa sortie de pêche au lac (11908–11972), sans scène précise de noyade inventée. Hasol sauve son père en retardant son voyage, mais néglige les deux autres indices. Remplace les inconnues correspondantes de DEC-207 pour cette trajectoire, pas la cause historique du décès du I par assimilation automatique.
+- **Cuisine familiale :** demandes 10956–10991 et version finale du 9 : Armin prépare le lapin aux figues, Iseria fournit plantes/aromates, Hasol chasse le lapin et demande à apprendre la recette.
+- **Fin :** raid orange échoué avant d’atteindre le boss ; capitale et demeure Shun dévastées ; Hasol ignore le sort de ses parents ; **12 DONG + 7 DING**. Ne pas attester leur décès.
+
+## DEC-218 — Samia sérieuse après ses deuils, rang Commun maintenu jusqu’au III
+
+- **Statut : CANON, arbitrage local postérieur prioritaire.** Demandes mobiles 11026, 11041 et validation 11057 : après la mort du petit cousin, Samia ne rit plus et retrouve la réserve/sérieux du I après le village ; elle reste bienveillante et protectrice, sans devenir indifférente. Confession préparée 5408–5757, puis 12038–12170 : Samia apprend les cauchemars, garde le secret et exige qu’Hasol partage désormais ses rêves ; Iseria, Ray et Carmela étaient déjà informés.
+- **Arbitrage direct local de l’auteur, reçu après le plan :** **Samia reste Marcheuse du voile, rang Commun, jusqu’au livre III ; corriger la phrase Astrale du chapitre 9.** Ce n’est pas une citation de la source mobile. Les phrases 12370–12378 et les reformulations qui avancent son rang Astral au II sont remplacées sur ce champ seulement. Ses drames préparent l’évolution, sans révéler au II le mécanisme sang/âme/aspirations. Exécutrice astrale de rang Astral au III maintenue (DEC-160/181).
+- **Points :** cinq héros = 25 + 20 + 10 + 5 + 5 = **65 points de raid**, répartis en groupes admissibles, pas un groupe permanent de 65/50. L’hypothèse de 85 points du plan est levée. Ray reste Mage de feu Commun ; futur Stratège sans nouveau placement arbitré.
+
+## DEC-219 — Divination sous monopole impérial et secret partagé
+
+- **Statut : CANON, demande 5002, validation auteur 5068 ; chapitre 9 VIII.** Toute personne douée de divination doit se mettre au service exclusif de la couronne ; refus ou dissimulation volontaire passible de mort. Ce risque motive le silence d’Hasol et la promesse de Samia.
+- **Limites :** Hasol décrit des cauchemars sans expliquer la Rune de Vision. Le lecteur n’en reçoit toujours existence/nom/mécanisme qu’en conclusion du II (DEC-198/204). Aucun mécanisme policier universel, détection automatique ou savoir omniscient de l’empereur déduit.
+
+## DEC-220 — Griffons : enlèvement, rancœur résiduelle et vérité familiale
+
+- **Statut : CANON, auteur 11067/11083, validations 11112/11149 ; complété par DEC-233.** La guilde des Griffons sert les Astrea et a récupéré Ténébria auprès de ses parents en fuite. Armin conserve sa rancœur émotionnelle sans en comprendre la cause après l’effacement ; Iseria connaît les faits mais ne peut les expliquer sans révéler Ténébria. L’indice du chapitre 9 XI reste évasif.
+- **Révélation :** découverte des liens fraternels et explications d’Iseria ; distinguer apprendre l’histoire et recouvrer des souvenirs, qui nécessite la levée des restrictions racontée au 12. La variante d’un effacement unilatéral est remplacée par le consentement DEC-233.
+- **Portée :** précise la cause laissée ouverte par DEC-090, sans explication rétroactive au lecteur du I, ni complot ou lien avec la mort d’Armin ajouté. **Addendum de nom DEC-239 :** l’ancienne réserve Griffon d’Argent / Griffon ardent est levée ; nom canonique Griffon d'Argent fixé explicitement par l’auteur, sans seconde guilde.
+
+## DEC-221 — Fragment onirique ciblé du livre I avant Mémoire parfaite
+
+- **Statut : CANON, exception ciblée auteur 6507/6530, validation 6562, texte final 27311–27363.** Hasol voit le don des deux runes Énergie à une Yoon plus jeune, sans reconnaître cette scène comme un souvenir de sa première vie ; elle est certaine de ne pas l’avoir vécue dans son existence actuelle. Elle et Samia notent l’anomalie sans en comprendre la nature.
+- **Remplacement ciblé :** l’inaccessibilité absolue de toute scène du I avant la conclusion (DEC-131/132 et rappels) comporte désormais cette exception. Elle n’accorde ni mémoire conjugale, ni compréhension des boucles, ni rappel général du I. Transformation finale en Mémoire parfaite et absence d’omniscience DEC-197/198 inchangées ; aucun compteur de Vision rétabli.
+
+## DEC-222 — Déchirure et plafond des ensembles confirmé
+
+- **Statut : CANON, 11159–11219 ; arbitrage auteur final 13344.** Nouvel ensemble apparu avec les portails violets ; quatre pièces détruisent des PV maximaux à hauteur de **10 % des dégâts infligés par ensemble actif**, non restaurables par soins/régénération ; deux activations donnent 20 %. Maximum deux activations identiques par type d’ensemble de quatre pièces (DEC-099).
+- **Historique :** 13295–13321 envisageaient 20 % par ensemble ; ChatGPT reformule à 10 % en 13324, puis l’auteur fixe explicitement « bien mettre 10% par set » en 13344. Cette dernière intervention tranche ; ne pas attribuer le nouvel arbitrage à ChatGPT seul. Chapitre 9 validé 13328, composition explicitement confirmée 13344.
+- **Ray :** auteur 11229, validation 11246 : il connaît le plafond et ne suggère pas un troisième Fatal ; interlocuteur technique expert d’Hasol. Aucune nouvelle règle de cumul sur les ensembles de deux pièces. Introduction au I à traiter séparément si autorisée, pas réécriture narrative générale déduite de la note ChatGPT 13291.
+
+## DEC-223 — Optimisation collective, fiches et affixes du chapitre 10
+
+- **Statut : CANON des pièces/fiches validées, pas barème universel.** Fiches finales avant optimisation 27585–28138, après 29212–29763 ; chapitre 10 validé 30875. Yoon niveau 58, huit cercles, 4 Vitesse/4 Énergie ; Ray niveau 62, douze cercles, 8 Vitesse/4 Arcanique, Mage de feu ; Samia niveau 59, huit cercles, 4 Fatal/4 Vitesse. Fiches avant/après conservées ; exemplaires retirés et reçus à suivre séparément dans `runes.md` et `personnages.md`.
+- **Raretés connues et portée de la délégation :** 9025 fixait les anciennes runes de Samia violettes/épiques 6★ entre +9 et +12 ; la délégation des valeurs n’autorisait pas à remplacer librement cette rareté connue. **Exception locale postérieure DEC-238 :** R003/R006/R008 légendaires, cinq autres épiques, mêmes valeurs ; nouvel équipement après optimisation inchangé. Ce correctif ne constitue pas une règle universelle de rareté.
+- **Choix auteur :** fiches personnage après les runes (15420), références naturelles du niveau 60 adaptées aux niveaux sans formule connue (15462/15464). Principales PV % pour Yoon, ATK % pour Samia ; PA fixe pour Ray et optimisation de ses secondaires en % disponibles. **Mana et PA uniquement fixes**, principales et secondaires (15601–15645). Dialogue « Toujours plus de folie » et aversion de Yoon pour les mathématiques validés.
+- **Limites :** PV % et DEF % secondaires acceptés **pour les pièces validées** de ce lot ; aucune table universelle, plafond de renforcement ou distribution créé. Niveaux/naturels intermédiaires initialement proposés par ChatGPT, puis retenus dans le chapitre validé : ne pas prétendre à une progression mathématique. Objectif 80 %, arrondis des fiches et valeurs particulières ne fixent pas de loi. Auditer sommes et justification des critiques/DCC sans réintroduire les affixes CC/DCC retirés (DEC-098).
+
+## DEC-224 — Hasol au chapitre 10 : 44 runes et deux cadeaux paternels
+
+- **Statut : CANON de l’équipement validé.** Demandes 18532/18563, validation 18676 ; auteur 18685 demande 44 runes avec secondaires environ 80 % du parfait ; correction des cadeaux 19928–20244, validation 20244 ; base finale 28182–28966, chapitre validé 30875.
+- **État daté, vie 8 :** niveau 64, 44 cercles/44 runes +15, 40 pièces 6★ et quatre 5★ ; treize activations = 8 Vol de vie / 8 Arcanique / 8 Vitesse / 8 Fatal / 4 Déchirure / 4 Énergie / 4 Gardien. Pas bilan générique de fin du II ni transfert de ces objets entre vies. L’équipement 44/44 et treize bonus du 9 était déjà validé, sans imposer rétroactivement au 9 toutes les valeurs de la fiche du 10.
+- **Cadeaux conservés par attachement :** Fatal 6★ +15, ATK +160, VIT +8, PV +25, PA +60, résistance +6 % ; Gardien 6★ +15, DEF +160, PV +60, Mana +20, VIT +4, résistance +6 %. Dans la proposition, ils remplacent R033/R039 ; ne pas créer deux identités supplémentaires pour des objets existants. Les autres pièces visent la qualité secondaire déléguée, sans optimiser les deux cadeaux contre la volonté d’Hasol.
+- **Contrôle, non nouvelle formule :** naturels PV 13 200 / ATK 380 / DEF 270 / VIT 132 / Mana 3 800 / PA 2 350 ; fiche corrigée affichée PV 100 624 / ATK 5 289 / DEF 1 734 / VIT 811 / Mana 4 285 / PA 22 430. Préférer l’addition auditée des fiches aux premières propositions remplacées ; incohérences techniques à journaliser, pas valeurs incompatibles figées comme deux canons. IDs mobiles R001–R044 à raccorder aux IDs stables invisibles ; raretés à sourcer/déléguer, pas déduites des nombres isolés 25/15/4.
+
+## DEC-225 — Noir mobile, chapeau pratique et analyse du raid orange
+
+- **Statut : CANON, auteur 11255–11410, 15386, visuel 15715–15723 et fonction 16094.** Au 9, un démon lointain charge Samia et provoque la dispersion ; aucune explication sur le rouge à cet instant. Au 10, analyse commune du cauchemar : les démons dépassaient des chasseurs sombres et ciblaient leurs tenues rouges. Observation/interprétation de personnages, pas invisibilité magique du noir ni règle de tous les démons.
+- **Réponse :** cinq tenues noires pratiques favorisant la mobilité, armes adaptées ; armure/épée/bouclier de Zio. Iseria annonce « cadeau de mamie ». Hasol seule remplace son masque de démon par un chapeau conique noir à symbole Arcanique, inclinable contre les flashs des sorts ; pas bonus magique implicite.
+- **Pivot narratif :** « Tu ne pourras pas tous les protéger toute seule », Zio, est revécu en cauchemar ; optimiser soins de Yoon et incantations de Ray, pas seulement Hasol. Vagues facilement franchies après préparation, puis puissance insuffisante face au stellaire ; fin du 10 **12 DONG + 8 DING**, pas quatre morts de compagnons automatiquement déduites.
+
+## DEC-226 — Vente urgente des runes et calendrier orange
+
+- **Statut : CANON, 10864–10886 et demandes 15657/15676/15691, validation 15707.** Depuis les violets, Aimant accumule des pièces 4–6★ à potentiel intéressant ; Hasol sélectionne avec Œil, améliore des lots à +12 et vend volontairement à bas prix pour financer les équipements. Premier lot écoulé le jour même, acheteurs annonçant revenir le lendemain. Calendrier marqué en orange matérialisant l’échéance.
+- **Limites :** pas de prix universel, rentabilité garantie, marché sans risque ni réussite automatique d’amélioration ; l’aide commerciale d’Armin, proposition de la première version, n’est pas à restaurer automatiquement si absente de la version finale.
+
+## DEC-227 — Grossesse de Yoon, Steve Ardi et surprotection de Zio
+
+- **Statut : CANON, 30669–30875, 31069–31233 ; grossesse récente précisée 33938, validée 33954 ; chapitre 11 validé.** La grossesse motive secrètement la surprotection de Zio au 10, mais n’y est pas révélée au lecteur ; Hasol la découvre par des paroles réentendues dans le cauchemar du 11. Relation discrète avec Steve Ardi et promesse de marraine.
+- **Limites :** grossesse encore trop récente pour gêner mouvements/capacités, pas raison d’exclure Yoon du raid. L’inquiétude du frère est l’obstacle, pas une incapacité médicale inventée. Aucun terme, accouchement, sexe ou avenir de l’enfant déduit ; ne pas confondre avec le bébé Notos de la première vie d’Hasol.
+
+## DEC-228 — Carmela organise la rencontre ; soleil et ténèbres
+
+- **Statut : CANON, auteur 31246/33964 et version finale du 11 ; ressemblance et prénom 31286–31545.** Carmela contacte Ténébria et facilite la sortie clandestine sans informer l’empereur ; déjà connue comme grand-mère d’Hasol, elle ne révèle pas encore leur fraternité avant le 12. L’empereur ignore la coopération des deux Astrales.
+- **Rencontre :** ressemblance presque parfaite, yeux blancs de Ténébria ; celle-ci apprend à Hasol le sens « soleil » de son prénom. Ni preuve de fraternité déjà acquise ni réécriture du coup de foudre de Zio au I. Informations des personnages distinctes du secret d’auteur.
+
+## DEC-229 — Ténébria : Mage astrale, niveau 68 et 22 runes
+
+- **Statut : CANON, fiche/équipement validés par l’auteur 32886, repris 37588–38178.** Mage astrale, rang Astral, niveau 68, 22 cercles/22 runes **légendaires orange, 6★, +15** : 8 Vitesse / 8 Arcanique / 4 Déchirure / 2 Énergie. PV naturels 15 000, équipés 20 250 ; ancienne proposition à 15 880 PV remplacée.
+- **Contrat documentaire :** transcrire les 22 fiches détaillées et leurs états dans l’inventaire canonique, pas seulement des totaux ; présentation compacte et alternative explicite conformes à DEC-194. Aucune progression universelle de cercles des Astraux ni acquisition rétroactive au I déduite.
+
+## DEC-230 — Quatre actifs de Ténébria et coefficients Ténèbres
+
+- **Statut : CANON, validation des actifs 33819 puis coefficients 33893.** Tous d’élément **Ténèbres**, pas élément « astral » : Orbe astral monocible **300 % PA** ; Pluie astrale zone **600 % PA**, cinq vagues de 120 % ; Rayon astral **1 000 % PA**, cinq secondes à 200 %/s ; Sang astral, Vol de vie sur elle-même ou un allié, cumulable avec les ensembles.
+- **Portée :** Sang astral contribue à la victoire avec Hasol ; objectif futur du III : capacités offensives et Héritage permettent un style solitaire distinct. Aucun droit universel d’entrée solitaire en donjon déduit. Coûts en Mana, recharges, portée et paramètres non fixés restent **À DÉFINIR**, pas à compléter d’après les coefficients seuls.
+
+## DEC-231 — Neuvième vie : victoire stellaire puis Démon spectral
+
+- **Statut : CANON, demandes 34000–34151, 36838–36961, chapitre 11 V2 36978–39918 validé 39930.** Ténébria coopère clandestinement à la victoire contre le stellaire ; l’empereur la soumet ensuite à une épreuve délibérée, gardiens retirés. Boss différent de difficulté équivalente : **Démon spectral**, pas un second stellaire identique.
+- **Drame :** refus du repli de Ténébria lié à la peur des chaînes et de la pièce noire ; elle meurt. Un raid de fermeture est ensuite confié à Hasol, qui ferme le spectral puis rejoint Iseria pour le deuil : **12 DONG + 9 DING**. Ne pas supprimer ce raid propre à la V2 au profit de la V1 34162–36730.
+- **Remplacement ciblé DEC-213 :** affectation et placement désormais chapitre 11/vie 9, causalité d’épreuve impériale conservée ; pas réaffectation purement fortuite ni culpabilité morale d’Hasol validée. Le 10 est vie 8, pas destruction de la demeure après un boss déjà vaincu.
+
+## DEC-232 — Dixième vie : trente-huit lettres et Croissance Astrea
+
+- **Statut : CANON, demandes 40371–40721, chapitre 12 composé DEC-215, validation 43249.** Hasol **34 ans**, Ténébria **38 ans** ; **38 lettres**, pas les 36 de la première proposition. Deux carnets de grossesse, runes légendaires 4★ rangées sans précaution dans un tiroir, puis première lettre : Hasol reconnaît sa sœur avant les explications parentales.
+- **Évolution :** Croissance Astrea astrale s’active dès cette reconnaissance à partir des carnets et de la première lettre ; notification simultanée à Ténébria. Lui laisser lire les autres lettres, ne pas faire tout lire à Hasol ni lui attribuer leur contenu intégral par omniscience. DEC-144 maintenu sur la condition, placement précisé.
+- **Fin :** « Bonne nuit, petite sœur… » ; **aucun DONG/DING ni retour** au 12, vie 10 en cours. Ne pas extrapoler d’âges intermédiaires, dates de sauvegarde, possessions dans d’autres vies ou nouvelle grille globale 13–16.
+
+## DEC-233 — Emprise mentale consentie et levée aux retrouvailles
+
+- **Statut : CANON, arbitrage auteur 41092 (« armin avait validé ce choix »), dialogue corrigé 41096–41148, validation 41150 ; chapitre 12 X 42101–42207.** Armin savait ne pas supporter la séparation et risquer sa vie en cherchant sa fille ; il demande/accepte les restrictions mentales. Iseria ne les impose pas unilatéralement. Accord pour les lever lors du retour de Ténébria ; elle les lève pendant les retrouvailles.
+- **Remplacement ciblé :** précise DEC-139/220 ; souvenirs redevenus accessibles par la levée d’Emprise mentale, non parce qu’apprendre un fait rend automatiquement tous les souvenirs. Aucune durée, coût, portée générale ni effacement universel des émotions déduit.
+
+## DEC-234 — Ténébria émue au II et colère finale du chapitre 12
+
+- **Statut : CANON du chapitre 12 validé ; correction auteur 42688, cadrage 43228–43249.** Retrouvailles et sanglots privés remplacent l’assertion absolue de DEC-208 « de marbre durant tout le II » pour ces scènes. Ne pas supprimer automatiquement la future scène d’effondrement dans les bras de Ray au III : contexte différent.
+- **XI corrigée :** Ténébria connaît déjà une partie de l’histoire par les lettres, réclame avec colère les raisons de son enlèvement ; Armin évoque origines et divination d’Iseria. Le développement détaillé de cette divination est **réservé au 13** par le cadrage final, même si 42726 en proposait déjà un résumé explicatif. Fin du 12 inchangée au coucher des sœurs.
+
+## DEC-235 — Futurs documentaires : carnet collectif et préparation du 13
+
+- **Statut : CANON d’intentions reçues, pas chapitre intégré/rédigé.** III : carnet collectif Hasol/Ténébria/Samia, souvenirs complémentaires ; mémoire exacte n’assure pas interprétation juste (342, 5095–5187). Ne confère pas de souvenir conscient universel à Samia.
+- **Préparation du 13 :** demandes auteur 42674–42698 : disparition matinale, retour trois heures plus tard avec Carmela après saccage du palais et quasi-meurtre de l’empereur ; séjour chez les Shun, révélation privée des sévices que Carmela ignorait. Demande 43091 : Zio torturé, incapable de combattre, procès à venir, Yoon avertissant Hasol ; soutien des sœurs. Cadre validé 43228–43249 : ces événements ne sont pas ajoutés au 12.
+- **Limites :** scènes ChatGPT 42754–42998 et 43097–43215 matériaux de préparation seulement ; procès/libération, modalités de réconciliation et découpage global 13–16 non fixés en bloc. Aucun GO actuel pour rédiger/intégrer le 13 ; conclusion du II et secrets du III conservés sauf remplacements explicites.
+
+## DEC-236 — Neuf références visuelles, quatre contenus et usage limité
+
+- **Statut : réception/design, pas source autonome de canon.** Lot recensé dans le plan fusionné : cinq copies identiques « Alignement de cinq personnages en noir.png » (répertoires Hasol/Ray/Samia/Yoon/Zio), deux copies identiques « Confrontation des doubles royales.png » (Hasol/Ténébria), « Fiche de référence de Ténébria.png » et « Planche de personnage Ténébria en robes d’Iseria.png » sous `../references-visuelles/`. Conserver les neuf originaux et doublons, pas suppression/déplacement implicite.
+- **Validations textuelles :** 31421, 31434 (« Je garde les deux planche de tenue »), 31447/31455 ; Ténébria ne porte que des tenues sombres jusqu’au III (31434). Les visuels raccordent silhouettes et vêtements, pas nom de classe, pouvoir ou propriété historique d’une robe déduit d’une légende d’image. Argenté de Samia à rattacher aux validations textuelles déjà reçues (DEC-154), pas à la seule image.
+- **Limites :** liens de design/documentation autorisés, aucune illustration narrative dans le roman ou ses exports ; fenêtres système seules font exception (DEC-101/103). Origine/droits précis restent à documenter avant exploitation externe ; aucune licence déduite d’une inspiration Epic Seven.
+
+## DEC-237 — Dernier Rempart du chapitre 10 : trois pour cent conservés, échec sans sacrifice
+
+- **Statut : CANON, arbitrage direct local postérieur au plan.** L’auteur précise après la question de raccord : **réglage pour conserver 3 % des PV au chapitre 10 ; échec faute de Mana sans consommation de PV**. Source locale, pas citation mobile fabriquée. Tranche mobile conflictuelle : demande 27161, version du 10 sélectionnant 0 %, puis proposition explicative après 40871 ; l’arbitrage local prime.
+- **Application :** ne pas conserver 0 % sélectionnés dans la tentative du 10 ; distinguer réglage voulu, lancement impossible et dommages d’une attaque ultérieure. Aucun PV sacrifié par la tentative échouée ; ne pas faire des 3 % de sélection la preuve d’un sacrifice exécuté. Le coût numérique en Mana reste **À DÉFINIR**, ni valeur ni formule ni conséquence universelle d’échec inventée.
+- **Compatibilité DEC-071 :** sacrifice réglable ; conserver 0 % reste fatal et correspond au sacrifice réussi du dénouement du I, pas au réglage du 10 du II. La demande auteur 40871 autorise un lot explicatif ciblé des fenêtres d’utilisation du I et leurs dérivés, séparé de l’import 8–12, sans réécrire son issue. Jauge/boutons ChatGPT non validés graphiquement par simple déduction. Cette consignation n’atteste ni cette correction du I ni une génération effectuée.
+
+## DEC-238 — Ancien équipement de Samia au chapitre 10 : trois légendaires, cinq épiques
+
+- **Statut : CANON, nouvel arbitrage explicite local de l’auteur via question.** Réponse reçue : **« Trois légendaires, cinq épiques »**. Application aux huit runes de Samia **avant** l’optimisation du chapitre 10 : repères mobiles **R003, R006 et R008 légendaires (orange)** ; **R001, R002, R004, R005 et R007 épiques (violettes)**. Ces repères sont locaux à cet inventaire de Samia, pas des IDs globaux ni ceux d’Hasol ou Ray.
+- **Provenance antérieure conservée :** `../docs/conversation/30_11_2026.txt:9025` fixait les anciennes runes de Samia **6★ violettes entre +9 et +12**, tout en déléguant les valeurs adaptées à sa classe. Il ne s’agissait donc pas de raretés inconnues librement attribuables. Les fiches ultérieures de R003/R006/R008 à +9 présentent quatre secondaires (notamment 21079–21149) : incompatibilité avec huit pièces épiques selon les paliers DEC-006/178. L’auteur tranche maintenant en autorisant le remplacement documentaire de la rareté de ces **trois seules pièces**, plutôt qu’une modification de leurs valeurs. La source 9025, l’ancien choix et les versions restent intacts et historiques sur ce champ remplacé.
+- **Invariants :** mêmes ensembles, étoiles, améliorations, principales, secondaires et valeurs ; aucun nouveau gain ou acquisition raconté. Le **nouvel équipement après optimisation reste inchangé**. Cette correction rétrospective de référence n’est ni une transformation narrative des runes, ni une montée de rareté par amélioration ordinaire, ni une nouvelle règle universelle. Samia conserve son rang de classe Commun selon DEC-218, distinct de la rareté des objets.
+- **Application déléguée :** backend pour inventaire/ledger et mapping des identités stables ; intégration pour métadonnées, bulles, transcriptions et dérivés. La présente entrée et son rappel dans `../AGENTS.md` consignent l’arbitrage uniquement, sans attester ces mises à jour ni leur génération. Aucun autre fichier modifié dans ce sous-lot documentaire, aucun commit/push.
+
+## DEC-239 — Nom canonique du Griffon et harmonisation locale
+
+- **Statut : CANON, demande explicite locale de l’auteur : « Griffon d'Argent , fait l'harmonisation ».** Cette source est l’échange local, pas une citation ajoutée à l’archive mobile. Le nom canonique est **Griffon d'Argent** ; les variantes *Griffon ardent* désignent la même guilde, pas une seconde organisation ni un changement de nom raconté.
+- **Réserves levées :** contradiction de nom de DEC-124 et réserve de DEC-220 ; les citations et repères historiques, notamment l’auteur à 75430, restent intacts dans leur formulation. Les références actives appliquent désormais le nom arbitré.
+- **Application :** trois substitutions littérales dans la prose du chapitre 12 du II, hors fenêtres ; aucun autre changement narratif. Synchronisation de `../AGENTS.md`, `../PLAN_LIVRE_II.md`, `personnages.md`, `chronologie.md`, `pistes.md` et des notes de réception/intégration/contrôle concernées. Journal et périmètre : `../docs/harmonisation_griffon_argent.md`.
+- **Limites :** livre I, archives de conversation, visuels, fenêtres et dérivés préservés ; aucun nouveau fait, pouvoir, scène du 13, commit/push ou publication. Les résultats des tests de ce sous-lot restent à attester par le contrôle final de l’orchestrateur.
+
 ## Questions de système toujours ouvertes
+
+**Priorité DEC-215–239 :** import local 8–12 autorisé mais réalisation à attester séparément ; Samia Commune jusqu’au III, Dernier Rempart du 10 à 3 % conservés sans PV consommés en cas d’échec faute de Mana. Fragment onirique du I ciblé admis, rangs/équipements datés et PV %/DEF % des pièces validées ne créent pas de tables universelles. Nom Griffon d'Argent résolu par DEC-239 ; paramètres absents et procès futur restent réservés.
 
 **Addendum DEC-214 :** le raccord Ray de DEC-205 est résolu : Mage de feu Commun aux chapitres 6–7. Toute mention ci-dessous d’un Ray rare imposé en vie 4 est historique et remplacée ; seul le placement futur du Stratège reste à définir.
 
@@ -2077,7 +2227,7 @@
 **Priorité DEC-197 :** la conclusion n’attend plus d’arbitrage de séquence ou de retour final. Les mentions anciennes de cumul des livres ne permettent plus un compteur partagé Hasol/Ténébria ; seuls calendrier, livres distincts/relectures et consommation intermédiaire de Vision restent non précisés sur ce point.
 
 - Barème numérique des gains secondaires, au-delà des choix individuels consignés pour les deux cadeaux ; règle d’apparition résolue par DEC-006.
-- Bornes de PA et renforcements PA/plafond d’ensembles résolus par DEC-099 ; deux fiches et Attaque % secondaire confirmés par DEC-100. Courbe PA +1 à +14, probabilités des renforcements, PV %/Défense % en secondaires et classes futures hors **Ray Stratège runique rare en vie 4** restent ouvertes. Cette classe ne modifie pas le livre I ; le retrait CC/DCC est résolu par DEC-098.
+- Bornes de PA et renforcements PA/plafond d’ensembles résolus par DEC-099 ; deux fiches et Attaque % secondaire confirmés par DEC-100. Courbe PA +1 à +14 et probabilités des renforcements restent ouvertes. PV %/Défense % secondaires admis sur les pièces validées DEC-223/224/229, sans table universelle ; classes futures à arbitrer hors placements explicitement fixés. L’ancien **Ray Stratège runique rare en vie 4** est remplacé par DEC-214, sans nouveau placement futur ; le retrait CC/DCC est résolu par DEC-098.
 - Ordre des opérations et arrondis des bonus d’ensemble.
 - Reliquat d’éliminations après les huit paliers rétroactifs de Croissance runique.
 - Durée, coût et portée de Chant (DEC-074), fréquence globale des runes, distributions d'étoiles hors exemple niveau 30 et dépendance éventuelle étoiles/grade (DEC-077), cumul du seuil de livres et report des cercles entre vies (DEC-079).

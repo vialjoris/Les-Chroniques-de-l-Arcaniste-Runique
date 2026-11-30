@@ -4,15 +4,16 @@
 
 **Auteur : Joris VIAL.**
 
-Projet de roman de fantasy LitRPG en **trilogie**. Les livres I et II comportent chacun seize chapitres ; le plan détaillé du livre II est validé, avec les arbitrages récents consignés jusqu’à DEC-171, sans drame encore ouvert. Le nombre de chapitres du livre III reste à définir.
+Projet de roman de fantasy LitRPG en **trilogie**. Les livres I et II sont prévus en seize chapitres chacun. Les dernières décisions de l’auteur et les états par vie figurent dans les références actives du livre II ; les anciens plans restent des traces historiques lorsqu’un arbitrage les remplace. Le nombre de chapitres du livre III reste à définir.
 
 ## Documents de référence
 
 - [`livre_1_l_ascension_d_une_legende_oubliee.md`](livre_1_l_ascension_d_une_legende_oubliee.md) : manuscrit unique du livre I, *L’Ascension d’une légende oubliée* ; chaque chapitre conserve son statut de validation propre.
-- [`livre_2_le_vertige_des_vies_oubliees.md`](livre_2_le_vertige_des_vies_oubliees.md) : manuscrit unique du livre II, *Le Vertige des vies oubliées* ; chapitres 1 à 3 validés et intégrés. Les ajouts de Croissance aux sections III/VII du chapitre 1 restent à relire. Voir les notes d’intégration des chapitres [1](docs/integration_livre_2_chapitre_1.md), [2](docs/integration_livre_2_chapitre_2.md) et [3](docs/integration_livre_2_chapitre_3.md). Aucun chapitre 4 ni publication autorisé (DEC-184).
+- [`livre_2_le_vertige_des_vies_oubliees.md`](livre_2_le_vertige_des_vies_oubliees.md) : manuscrit unique du livre II, *Le Vertige des vies oubliées* ; **douze chapitres validés et intégrés localement**, 189 sections et 199 fenêtres. L’auteur confirme aussi tous les chapitres déjà commités validés. Sélection et périmètre dans le [plan d’intégration](docs/plan_integration_conversation_30_11_2026.md) ; les anciennes notes des chapitres [1](docs/integration_livre_2_chapitre_1.md), [2](docs/integration_livre_2_chapitre_2.md) et [3](docs/integration_livre_2_chapitre_3.md) restent des historiques. Aucun chapitre 13 rédigé ni publication autorisés par cette réception.
 - [`PLAN_DIRECTEUR.md`](PLAN_DIRECTEUR.md) : plan narratif, jalons validés et questions ouvertes.
 - [`PLAN_LIVRE_II.md`](PLAN_LIVRE_II.md) : plan validé en seize chapitres pour les vies 2–12, avec une courte conclusion en vie 13 ; paramètres de mise en scène encore à préparer.
 - [`docs/integration_livre_2.md`](docs/integration_livre_2.md) : audit de la nouvelle transmission mobile, décisions retenues et limites.
+- [`docs/reception_conversation_30_11_2026.md`](docs/reception_conversation_30_11_2026.md) : versions importées et journal des raccords des chapitres 8–12 ; [contrôles et limites de livraison](docs/controle_integration_30_11_2026.md).
 - [`lore/decisions.md`](lore/decisions.md) : décisions de l’auteur et limites de leur validation.
 - [`lore/personnages.md`](lore/personnages.md) : fiches, compétences et historique des personnages.
 - [`lore/systeme.md`](lore/systeme.md) : règles LitRPG, Mana, cercles et compétences.
@@ -20,6 +21,7 @@ Projet de roman de fantasy LitRPG en **trilogie**. Les livres I et II comportent
 - [`lore/chronologie.md`](lore/chronologie.md) : événements racontés et jalons futurs, séparés.
 - [`lore/pistes.md`](lore/pistes.md) : propositions non validées, dont les courbes de cercles envisagées.
 - [`source.md`](source.md) : provenance des inspirations et limites de transposition.
+- [`references-visuelles/README.md`](references-visuelles/README.md) : index des nouveaux designs reçus le 30 novembre ; variantes et copies préservées, sans illustration ajoutée au roman.
 - [`AGENTS.md`](AGENTS.md) : consignes éditoriales et contrôles avant rédaction.
 - [`style.css`](style.css) : présentation des fenêtres HTML du système.
 
@@ -78,7 +80,7 @@ En fin du 12, Hasol vient d’avoir **vingt-cinq ans**, est une artisane reconnu
 
 Le chapitre 13 développe leur vie sur plusieurs années : amour réciproque d’Hasol et Zio, transmission de Samia (détection des pièges par Œil et Main runique pour les coffres), puis mariage intime vers **vingt-huit ans** et vie commune apaisée. Les nouveaux choix sont consignés dans DEC-105 ; les raccords descriptifs distincts des premiers chapitres sont suivis par DEC-106.
 
-La fin du livre I est désormais documentée dans DEC-111 à DEC-116 : trois compteurs de Croissance séparés, seize cercles acquis au 15, Siphon runique au niveau 40, deuils et grossesse au 16. **Yoon, Ray et Samia survivent** à la bataille orange ; Zio se sacrifie. Le réveil à seize ans figure **en épilogue du I, la veille de la Révélation**, sans déplacer automatiquement les retours ultérieurs. Le dossier Ténébria distingue l’origine des portails validée des scènes proposées par ChatGPT. Paramètres de compétences, affixes finaux et devenir de l’enfant non fixés restent explicitement ouverts.
+La fin du livre I est désormais documentée dans DEC-111 à DEC-116 : trois compteurs de Croissance séparés, seize cercles acquis au 15, Siphon runique au niveau 40, deuils et grossesse au 16. **Yoon, Ray et Samia survivent** à la bataille orange ; Zio se sacrifie. Le réveil à quinze ans figure **en épilogue du I, la veille des seize ans et de la Révélation**, sans déplacer automatiquement les retours ultérieurs. Le dossier Ténébria distingue l’origine des portails validée des scènes proposées par ChatGPT. Paramètres de compétences, affixes finaux et devenir de l’enfant non fixés restent explicitement ouverts.
 
 Les encadrés éditoriaux de lore en début et fin de chapitre sont retirés (DEC-091), sans supprimer les vraies fenêtres du système. Une partie de lore consultable en fin de livre reste à définir. L’inspiration visuelle du design des personnages d’*Epic Seven* est déclarée dans [`source.md`](source.md).
 

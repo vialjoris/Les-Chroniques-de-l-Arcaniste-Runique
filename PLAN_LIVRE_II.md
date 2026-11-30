@@ -1,5 +1,88 @@
 # Le Vertige des vies oubliées — Plan du livre II en seize chapitres
 
+## Référence active — réception du 30 novembre 2026, chapitres 8–12
+
+**Livraison locale achevée : douze chapitres intégrés, 189 sections, 199 fenêtres /
+398 SVG ; 130 tests réussis sur corpus stable.** Voir la
+[réception](docs/reception_conversation_30_11_2026.md) et les
+[contrôles indépendants](docs/controle_integration_30_11_2026.md). Les réserves de
+la réception documentaire initiale ci-dessous décrivent son périmètre, pas un
+import encore à réaliser. Aucun chapitre 13, commit ou push.
+
+**CANON reçu et intégration locale autorisée par le GO actuel.** L’auteur confirme la validation de tous les chapitres déjà commités, y compris le 5 et les retouches commitées du 1, ainsi que des textes transmis jusqu’au 12. Cette réception documentaire ne certifie ni l’achèvement de l’import parallèle, ni les dérivés ou tests du nouveau lot. Aucun chapitre 13 rédigé/importé, aucun commit/push. Sélection et exclusions : [plan d’intégration](docs/plan_integration_conversation_30_11_2026.md). Source : `docs/conversation/30_11_2026.txt` ; voir le registre `lore/decisions.md`, entrées de réception du 30 novembre par sujet.
+
+**Priorité :** cette section et la grille active de `lore/chronologie.md` remplacent uniquement les titres, placements, états et hypothèses explicitement affectés. Les sections datées suivantes restent des traces historiques sur ces champs : ne pas y reprendre « aucun chapitre 8 », Ray rare en vie 4, reconnaissance à trente ans, condamnation répétée au 12 ou absence de validation du 5. Les autres canons, les inconnues et les révélations réservées au III subsistent.
+
+### Grille active des textes validés, sans extrapolation des sauvegardes
+
+| Vie | Chapitres / titres retenus | Issue attestée |
+|---|---|---|
+| 2 | 1–3 — textes existants | Mort de Ray face au loup alpha ; 12 DONG + 2 DING. |
+| 3 | 4 — Cette fois, avec moi ; 5 — Le village sur la carte | Ray sauvé, fiançailles et Anneau fin du 4 ; Aimant au 5 ; Samia meurt ; 12 DONG + 3 DING. |
+| 4 | 6 — Préparer une place pour les vivants | Samia sauvée ; mariage interrompu, Iseria emmenée ; 12 DONG + 4 DING. |
+| 5 | 7 — Le poids du sang | Carmela sauve Iseria, rupture imposée avec Ray ; mort d’Orven ; 12 DONG + 5 DING. |
+| 6 | 8 — Les signes que l’on ne voit pas | Orven guéri mais atelier perdu ; Zéphyr mort sans retour ; Armin tué par le séisme ; 12 DONG + 6 DING. |
+| 7 | 9 — Le poids des secrets | Armin sauvé ; Elric amputé et cousin de Samia mort ; échec avant le boss orange, capitale dévastée, parents introuvables ; 12 DONG + 7 DING. |
+| 8 | 10 — La force d’un groupe | Optimisation collective, premières vagues faciles ; échec contre le Démon stellaire ; 12 DONG + 8 DING. |
+| 9 | 11 — Le soleil et les ténèbres | Victoire avec Ténébria contre le stellaire ; mort de Ténébria dans une autre épreuve orange ; Hasol ferme le spectral puis rejoint Iseria dans le deuil ; 12 DONG + 9 DING. |
+| 10 | 12 — Trente-huit lettres | Hasol 34 ans, Ténébria 38 ans ; reconnaissance des sœurs et retrouvailles ; pas de retour, vie en cours. |
+
+Âges, niveaux et cercles des points de réveil restent **À DÉFINIR** lorsqu’ils ne sont pas donnés par les textes. Ne pas recopier les chiffres des anciennes grilles DEC-145 ni déduire une nouvelle table 13–16 de ce décalage.
+
+### Chapitre 8 — Les signes que l’on ne voit pas
+
+**Texte validé :** 2967–4629, quinze sections ; validation auteur 4796. Ne pas ajouter l’ouverture du 9 accolée à 4631–4771.
+
+- Le rêve revient à l’atelier : toux, infusion et impôt. Iseria soigne Orven à temps ; cela n’empêche pas la saisie impériale punitive de l’atelier pour l’impôt négligé. Hasol et Carmela ne parviennent pas à le récupérer ; Orven refuse un nouvel atelier, attaché au souvenir de son épouse, et prend sa retraite.
+- Zéphyr meurt dans un autre raid **bleu** ; Samia apprend sa mort après son propre raid. Sa colère et la résonance émotionnelle d’Hasol ne provoquent aucun retour. **Samia reste Marcheuse du voile de rang Commun jusqu’au III**, selon l’arbitrage local actuel.
+- Armin voyage seul et fait un détour de condoléances. Monts de Valdren : nom délégué, pas géographie complète inventée. Séisme et mort d’Armin terminent la vie 6.
+
+### Chapitre 9 — Le poids des secrets
+
+**Texte validé :** 11424–13272, vingt sections ; validations 13328/13344. Déchirure : corriger à 10 % par ensemble. L’ancienne phrase avançant Samia au rang Astral est remplacée par l’arbitrage local la maintenant commune.
+
+- Hasol rêve du détour d’Armin et du cousin partant pêcher au lac ; elle protège son père mais néglige l’autre indice. Elric est amputé après une blessure de wyvern empoisonnée ; le cousin de Samia meurt à la pêche, sans scène détaillée à inventer.
+- Samia ne rit plus après cette perte, mais reste bienveillante ; elle exige le partage des futurs cauchemars. Iseria, Ray et Carmela les connaissaient déjà. Armin cuisine le lapin aux figues, Iseria apporte plantes/aromates, Hasol chasse et demande la recette à son père.
+- La divination est réservée à la couronne : refus ou dissimulation volontaire passible de mort ; ce contexte politique ne révèle pas Vision. Le raid orange n’atteint pas le boss ; Hasol découvre ensuite la capitale et la demeure détruites sans connaître le sort de ses parents.
+
+### Chapitre 10 — La force d’un groupe
+
+**Texte validé :** 27211–30661, vingt sections ; validation 30875. Retirer seulement le marqueur d’illustration 29196 et les notes hors manuscrit.
+
+- Rêve exceptionnel du don de deux Énergie à Yoon jeune : fragment du I reçu sans identification de sa première vie, sans mémoire conjugale ni omniscience. Samia aide à analyser les cauchemars et l’équipement négligé des compagnons.
+- Instantanés : Hasol niveau 64, **44 cercles/44 runes +15**, 40 pièces 6★ et quatre 5★ ; treize activations, **8 Vol de vie / 8 Arcanique / 8 Vitesse / 8 Fatal / 4 Déchirure / 4 Énergie / 4 Gardien**. Cadeaux d’Armin conservés. Yoon 58/huit cercles, Ray 62/douze cercles/**Mage de feu Commun**, Samia 59/huit cercles/**Marcheuse du voile commune**. Fiches et transitions matérielles : `lore/personnages.md` et `lore/runes.md`, pas copie des affixes ici.
+- Revente rapide de runes 4–6★ améliorées à +12 pour financer les nouveaux équipements ; premier lot vendu dès le premier jour. Tenues et armes noires offertes par Carmela via Iseria ; chapeau à symbole Arcanique pour Hasol seule, contre les flashs sans bonus magique implicite. Le rouge attirant les démons reste une analyse des personnages.
+- Deux groupes distincts coopèrent dans le raid orange à 400 points ; aucune équipe permanente de cinq héros à 65 points. Vagues faciles, puis boss trop puissant.
+- **Dernier Rempart — arbitrage local prioritaire : 3 % de PV conservés / 97 % sacrifiés sélectionnés ; échec faute de Mana, aucun PV sacrifié par cette tentative.** Une blessure ultérieure n’est pas un sacrifice accompli. Ne pas conserver le réglage 0 % de la variante ChatGPT. Zio surprotège Yoon ; la grossesse reste cachée au lecteur et à Hasol dans ce chapitre.
+
+### Chapitre 11 — Le soleil et les ténèbres
+
+**Texte validé V2 :** 36978–39918, vingt-sept sections ; validation 39930. V1 34162–36730 remplacée, pas scènes supplémentaires.
+
+- Cauchemars : champ de bataille figé, audition focalisée sur Yoon enceinte ; tristesse inexpliquée et geste au ventre d’Hasol, sans mémoire conjugale récupérée. Puis refus impérial de laisser Ténébria aider au raid pour éprouver Hasol. Ce ne sont pas des pouvoirs conscients de gel du temps ou de lecture générale des secrets.
+- Yoon fréquente discrètement **Steve Ardi**, connu de l’Académie ; Zio sait déjà. Yoon avoue un retard et Hasol obtient la promesse de devenir marraine. Grossesse de la trajectoire rêvée et incertitude actuelle de Yoon restent distinctes.
+- Hasol désamorce la méfiance de Zio par leur amitié et cette promesse. Carmela contacte Ténébria directement, sans solliciter l’empereur ; sortie clandestine, coopération des Astrales inconnue de lui. Zio est vu par Ténébria comme un espion, contrairement à l’expérience d’Hasol.
+- Rencontre miroir : seuls les yeux blancs de Ténébria diffèrent ; Hasol blanc/or, Ténébria noir/argent. Ténébria lui apprend que Hasol signifie « soleil ». Ténébria ne porte que des tenues sombres jusqu’au III ; robe majestueuse pour cette rencontre, deux planches de référence conservées. Sa ressemblance explique la curiosité de Zio sans effacer son amour du I ; parenté encore inconnue des sœurs.
+- Ténébria **Mage astrale**, niveau 68, 22 cercles, 22 runes légendaires 6★ +15 ; compétences et coefficients dans `lore/systeme.md`. Sang astral permet avec les deux Vol de vie d’Hasol de récupérer 100 % des dégâts infligés, sans invincibilité ; victoire contre le stellaire sans sacrifice de Zio.
+- L’empereur écarte ses Gardiens habituels et l’envoie vers un autre orange, **Démon spectral**, de difficulté équivalente. Sa peur des chaînes et de la pièce noire motive son refus du repli ; pas toutes les informations d’Hasol. Après l’annonce de sa mort, **Hasol participe au raid de fermeture du spectral** avant le deuil partagé avec Iseria et les neuf DING.
+
+### Chapitre 12 — Trente-huit lettres
+
+**Texte composé validé :** 41151–42655, quatorze sections ; remplacer XI 42209–42298 par **42702–42750** ; validation finale 43249. Fin : **« Bonne nuit, petite sœur… »**, sans DONG/DING ajoutés.
+
+- Rêves d’enlèvement de Ténébria, de l’aile secrète et du retrait de Zio du raid ; découverte de deux carnets et **38 lettres**. Hasol reconnaît sa sœur dès la première lettre ; elle lui laisse les trente-sept autres.
+- **Croissance Astrea astrale s’active à cette reconnaissance**, notification simultanée à Ténébria ; propres compteurs, bénéfice lorsque même groupe, pas droit d’entrée en duo au donjon.
+- Réunion avec les parents ; **Emprise mentale demandée/acceptée par Armin**, restrictions levées par Iseria aux retrouvailles. Apprentissage des faits, levée des restrictions et souvenirs retrouvés ne sont pas synonymes. La haine du Griffon persistait sans explication consciente ; nom harmonisé en **Griffon d'Argent** selon DEC-239, sans seconde guilde créée.
+- Les raisons impériales sont abordées via la divination dans XI corrigée ; **son explication détaillée reste réservée au 13**. Les sanglots privés/retrouvailles validés remplacent l’interdit absolu « Ténébria de marbre pendant tout le II », sans supprimer sa future scène avec Ray au III.
+
+### Réserves futures : aucun texte du 13, pas nouvelle grille globale 14–16
+
+- Matériaux 42754–42998 et 43097–43215 : futur seulement. Disparition/retour avec Carmela, révélation des sévices, installation chez les Shun ; Carmela ignorait les maltraitances. Zio torturé, incapable de combattre, en attente de procès ; Yoon avertit Hasol. Issue du procès et découpage précis ouverts.
+- III : carnet collectif Hasol/Ténébria/Samia ; souvenirs complémentaires, mémoire exacte sans interprétation infaillible (342, 5095–5187). Révélations d’âme, Héritage, filiations et fins déjà consignées restent réservées au III.
+- Vies 11–12 et conclusion : conserver les futurs non remplacés (Zio mort/Yoon survivante et funérailles ; Vision → Mémoire parfaite, ultime retour à seize ans, notification et promesses, battement de cœur à raccorder), **sans les présenter comme racontés ni réaffirmer une répartition complète des chapitres 13–16**. Les placements anciens ci-dessous sont historiques là où les chapitres 8–12 les remplacent.
+
+## Historique des plans et réceptions antérieurs — lire les remplacements actifs ci-dessus
+
 ## Actualisation prioritaire — suite mobile, DEC-202 à DEC-213
 
 Source relue intégralement : `docs/conversation/28_11_2026.txt:1–17431` ; [note de réception et raccords](docs/reception_suite_conversation_28_11_2026.md). **Cet addendum prime les champs remplacés des blocs suivants**, conservés comme historique de préparation. Il ne valide pas une nouvelle grille complète ni des paramètres absents. Intégration locale 5/6/7 et corrections journalisées autorisées par la demande actuelle ; pas d’attestation d’import effectif ici, pas de chapitre 8 rédigé ni publication/commit/push.
@@ -176,7 +259,7 @@ n’est fixé par cet addendum. Aucune rédaction ou publication autorisée.
 
 ### Réserves communes avant rédaction
 
-- **CONTRADICTION de nom :** l’auteur écrit *Griffon Ardent* pour le secret maternel ; le I validé et DEC-080 nomment *Griffon d’Argent*. Ne pas les fusionner, créer une seconde guilde ou corriger le I sans arbitrage.
+- **Nom résolu — DEC-239 :** Griffon d'Argent, conformément à l’arbitrage local de l’auteur. L’ancien *Griffon Ardent* reste une provenance historique du secret maternel, pas une seconde guilde ; le I reste inchangé.
 - **Équipes — DEC-214 :** donjon permanent = 3–5 membres, 50 points maximum. Hasol 25 + Yoon légendaire 20 + Ray Commun 5 = **50** ; cette compatibilité ne crée pas un trio permanent. Au 6, Ray/Yoon/Zio = **35** et les cinq héros réunis = **65 points de raid**, pas un groupe légal à 50. Le futur Stratège rare n’est plus placé en vie 4 ; ne pas relever implicitement les plafonds.
 - **Elric Arowell — DEC-140 :** Porte-bouclier commun, 5 points, **42 ans et niveau 45** à sa rencontre avec Hasol. Avec Hasol 25 et Yoon 20, il permet une formation exacte à 50 points ; cette compatibilité ne rend pas le trio permanent et n’ajoute pas Ray ou Zio au-delà du plafond.
 - Le vétéran obligatoire et les unités d’entraînement de 100 points sont des **PROPOSITIONS de ChatGPT**, non des règles nouvelles validées. Elric est désormais le mentor nommé par DEC-140 ; cela ne valide ni une obligation universelle d’encadrement ni une équipe permanente Hasol/Yoon/Elric.
@@ -289,7 +372,7 @@ Les numéros de chapitre, titres, ordre et répartition des vies ci-dessous sont
 - **À DÉFINIR :** âge, internat et atelier dans le calendrier, cause du décès et modalités de la nouvelle. Ne pas inventer une attaque du Griffon ou l’échec d’un sauvetage d’Orven nécessairement entrepris dans cette vie.
 - **Reprise proposée — 16 à 24 ans :** donner à l’internat et aux absences une place réelle ; maintenir la proximité de Ray par des rencontres ou échanges, sans le réduire à un prétendant en attente. Le voyage fatal d’Armin se placerait vers les 24 ans d’Hasol ; l’âge reste proposé.
 
-### Chapitre 8 — Trois jours loin des affaires
+### Chapitre 8 — Trois jours loin des affaires — placement historique remplacé, non actif
 
 **Vie 6 ; sauvetage d’Armin.**
 
@@ -300,7 +383,7 @@ Les numéros de chapitre, titres, ordre et répartition des vies ci-dessous sont
 - **À DÉFINIR :** *Ardent/Argent*, durée et lieu des vacances, refus d’escorte éventuel. Ne pas ajouter une catastrophe confirmant le cauchemar sur l’itinéraire : ChatGPT seul la propose. Ni mémoire effacée ni parenté impériale révélées ici sans validation.
 - **Reprise proposée — vers 24 ans :** situer les vacances avant l’échéance du voyage fatal proposé pour la vie précédente. Laisser Hasol choisir sa famille sans faire de Ray un rival de son père ou de Zio ; préserver ensuite plusieurs années de bonheur familial.
 
-### Chapitre 9 — La limite d’une Astrale
+### Chapitre 9 — La limite d’une Astrale — placement historique remplacé, non actif
 
 **Vie 6 ; jusqu’à environ trente-quatre ans.**
 
@@ -311,7 +394,7 @@ Les numéros de chapitre, titres, ordre et répartition des vies ci-dessous sont
 - **À DÉFINIR :** composition de l’opération, niveaux, équipement, compteurs, destin des alliés. Le sacrifice de Zio du I n’est pas à reproduire automatiquement.
 - **Reprise proposée :** montrer la durée jusqu’aux 34 ans par quelques scènes d’artisanat, de repas et de coopération avec Ray. Le lien demeure important sans constituer un couple établi. La défaite porte sur une vie réellement vécue, pas sur un parcours uniquement consacré à la puissance.
 
-### Chapitre 10 — Le temps qu’on ne possède pas
+### Chapitre 10 — Le temps qu’on ne possède pas — placement historique remplacé, non actif
 
 **Vie 7.**
 
@@ -322,7 +405,7 @@ Les numéros de chapitre, titres, ordre et répartition des vies ci-dessous sont
 - **DRAME CANON — DEC-145 :** au retour, plusieurs portails ont dévasté la ville malgré l’alerte limitée de Samia et l’insuffisance des défenseurs. La demeure Shun est détruite ; Hasol ignore le sort d’Armin et Iseria. Le choc déclenche le retour avant toute réponse. Origine de la connaissance du donjon et modalités des combats restent à préparer ; pas de carte parfaite de première vie.
 - **Reprise proposée :** conserver l’épisode du donjon à un âge non fixé et obligatoirement avant le niveau 30. Placer la confrontation vers 34 ans est proposé, mais ne préjuge ni de son résultat ni des pertes. Ray peut participer aux choix et contester les priorités d’Hasol ; aucune scène sentimentale nouvelle obligatoire.
 
-### Chapitre 11 — La mort d’une inconnue
+### Chapitre 11 — La mort d’une inconnue — placement historique remplacé, non actif
 
 **Vie 8, placement actualisé par DEC-135 ; drame validé par DEC-123.**
 
@@ -333,7 +416,7 @@ Les numéros de chapitre, titres, ordre et répartition des vies ci-dessous sont
 - **CANON — DEC-145 :** le raid auparavant réussi par Hasol, Yoon et leur groupe est réaffecté à Ténébria et son équipe après la sauvegarde de la ville. Le raid échoue et Ténébria meurt. Support de l’annonce et modalités du raid restent à préparer. Pas de sensibilité automatique de la rune au sang apparenté.
 - **Reprise proposée — annonce vers 35 ans :** laisser exister une vie autonome avant la nouvelle. Une présence ordinaire de Ray rappelle que cette existence contient des relations heureuses ; sa présence ne suffit pas à expliquer ni à prévenir la réaction d’Hasol à la mort de Ténébria.
 
-### Chapitre 12 — Le prix de la victoire
+### Chapitre 12 — Le prix de la victoire — placement historique remplacé, non actif
 
 **Vie 9, placement actualisé par DEC-135 ; drame résolu par DEC-137.**
 
@@ -347,7 +430,7 @@ Les numéros de chapitre, titres, ordre et répartition des vies ci-dessous sont
 - **À DÉFINIR :** formulation juridique et origine exacte du pacte, danger menaçant le village, modalités de l’aide de Ténébria et de la victoire, procédure, lieu et méthode d’exécution, tentatives de recours ou de sauvetage. L’empereur est l’oncle d’Hasol et Ténébria ; nom, classe et pouvoirs restent ouverts.
 - **Reprise proposée :** rechercher Ténébria assez tôt pour sauver le village, puis situer la victoire contre le démon vers 34 ans. L’exécution vient ensuite, sans intervalle chiffré imposé. Ray conserve son autonomie de stratège et d’ami ; ni jalousie ni triangle amoureux ne sont nécessaires pour soutenir ce chapitre familial.
 
-### Chapitre 13 — Celle dont personne ne parle
+### Chapitre 13 — Celle dont personne ne parle — placement historique remplacé, non actif
 
 **Vie 10 validée par DEC-130 ; enquête.**
 
@@ -359,7 +442,7 @@ Les numéros de chapitre, titres, ordre et répartition des vies ci-dessous sont
 - **À DÉFINIR :** arguments et preuves apportés à la matriarche, nature exacte de la manœuvre d’accession, preuves détenues, moment de son intervention, accès à Ténébria et connaissances d’Iseria. Le frère lésé ignore la vérité ; son identité, son caractère et son éventuelle réaction future restent ouverts. Apparence de Ténébria ouverte ; nom de la grand-mère **Carmela Astrea validé par DEC-139**.
 - **Reprise proposée :** organiser les démarches avant les échéances de la vie 9, sans âge fixe supplémentaire. Donner une fonction précise à chaque témoin ou allié dans l’enquête ; Ray peut aider à examiner des sources accessibles, mais ne connaît pas magiquement les secrets Astrea.
 
-### Chapitre 14 — Reconnaître une sœur
+### Chapitre 14 — Reconnaître une sœur — placement historique remplacé, non actif
 
 **Vie 10 validée par DEC-130 ; révélation et lien choisi.**
 
@@ -416,7 +499,7 @@ Les numéros de chapitre, titres, ordre et répartition des vies ci-dessous sont
 **État au 24 novembre — DEC-145 à DEC-149 :** tableau de sauvegardes, nouveaux âges/placements et anciens drames ouverts validés avec les corrections consignées. Les paramètres encore explicitement ouverts doivent être préparés avant rédaction. Aucun chapitre n’est autorisé par cette consolidation.
 
 1. **Résolu — DEC-145 :** les drames des vies 7 et 10 sont désormais fixés ; aucun des quatre anciens emplacements dramatiques ne reste ouvert.
-2. Résoudre **Griffon Ardent / Griffon d’Argent** ; encadrer les révélations maternelles sans réviser rétroactivement le I.
+2. Appliquer **Griffon d'Argent** (nom résolu par DEC-239) ; encadrer les révélations maternelles sans réviser rétroactivement le I.
 3. Préciser les compétences du Stratège runique rare de Ray, les détails de Samia et la version initiale de Présage ; définir les compétences de Yoon légendaire.
 4. Fixer les formations réelles, les âges et les ellipses ; décider ou non la nouvelle doctrine d’Académie et l’encadrement vétéran. Préserver le minimum de trois membres tant que non arbitré.
 5. Préciser le partage familial de Croissance, ses compteurs/report entre vies et la coopération future des deux sœurs au III, incompatible en duo avec l’accès actuel aux donjons. **DEC-170 : douze Runes astrales uniques de clôture, même effet, douze usages chacune**, unicité conservée ; définir leurs **prérequis d’obtention différents lors du plan III**. Ressources et autres paramètres restent ouverts au cas par cas, sans acquisition ni victoire déduite.

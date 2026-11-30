@@ -234,7 +234,7 @@ def before_approved_rune_corrections(source):
 
 
 def historical_book_ii(source):
-    """Isoler les 1–3 intacts ; seules les quatre entrées de sommaire sont retirées.
+    """Isoler les 1–3 intacts ; seuls les liens des ajouts autorisés 4–12 sont retirés.
 
     Longueur issue de livre-II-avant.md, identique à HEAD avant intégration.
     L'empreinte existante du journal de bulles reste la preuve, sans nouvelle baseline.
@@ -243,7 +243,10 @@ def historical_book_ii(source):
     if boundary is None:
         return source
     prefix = source[:boundary.start()]
-    for number in range(4, 8):
+    numbers = [int(number) for number in re.findall(r'^## Chapitre (\d+) — ', source, re.M)]
+    if numbers not in (list(range(1, 8)), list(range(1, 13))):
+        raise ValueError("Extension II hors du lot autorisé 1–7 ou 1–12")
+    for number in numbers[3:]:
         title = re.search(rf'^## (Chapitre {number} — [^\n]+)$', source, re.M)
         if title is None:
             raise ValueError("Extension II incomplète")
@@ -260,8 +263,39 @@ def historical_book_ii(source):
     return prefix
 
 
+def before_rempart_explanation(source):
+    """Inverser les trois seules lignes explicatives autorisées de C16-F04 au I."""
+    added = ('  <p>PV conservés</p>\n'
+             '  <h3>0&nbsp;%</h3>\n'
+             '  <p>Taux de sacrifice</p>\n'
+             '  <h3>100&nbsp;%</h3>\n'
+             '  <p>Sacrifice total — Puissance maximale</p>\n'
+             "  <p>L'utilisation de cette compétence entraînera la mort du lanceur.</p>")
+    original = ('  <p>PV conservés</p>\n'
+                '  <h3>0&nbsp;%</h3>\n'
+                '  <p>Sacrifice total — Puissance maximale</p>')
+    windows = [window for window in Document(source).windows
+               if window.attrs.get("data-window-id") == "C16-F04"]
+    if not windows:
+        return source
+    if len(windows) != 1:
+        raise ValueError("Fenêtre Dernier Rempart dupliquée")
+    window = windows[0]
+    body = source[window.start:window.end]
+    if added not in body:
+        return source
+    if body.count(added) != 1:
+        raise ValueError("Explication Dernier Rempart dupliquée")
+    restored = source[:window.start] + body.replace(added, original, 1) + source[window.end:]
+    if digest(restored) != "a8b862d03e4d67530aaf24f61d34a8ecb7e2d13b43a730d2f1672bfb0e9957ac":
+        raise ValueError("Source hors des trois lignes Dernier Rempart altérée")
+    return restored
+
+
 def before_bubble_presentation(source, book=1):
     """Inversion fermée pour appliquer les anciennes preuves, jamais pour le rendu courant."""
+    if book == 1:
+        source = before_rempart_explanation(source)
     if "data-rarity=" not in source:
         return source
     stages = json.loads((Path(__file__).parent / "fixtures" /

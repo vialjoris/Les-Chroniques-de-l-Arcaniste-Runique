@@ -1,5 +1,64 @@
 # Système LitRPG — Règles runiques
 
+## Règles actives — réception du 30 novembre 2026 et arbitrages locaux
+
+**CANON reçu, GO d’intégration locale des chapitres 8–12 ; pas attestation d’import ni de tests achevés.** Les chapitres déjà commités sont tous validés par confirmation locale, anciennes réserves de lecture comprises. Sources : `docs/conversation/30_11_2026.txt`, [manifeste des textes et décisions](../docs/plan_integration_conversation_30_11_2026.md) ; registre `decisions.md`, entrées du 30 novembre par sujet. Les anciennes sections ci-dessous restent historiques **sur les seuls champs remplacés**, pas permission de changer d’autres mécaniques, de rédiger le 13 ou de publier.
+
+### Classes, équipes et états datés
+
+- **Arbitrage local : Samia reste Marcheuse du voile de rang Commun jusqu’au III**, cinq points. La phrase du 9 la faisant déjà Astrale est remplacée ; ni nouvelle Révélation ni nouveau pouvoir déduit de sa colère. Exécutrice astrale reste au III.
+- Ray demeure **Mage de feu Commun**, cinq points, notamment au 10 niveau 62/douze cercles. Yoon légendaire vaut vingt points ; Hasol Astrale vingt-cinq ; Zio Rare dix ; les cinq = **65 points de raid**, pas une équipe permanente admissible à cinquante. Deux groupes distincts coopèrent au 10 ; minimum de trois en donjon inchangé. Ténébria Astrale vaut vingt-cinq points : 25+25 n’autorise pas une entrée en duo.
+- Hasol au 10 : **niveau 64, 44 cercles/44 runes +15**, 40 pièces 6★, quatre 5★ ; **8 Vol de vie / 8 Arcanique / 8 Vitesse / 8 Fatal / 4 Déchirure / 4 Énergie / 4 Gardien**, treize activations. Cadeaux d’Armin conservés ; pas troisième activation Fatal. Fiches, raretés et transitions matérielles ont pour source `runes.md` et `personnages.md`, sans recopier les affixes ici. Cet état ne fixe pas l’équipement de fin du II ni un réveil antérieur.
+
+### Déchirure — ensemble établi aux portails violets
+
+**CANON — 11159–11219, arbitrage final 13344 :** quatre pièces activent un ensemble ; destruction des **PV maximaux égale à 10 % des dégâts infligés par ensemble**, donc 20 % avec deux. Le plafond demeure **deux activations de chaque type d’ensemble de quatre pièces par porteur**, Déchirure et Vol de vie compris. Le 20 % indiqué pour un seul ensemble dans la fenêtre du 9 est remplacé. Ne pas inventer plafond global de destruction, immunité de boss, arrondi, permanence hors combat ou ordre de calcul non fixés.
+
+### Affixes, valeurs individuelles et ressources
+
+**CANON — 15601–15645 : Mana et PA runiques exclusivement fixes**, jamais en pourcentage. La présence de PV %/Défense % secondaires dans les pièces des chapitres validés constitue une **validation locale de ces fiches**, remplaçant pour elles l’ancienne réserve « à confirmer » ; pas barème universel de valeurs, probabilité, gain ou autorisation de réoptimiser librement d’autres runes. Les tables et règles ordinaires de rareté, étoiles et secondaires restent inchangées.
+
+Les sommes et taux affichés sont des états individuels à confronter aux contributions de chaque fiche. **Aucune nouvelle règle générale d’arrondi, de chance critique ou dégâts critiques** ne découle des tableaux ; DEC-076/098 restent distincts, affixes CC/DCC toujours retirés. L’objectif conversationnel « 80 % du parfait » n’est ni seuil magique ni formule de génération. La délégation DEC-179 reste limitée aux données manquantes du périmètre autorisé ; elle ne valide pas tout chiffre de ChatGPT ni une correction libre des valeurs connues.
+
+Aimant explique l’accumulation racontée de runes 4–6★ depuis les violets, pas un butin garanti. Ventes à +12, prix bas et financement collectif sous contrainte de calendrier au 10 : événements commerciaux particuliers, pas nouvelle table de prix, taux de succès ou cadence artisanale. Tenues noires et chapeau contre les flashs n’accordent aucun bonus magique ; le ciblage favorisant le rouge reste hypothèse/observation des personnages, pas invisibilité du noir.
+
+### Dernier Rempart — réglage et échec au chapitre 10
+
+**Arbitrage local explicite prioritaire sur la variante 30445–30457 :** Zio sélectionne **3 % de PV conservés / 97 % de PV sacrifiés**. L’activation échoue **faute de Mana** : **aucun PV n’est sacrifié et aucune explosion n’est produite par cette tentative**. Une attaque reçue ensuite et l’état critique ne sont pas un sacrifice réussi. La surprotection de Yoon, enceinte dans cette trajectoire, a épuisé ses ressources ; sa grossesse est révélée au cauchemar du 11, pas au 10.
+
+Le coût numérique de la compétence reste **À DÉFINIR**. La possibilité de régler un sacrifice partiel et la puissance maximale mortelle à 0 % conservé (DEC-071) subsistent. L’issue du I, où Zio choisit 0 % conservé et meurt, n’est pas remplacée par le réglage du II. La demande 40871 permet un lot explicatif des fenêtres du I, pas de nouveau coût, formule de dégâts ou réécriture du dénouement.
+
+### Ténébria — Mage astrale, répertoire établi au chapitre 11
+
+**CANON — 31629 remplace Mage Noir ; fiche/inventaire validés 32886 ; noms/éléments validés 33819, coefficients 33893.** Rang Astral, niveau 68, DPS magique à distance pure ; 22 cercles et 22 runes légendaires orange 6★ +15 : 8 Vitesse / 8 Arcanique / 4 Déchirure / 2 Énergie, six activations. PV naturels 15 000, équipés 20 250 ; la fiche antérieure à 15 880 PV est remplacée. Vitesse équipée 812 et PA équipée 25 820 ne créent ni norme de classe ni courbe naturelle. Inventaire complet dans `runes.md`, états dans `personnages.md`.
+
+| Compétence active | Élément | Effet et paramètres validés |
+|---|---|---|
+| **Orbe astral** | Ténèbres | Projectile monocible, **300 % de la PA**. |
+| **Pluie astrale** | Ténèbres | Zone, **cinq vagues successives de 120 % de la PA**, total 600 % si les cinq atteignent la cible présente. |
+| **Rayon astral** | Ténèbres | Rayon canalisé **cinq secondes**, **200 % de la PA par seconde**, total 1 000 % sur la durée complète. |
+| **Sang astral** | Ténèbres | Bonus temporaire de Vol de vie sur elle-même **ou un allié ciblé**, une personne à la fois ; cumul avec les ensembles runiques. |
+
+Les anciens noms Orbe des ténèbres/Rayon du néant/Pacte vampirique sont des propositions remplacées. « Astral » ne définit pas un sixième élément. **Coûts en Mana, recharges, portées, niveaux de déblocage, incantations non chiffrées, cadence de Pluie, durée/valeur propre de Sang et interactions non fixées restent À DÉFINIR** ; les cinq secondes du Rayon ne chiffrent pas ses autres sorts. Les coefficients ne garantissent pas les dégâts finaux indépendamment des défenses/affinités/critiques.
+
+Avec **Sang astral et les deux ensembles Vol de vie d’Hasol**, celle-ci récupère des PV égaux à **100 % des dégâts infligés**. Pas de contribution individuelle inventée pour chaque ensemble/sort, dépassement du maximum de PV, soin sans dégâts, invincibilité ou guérison universelle. L’objectif futur de puissance après Héritage au III n’abroge pas les conditions d’accès en donjon.
+
+### Divination, mémoire et restrictions mentales : information et mécanismes distincts
+
+- **Divination — CANON politique, 5002/5068 :** service exclusif de la couronne ; refus ou dissimulation volontaire passible de mort. Ne pas confondre ce régime avec une révélation technique de Vision ou un savoir omniscient. XI corrigée du 12 aborde le motif impérial ; **l’explication détaillée est réservée au futur 13**, sans scène rédigée ici.
+- **Exception onirique du I — 6507/6530, validation 6562, reprise 27311–27363 :** Hasol voit le don de deux Énergie à Yoon jeune, scène étrangère à sa trajectoire consciente. Cela remplace l’inaccessibilité absolue de tout fragment du I **pour ce rêve seulement** ; elle ne reconnaît pas sa première vie et ne récupère ni mariage, ni mémoire complète, ni compréhension des retours. Conclusion Vision → Mémoire parfaite inchangée.
+- **Au 11 — 31069–31123, version finale 36978 et suivantes :** le temps figé et la focalisation auditive sur Yoon appartiennent au cauchemar. Remplace la proposition de conversation privée avant le raid ; pas pouvoir conscient de geler le monde ou d’écouter tout secret. Tristesse/geste au ventre sans souvenir conjugal identifié. L’accès à la scène impériale ne donne pas une omniscience générale. Secret lecteur de Vision maintenu jusqu’à la conclusion ; aucun compteur d’usages restauré.
+- **Emprise mentale — 41092–41150 et 42101–42207 :** nom établi du pouvoir d’Iseria appliqué à Armin **à sa demande/avec son accord**, restrictions levées par elle aux retrouvailles du 12 comme convenu. Il ne prenait pas conscience des indices rappelant Ténébria ; sa rancœur envers le Griffon persistait sans cause consciente. Cette application ne fixe ni coût, portée, durée universelle, liste d’autres cibles ni pouvoir général de falsifier toute mémoire ou fenêtre ; classe réelle d’Iseria toujours réservée au III.
+- Les sanglots et retrouvailles privés du 12 sont validés : l’ancien rappel « Ténébria demeure de marbre tout le II, premier effondrement au III » est **remplacé pour cette exclusivité seulement**. La scène future avec Ray reste prévue, sans la traiter comme le premier sanglot universel.
+
+### Croissance Astrea et sauvegardes : jalons reçus, pas nouvelle mécanique de cumul
+
+**Chapitre 12, 41507–41651 :** Hasol reconnaît Ténébria comme sa sœur dès les carnets et **la première des 38 lettres**, à 34 ans d’Hasol/38 de Ténébria. Croissance Astrea astrale s’active alors, notification simultanée pour Ténébria ; pas attente des retrouvailles, d’un anniversaire ou d’un niveau. Les bénéficiaires Astrea astraux ont leurs propres compteurs et en bénéficient lorsqu’ils appartiennent au même groupe qu’Hasol. Ni transfert des éliminations d’Hasol, ni gain de cercles rétroactif, ni nouvelles règles de crédit/hors groupe/report déduits.
+
+La succession reçue est **8/vie 6 → 9/vie 7 → 10/vie 8 → 11/vie 9 → 12/vie 10** ; clôtures six, sept, huit puis neuf DING, **aucun retour au 12**. Voir `chronologie.md` pour les moments de départ attestés. Les nombres des anciennes sauvegardes ne sont pas transposés ; niveaux/cercles/états exacts inconnus restent ouverts, aucun cumul matériel entre vies.
+
+**III seulement :** carnet collectif Hasol/Ténébria/Samia (342, 5095–5187), souvenirs complémentaires et mémoire exacte ne garantissant pas une interprétation juste. Héritage au niveau 65 et ses inconnues restent réservés au III ; ni acquisition au niveau 64 du 10 ni nouveau droit universel de solo. Répartition des futurs chapitres 13–16 non refondue par déduction.
+
 ## Règles prioritaires — apport intégral du 28 novembre 2026
 
 Source : `docs/conversation/28_11_2026.txt`, 17 431 lignes lues intégralement. Distinguer les faits racontés des chapitres 4–7, dont l’intégration est autorisée, des futurs de préparation du 8 et des révélations du III. Les anciennes notices ci-dessous sont historiques **uniquement sur les champs explicitement remplacés dans cette section** ; aucun autre contrat n'est annulé.
@@ -29,7 +88,7 @@ Source : `docs/conversation/28_11_2026.txt`, 17 431 lignes lues intégralement. 
 
 Décisions 13773–13937, 16222–16275 et validation 17131–17145 : **héritage sanguin = prédispositions ; état de l'âme = rareté ; aspirations profondes = orientation de classe**. L'âme conserve les émotions accumulées malgré les retours et l'absence de mémoire consciente. Les êtres astraux développent leur pouvoir par absorption des émotions négatives ; les légendaires nécessitent une grande ascendance et une âme très heureuse. Pas de seuil, calcul de points émotionnels, hérédité automatique ou rareté garantie inventés.
 
-Ténébria, privée d'amour enfant, est astrale dès sa première Révélation. Hasol/Samia portent les drames des vies ; Yoon légendaire après le bonheur du I auprès d'Hasol et Zio. Yoon aspire à soigner après la mort de sa mère ; Zio à protéger sa sœur. Ces vérités n'en font ni une soigneuse pure ni un Gardien invulnérable. **Ténébria établit le lien avec Ray à ses côtés au III** ; demeure de marbre au II, première rupture émotionnelle devant le lecteur dans les bras de Ray au III. Aucune explication acquise par Hasol au 7.
+Ténébria, privée d'amour enfant, est astrale dès sa première Révélation. Hasol/Samia portent les drames des vies ; Yoon légendaire après le bonheur du I auprès d'Hasol et Zio. Yoon aspire à soigner après la mort de sa mère ; Zio à protéger sa sœur. Ces vérités n'en font ni une soigneuse pure ni un Gardien invulnérable. **Ténébria établit le lien avec Ray à ses côtés au III** ; demeure de marbre au II, scène émotionnelle avec Ray au III. L’exclusivité de première rupture est remplacée par les sanglots/retrouvailles privés du chapitre 12 validé, sans annuler la scène du III. Aucune explication acquise par Hasol au 7.
 
 ### Héritage runique — CANON futur du III, 16361–16729
 
@@ -133,7 +192,7 @@ Une aptitude devient disponible à son niveau sans maîtrise instantanée. Les c
 - **Croissance (DEC-159/181) :** seules les mille éliminations exigent un niveau d’ennemi ; cinq mille démons sans prérequis de niveau adverse. Dans les vies astrales seulement, les boss de donjon et de portail personnellement achevés partagent le compteur des cent ; le I reste limité aux boss de donjon. Éliminations personnelles et compteurs distincts, cumul possible avec le compteur des mille si admissible.
 - **Samia (DEC-160/170/171 remplacées sur le II par DEC-181) :** appliquer la table prioritaire ci-dessus. Les anciennes mentions Ranger astral, Cartographie des portails, prévision exacte de dix heures et Coup astral sont historiques. Au III, Exécutrice astrale de rang Astral et Danse astrale restent inchangées.
 - **Vague légendaire / vie 2 (DEC-161/170/171/185) :** soin égal à **5 % des PV maximaux de Yoon**, vers le membre du groupe au plus faible **pourcentage de PV actuels, Yoon comprise**. Attaque de Lumière : 5 Mana, portée 10 m, incantation 5 s, sans recharge, dégâts de base 20 % de la PA de Yoon avant Défense et affinités. Montant de soin indépendant des PV maximaux du bénéficiaire ; aucun soin absolu inventé. Hasol en avance de niveau sur Yoon ; premier boss personnel d’Hasol au niveau 20 avec Yoon/Elric : trois membres, **25+20+5=50 points**. Samia remplace Elric à sa retraite : même total, mais pas ses capacités de tank ; mobilité et coopération à adapter. Ray/Zio surtout aux raids, non ajoutés au trio ; aucun relèvement des plafonds.
-- **Vol de vie (DEC-162/169) :** deux ensembles de quatre, puis trajectoire d’équipement dans `runes.md`. Avec le sort de Ténébria : récupération de PV égale à **100 % des dégâts infligés** ; contributions individuelles, nom/coût/durée/cibles non déduits. Ni invincibilité, ni dépassement du maximum de PV, ni soin sans dégâts ou guérison de toutes les blessures. Aucun dévoilement au chapitre 2.
+- **Vol de vie (DEC-162/169) :** deux ensembles de quatre, puis trajectoire d’équipement dans `runes.md`. Avec le sort de Ténébria : récupération de PV égale à **100 % des dégâts infligés** ; nom **Sang astral**, sur Ténébria ou un allié ciblé, une personne à la fois, établis au 11 ; contributions individuelles, coût et durée non déduits. Ni invincibilité, ni dépassement du maximum de PV, ni soin sans dégâts ou guérison de toutes les blessures. Aucun dévoilement au chapitre 2.
 - **Savoir runique (DEC-165, identité actualisée DEC-200) :** Iseria, officiellement Clerc terrestre Rare et réellement Prophète Astral, élève la rareté par sacrifice de deux runes de la rareté visée, de tout type ; même principe pour les étoiles (4→5 avec deux 5★). Propriétés et renforcements acquis conservés ; coût, réussite, recalcul des principales et nouvelles secondaires À DÉFINIR. Bleu→orange : deux transitions. Aucun effet sur une Rune astrale non améliorable déduit, aucun changement rétroactif du prêt du I. Ce savoir futur ne révèle pas automatiquement sa classe réelle à Hasol.
 - **Portails / clôture au III (DEC-166/170) :** maximum mondial **120 simultanés**, lié au Mana mondial. **Douze Runes astrales uniques de clôture**, même effet de fermeture sans tuer le boss, **douze usages chacune** ; prérequis d’obtention différents **à définir lors du plan III**. Unicité conservée : pas douze copies d’une même rune. Fermeture simultanée de tous les portails permettant de refermer la Brèche. Acquisitions, ressources/usages restants et délai après clôture magique À DÉFINIR ; pas de victoire déjà accomplie, clonage ou sceau différé déduits. Après mort du boss : disparition puis retour **au plus tôt après 72 h**, éventuellement 200 h ou davantage, localisation aléatoire. Délai propre au portail disparu, pas moratoire mondial ; **première apparition inchangée**. Ténébria connaît le délai par ses lectures, Iseria interprète le livre de clôture ; savoirs non révélés au chapitre 2. Ouverture à 48 h, pas de rouges au II, catastrophe du III à 45 ans inchangés.
 - **Œil (DEC-168) :** secondaires identiques quel que soit l’artisan, valeurs finales exactes conditionnelles aux améliorations personnelles d’Hasol jusqu’à +15 ; confirmation de DEC-097, pas pouvoir nouveau. Réserve sacrificielle dès Orven au II, séparée des cadeaux/commandes/équipement. Voir `runes.md`.
@@ -153,7 +212,7 @@ Une aptitude devient disponible à son niveau sans maîtrise instantanée. Les c
 
 ## Croissance Astrea astrale — CANON, DEC-126/144
 
-Le passif est présent dès qu’Hasol reconnaît Ténébria comme sa sœur. La correction finale auteur `docs/new.txt:76703` prime `76694` : **pas d’activation inconditionnelle à l’éveil**, pas d’âge de trente ans imposé par les reformulations de ChatGPT.
+Le passif est présent dès qu’Hasol reconnaît Ténébria comme sa sœur : au chapitre 12 validé, dès les carnets et la première lettre, à 34 ans d’Hasol/38 de Ténébria ; notification simultanée à cette dernière. La correction finale auteur `docs/new.txt:76703` prime `76694` : **pas d’activation inconditionnelle à l’éveil**, pas d’âge de trente ans imposé par les reformulations de ChatGPT.
 
 Un membre Astrea astral dans le groupe bénéficie du passif. Ténébria a ses **propres compteurs**, qui augmentent seulement lorsqu’elle est dans le groupe d’Hasol ; aucun transfert des compteurs d’Hasol ni dérogation aux règles d’accès en donjon. Seuils transmis, crédit des éliminations, état hors groupe et reports entre vies restent **À DÉFINIR**. Le savoir permettant la reconnaissance après retour n’est pas fixé par cette correction : préserver DEC-132, sans souvenir familial automatiquement conservé.
 
@@ -161,7 +220,7 @@ Un membre Astrea astral dans le groupe bénéficie du passif. Ténébria a ses *
 
 - La Rune temporelle choisit seule un point de sauvegarde variable ; Hasol ne contrôle ni sa date ni son moment. Hormis le premier retour à la veille de la Révélation, le point ne précède jamais le jour de la Révélation.
 - Niveau, cercles et compteurs retrouvent leur état sauvegardé ; ils ne s’additionnent pas entre vies. L’équipement et les paramètres non consignés ne sont pas déduits du tableau.
-- **Grille historique, remplacée pour les vies 3–5 et à réviser pour les suivantes selon l’apport du 28 novembre en tête :** vie 2, veille de la Révélation/niveau 1 à la Révélation/2 cercles ; vie 3, 23 ans/24/16 ; vie 4, 16 ans/1/2 ; vie 5, 21 ans/22/15 ; vie 6, 23 ans/27/18 ; vie 7, 18 ans/12/8 ; vie 8, 30 ans/34/28 ; vie 9, 24 ans/27/20 ; vie 10, 27 ans/31/23 ; vie 11, 32 ans/39/28 ; vie 12, 38 ans/45/34.
+- **Grille historique, non transposable aux vies 3–10 après les réceptions du 28 et du 30 novembre ; voir la chronologie active :** vie 2, veille de la Révélation/niveau 1 à la Révélation/2 cercles ; vie 3, 23 ans/24/16 ; vie 4, 16 ans/1/2 ; vie 5, 21 ans/22/15 ; vie 6, 23 ans/27/18 ; vie 7, 18 ans/12/8 ; vie 8, 30 ans/34/28 ; vie 9, 24 ans/27/20 ; vie 10, 27 ans/31/23 ; vie 11, 32 ans/39/28 ; vie 12, 38 ans/45/34.
 - La vie 13 commence à seize ans, le jour de la Révélation. La Rune est alors détruite ; aucun nouveau retour.
 - Un changement de classe ne modifie jamais les statistiques naturelles déjà acquises. Aucune courbe intermédiaire n’en est déduite.
 
@@ -255,7 +314,7 @@ Ne pas confondre ces dimensions : une rune bleue peut avoir un rang qui n’est 
 - **DEC-098 :** taux critique (ou chance critique, CC) et dégâts critiques (DCC) retirés des principales et secondaires des runes. Ce retrait remplace DEC-004/076 pour ces affixes seulement, pas les mécanismes critiques ni les caractéristiques naturelles.
 - Les secondaires fixes restent exprimées en valeurs fixes : natives Vitesse +2 et PV +15 pour HAS-R001, renforcées à +4 et +25 ; natives PV +20 et Mana +10 pour HAS-R002, renforcées à +30 et +20. Les gains sont des choix éditoriaux délégués, pas des valeurs tirées d’un barème du guide.
 - Une augmentation d’un taux doit être distinguée d’une multiplication relative : par exemple, un bonus de précision de +3 % désigne un ajout de trois points de pourcentage au taux, pas une hausse relative de 3 %.
-- PV %, Attaque % et Défense % sont admis comme principales par DEC-011. **DEC-100 admet Attaque % en secondaire** (fiche Vitesse rare, bleue, 3★, +0 : +8 %) ; PV % et Défense % en secondaires restent à confirmer. PA runique uniquement fixe, pas en pourcentage (DEC-099).
+- PV %, Attaque % et Défense % sont admis comme principales par DEC-011. **DEC-100 admet Attaque % en secondaire** (fiche Vitesse rare, bleue, 3★, +0 : +8 %) ; PV % et Défense % secondaires sont validées localement pour les fiches des chapitres reçus le 30 novembre ; pas barème général adopté. PA et Mana runiques uniquement fixes, pas en pourcentage (DEC-099 et réception du 30 novembre).
 - Les bonus d’ensemble restent distincts des caractéristiques individuelles et conservent les valeurs validées du plan.
 
 ### Effets de la Vitesse — CANON, DEC-052
@@ -418,7 +477,7 @@ Les exemples vérifiés sont conservés dans `../source.md`. Cette équivalence 
 
 **CANON — intention de progression :** les principales en valeur fixe favorisent les personnages de bas niveau ; les principales en pourcentage deviennent rapidement plus avantageuses avec la croissance des caractéristiques naturelles. Cet enseignement est désormais raconté au chapitre 4, section IV, puis mis en pratique dans le conseil à une cliente, section VII (DEC-023 et DEC-024).
 
-Les principales PV %, Attaque % et Défense % sont admises par cette décision. Leur présence en principales ne valide pas les mêmes caractéristiques en pourcentage comme secondaires. DEC-100 admet séparément Attaque % secondaire ; PV % et Défense % secondaires restent à confirmer.
+Les principales PV %, Attaque % et Défense % sont admises par cette décision. Leur présence en principales ne valide pas les mêmes caractéristiques en pourcentage comme secondaires. DEC-100 admet séparément Attaque % secondaire ; la réception du 30 novembre valide localement PV % et Défense % secondaires des pièces présentées, sans table universelle.
 
 Comparer des runes à rang en étoiles et amélioration comparables, et tenir compte de leur grade et de leurs secondaires pour juger l’équipement complet. La supériorité d’une principale ne suffit pas à établir celle de toute la rune. Ne pas transformer le conseil en règle universelle indépendante des valeurs.
 
@@ -436,7 +495,7 @@ Un ensemble Fatal nécessite quatre pièces, Gardien et Énergie deux pièces. L
 
 **Remplacement confirmé par l'auteur le 21 novembre 2026 — DEC-076 :** **Lame est retiré du système actif et remplacé par Arcanique**, comme les anciens ensembles critiques fusionnés. L'ancienne règle Lame, deux pièces pour +12 % de chance critique, n'est conservée que comme historique ; ne plus la proposer pour un équipement futur. Aucun chapitre ancien n'est réécrit par cet arbitrage. Le maintien initial des affixes individuels CC/DCC est désormais historique, remplacé par leur retrait dans DEC-098 ; les formules critiques restent intactes.
 
-**Plafond par porteur — CANON, DEC-099 :** chaque type d’ensemble de quatre pièces s’active au maximum deux fois (Fatal, Vitesse, Arcanique). Les affixes individuels de toutes les runes équipées restent actifs, y compris au-delà des pièces donnant ces deux activations. Les ensembles de deux pièces n’ont pas de plafond propre ; leur cumul additif existant est conservé. Aucun impact sur les configurations des chapitres 1 à 9, aucune modification de l’ordre des opérations ou des arrondis.
+**Plafond par porteur — CANON, DEC-099 :** chaque type d’ensemble de quatre pièces s’active au maximum deux fois (dont Fatal, Vitesse, Arcanique, Vol de vie et Déchirure). Les affixes individuels de toutes les runes équipées restent actifs, y compris au-delà des pièces donnant ces deux activations. Les ensembles de deux pièces n’ont pas de plafond propre ; leur cumul additif existant est conservé. Aucun impact sur les configurations des chapitres 1 à 9, aucune modification de l’ordre des opérations ou des arrondis.
 
 ### Principales 3★ du chapitre 2, révision validée par DEC-101
 

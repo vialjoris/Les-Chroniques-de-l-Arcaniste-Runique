@@ -1,5 +1,127 @@
 # Tests de la refonte de lecture
 
+## Harmonisation Griffon d'Argent — DEC-239
+
+`test_import_20261130.py` conserve les preuves historiques et ajoute quatre
+contrats : nom canonique dans les deux manuscrits (apostrophes droite/courbe
+admises), absence de la seule expression « Griffon ardent », provenance locale
+de DEC-239 et priorité explicite dans `AGENTS.md`, conservation complète du II.
+Les autres emplois d'« ardent », notamment les compétences, ne sont pas filtrés.
+
+L'empreinte **45fc2524…** est celle du membre
+`livre_2_le_vertige_des_vies_oubliees.md` dans l'instantané **avant correction**
+`/tmp/opencode/griffon-argent-nvm5vh36/avant.tar`. L'inversion exige les trois
+paragraphes exacts, uniques et situés au chapitre 12, puis retrouve ce SHA-256
+sur tous les octets du fichier. Les mutations retour à l'ancien nom, déplacement,
+duplication, modification d'un autre mot et ajout de prose sont refusées.
+Ni ce tar ni son chemin ne sont requis pendant les tests permanents.
+
+La sélection de la transmission du 12 conserve la correction XI antérieure ;
+elle exige exactement trois « Griffon ardent » et remplace seulement les trois
+paragraphes explicitement autorisés avant comparaison ordonnée. Aucune
+normalisation générale de nom n'est ajoutée aux narrations. Le SHA-256 existant
+de l'archive mobile reste inchangé et contrôlé ; aucune fixture historique
+n'est remplacée. Les contrôles ne modifient ni manuscrit, ni archive, ni dérivé.
+La réception finale de ce sous-lot reste à réexécuter par l'orchestrateur sur
+sources stables ; le bilan de 130 tests ci-dessous décrit le lot précédent.
+Exécution test-writer : **22 tests ciblés réussis**, puis **134 tests réussis**
+avec `python3 -m unittest discover -s tests -v` ; journal local
+`/tmp/opencode/tests-griffon-argent.log`. Les contrôles des générateurs restent
+à confirmer par l'orchestrateur pour cette livraison.
+
+## Import du 30 novembre — contrats 1–12
+
+**Réception finale après stabilisation : 130 tests réussis**, dont sécurité des
+documents complets/SVG, conservation historique, version composée du 12,
+122 fiches et raretés DEC-238. Contrôles des générateurs : I **153/306**, II
+**199/398**, lecteur du I à jour. L’orchestrateur a réexécuté la suite et les
+contrôles sans écriture, avec empreintes des manuscrits et des deux référentiels
+identiques avant/après. Les bilans intermédiaires ci-dessous restent historiques.
+Voir `docs/controle_integration_30_11_2026.md` pour les limites de rendu.
+
+Priorité de lecture : les bilans datés ci-dessous restent des preuves historiques,
+pas les effectifs du lot actuel. Le point de départ est **112 tests**, I **153/306**,
+II **36/72**. L'ajout 8–12 est autorisé ; le 13 ne l'est pas.
+
+`test_import_livre_ii.py` exige désormais douze chapitres, leurs liens et ancres
+uniques, et les sections romaines dans l'ordre exact : **9/12/18/12/13/13/16/
+15/20/20/27/14**. La découverte des fenêtres et la bijection SVG bureau/mobile
+restent dynamiques : aucun nouveau total de fenêtres n'est fixé dans le test.
+IDs invisibles, alternatives, génération en mémoire et passivité restent contrôlés
+sur toutes les fenêtres, y compris celles nouvellement intégrées.
+
+`test_import_20261130.py` ajoute :
+
+- SHA-256 de l'archive mobile reçue ; plages composées selon le manifeste validé,
+  V2 du 11 et remplacement exact de XI du 12 par 42702–42750 ;
+- ancres de prose d'au moins cent caractères, conservées dans leur ordre, sans
+  les tableaux/chiffres ; l'annonce astrale de Samia 12370–12378 est retirée
+  conformément à l'arbitrage local, et les trois mentions du Griffon au 12 sont
+  harmonisées littéralement selon DEC-239 (contrat supplémentaire ci-dessus) ;
+- corps **1–7 octet-identiques**, d'après l'instantané préimport
+  `/tmp/opencode/integration-30-11-yjSbU2/worktree.tar`, jamais d'après le résultat ;
+  seule l'insertion exacte de deux répliques de l'impôt, devant « Et te laisser
+  seule… » au 7 XIII, est inversée. Ces répliques viennent du rêve validé du 8,
+  3009–3011. Altération, déplacement et duplication sont refusés ;
+- contrôle du suffixe après chaque formule de fin : seulement des espacements,
+  le séparateur puis l'ancre du chapitre **suivant exact**. La mutation ajoutant
+  une phrase après la fin du 7 est refusée avant le calcul de l'empreinte ;
+- retours de vies 6/7/8/9 puis aucun carillon au 12, fin « Bonne nuit, petite
+  sœur… », absence des notes/illustrations et du 13 ;
+- secrets réservés, grossesse de Yoon cachée au 10 et révélée au 11, Samia
+  commune, Déchirure 10 %, tentative de Rempart à **3 % conservés / 97 %
+  sacrifiés**, échec faute de Mana sans sacrifice exécuté ;
+- **122 fiches complètes** des 10–11, identifiées par métadonnées, comparées
+  intégralement au ledger : ensemble, rareté, étoiles, amélioration, principale
+  et secondaires ordonnées ; composition des 44 pièces d'Hasol et des 22 de
+  Ténébria. Les 28 anciennes pièces des compagnons et leurs 28 remplaçantes
+  restent distinctes. Chaque ID figure exactement une fois dans les inventaires
+  10–11, sans imposer l'unicité globale de ses apparitions dans le roman. Une
+  duplication identique, au sein d'une fenêtre ou entre deux fenêtres, est testée.
+  Le test n'impose pas le nombre de fenêtres d'inventaire ;
+- arbitrage local **DEC-238** : les anciennes Samia R001–008 gardent les données
+  reçues ; **cinq épiques violettes**, et seulement R003/R006/R008 légendaires
+  orange. Le contrat explicite de rareté contrôle ledger et HTML, indépendamment
+  de leur concordance mutuelle, en rappelant la source 9025. Les nouvelles
+  Samia R009–016 ne sont pas incluses dans cette exception.
+
+La fixture nouvelle `import_20261130_preimport.json` contient exclusivement
+empreintes et provenance ; aucun manuscrit concurrent. Le chapitre 1 n'a pas de
+formule de fin : sa borne est le séparateur avant l'ancre du 2, dernier LF narratif
+inclus. Les 2–7 sont bornés par leur formule de fin explicite incluse.
+**Aucune fixture ni empreinte historique n'a été remplacée.**
+`historical_book_ii` retire seulement les liens 4–12 réellement présents ; il
+accepte les lots complets 1–7 et 1–12, refuse le 13, et conserve sa borne de
+250472 caractères et son SHA-256 d'origine pour les 1–3.
+
+Lot explicatif séparé du I : `before_rempart_explanation` inverse uniquement
+les trois lignes ajoutées dans **C16-F04** (taux de sacrifice 100 % et avertissement
+fatal), puis exige le SHA-256 préimport complet **a8b862d0…**. Les anciens journaux
+de bulles/DEC-179 s'appliquent ensuite sans modification. Un test indépendant exige
+les nouvelles lignes et refuse leurs mutations ; aucune exemption de fenêtre.
+
+Premier bilan intermédiaire pendant l'intégration : **127 tests exécutés, 124 réussis,
+3 échecs attendus tant que les nouvelles fenêtres ne sont pas intégrées** :
+Déchirure, métadonnées de classe de Samia au 10, 122 fiches machine. Les contrôles
+de prose, conservation, versions, secrets et lot Rempart I passent. Rapport local :
+`/tmp/opencode/tests-import-30nov-3.log`. Ce bilan n'atteste pas l'achèvement des
+générations encore déléguées. Relancer la suite et les trois `--check` du plan
+après leur livraison.
+
+Après correction des gaps reviewer **P2/P3** et ajout de DEC-238 : **130 tests
+exécutés**, deux méthodes encore en échec avec **six assertions signalées** :
+les cinq anciennes Samia devant être épiques sont encore rares dans le HTML,
+et la comparaison générale au ledger signale la même divergence dès R001.
+Le ledger porte déjà les nouvelles raretés lors de cette exécution ; les deux
+tests de mutation P2/P3 réussissent. Rapport :
+`/tmp/opencode/tests-import-30nov-review.log`. Ce résultat reste **intermédiaire**,
+pas une réception finale des fenêtres et dérivés encore en cours de conversion.
+
+Limites : les ancres ne prouvent pas l'identité de tous les fragments courts ou
+chiffrés des nouveaux chapitres ; revue éditoriale et contrôle visuel mobile/bureau
+restent nécessaires. Les inventaires comparent le manuscrit au ledger ; ils ne
+prouvent pas, seuls, la conformité de chaque valeur à la transmission mobile.
+
 ## Bulles runes/classes — 27 novembre 2026
 
 `test_bulles_fenetres.py` contrôle les deux manuscrits actuels sans écrire les

@@ -6,7 +6,8 @@ import re
 import unittest
 import xml.etree.ElementTree as ET
 
-from lecture_support import Document, compact, digest, visual_text, before_bubble_presentation, historical_book_ii
+from lecture_support import (Document, compact, digest, visual_text, before_bubble_presentation,
+                             historical_book_ii, before_rempart_explanation)
 from test_fenetres_github import load_generator
 from test_securite_documents import assert_passive
 from test_runes_livre_i import inventory_rows, rune_identifier, states_from_lore, validate_affixes
@@ -122,7 +123,8 @@ class ConservationBullesTests(unittest.TestCase):
                 source = historical_book_ii(source)
             with self.subTest(livre=name):
                 self.assertEqual(len(Document(source).windows), expected["window_count"])
-                actual = conservation_contract(source)
+                actual = conservation_contract(before_rempart_explanation(source)
+                                               if name.startswith("livre_1") else source)
                 for key, checksum in actual.items():
                     with self.subTest(contrat=key):
                         self.assertEqual(checksum, expected[key])

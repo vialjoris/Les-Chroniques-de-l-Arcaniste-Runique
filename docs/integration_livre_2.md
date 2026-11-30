@@ -75,10 +75,10 @@ Les numéros ci-dessous correspondent aux entrées consignées dans `lore/decisi
 
 ### DEC-124 — Sauver Armin par les vacances et indice maternel
 
-- **Auteur, 75430 :** dans la vie où elle sauve son père, Hasol apprend que le « griffon ardent » est lié à sa mère ; Iseria intervient : « hasol arrete ecoute ton pere, cest lié a ma famille » ; Hasol accepte sans tout savoir.
+- **Auteur, 75430 — provenance historique, nom remplacé par DEC-239 :** dans la vie où elle sauve son père, Hasol apprend que le « griffon ardent » est lié à sa mère ; Iseria intervient : « hasol arrete ecoute ton pere, cest lié a ma famille » ; Hasol accepte sans tout savoir.
 - **Auteur, 75557 :** elle écoute ses cauchemars et convainc son père « de ne pas faire ce voyage commerciale » pour partir « tous les trois en vacances » et apaiser la maison.
 - **CANON :** sauvegarde par renoncement au voyage et temps familial, non par escorte améliorée. Placement vie 6/R5 compatible avec DEC-080.
-- **CONTRADICTION à arbitrer :** *Griffon Ardent* ici, *Griffon d’Argent* dans le I validé/DEC-080. Ne pas normaliser comme simple faute avant décision.
+- **Addendum résolu DEC-239 :** l’auteur fixe localement **Griffon d'Argent** et demande l’harmonisation. La variante de la citation 75430 reste historique ; aucune seconde guilde créée.
 - **Non validé :** catastrophe effectivement survenue sur l’itinéraire abandonné (75673–75677), destination et durée des vacances, explications de mémoire effacée ou de parenté impériale. Le « Je valide » à 75702 est celui de ChatGPT, pas une nouvelle intervention auteur.
 
 ### DEC-125 — Progression plus rapide et instinct artisanal
@@ -134,7 +134,7 @@ Les numéros ci-dessous correspondent aux entrées consignées dans `lore/decisi
 
 ## 5. Contradictions et points matériels à soumettre
 
-1. **Griffon :** Ardent (75430) / Argent (I et DEC-080). Ne pas créer ou renommer une guilde implicitement.
+1. **Griffon — résolu par DEC-239 :** Griffon d'Argent ; citation 75430 conservée comme provenance historique, pas seconde guilde ni question ouverte.
 2. **Âge de Yoon :** sa présentation est immédiate après **sa** Révélation, non celle d’Hasol. Construire l’ellipse trois ans environ au chapitre 2 ; pas de Yoon chasseuse à treize ans.
 3. **Points d’équipe :** l’ancien quatuor de DEC-080 à 50 points n’est plus compatible avec Yoon légendaire : 25+20+10+5 = 60 ; si Ray rare, 65. Trio Hasol/Yoon/Ray rare = 55. Une opération de portail peut réunir d’autres formations, sans donner droit au même groupe en donjon.
 4. **Duo des sœurs :** 50 points ne supprime pas le minimum de trois membres. Pas de dérogation adoptée par la phrase auteur sur leur groupe futur.

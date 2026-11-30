@@ -11,6 +11,11 @@
 5. [Chapitre 5 — Le village sur la carte](#chapitre-5)
 6. [Chapitre 6 — Préparer une place pour les vivants](#chapitre-6)
 7. [Chapitre 7 — Le poids du sang](#chapitre-7)
+8. [Chapitre 8 — Les signes que l'on ne voit pas](#chapitre-8)
+9. [Chapitre 9 — Le poids des secrets](#chapitre-9)
+10. [Chapitre 10 — La force d'un groupe](#chapitre-10)
+11. [Chapitre 11 — Le soleil et les ténèbres](#chapitre-11)
+12. [Chapitre 12 — Trente-huit lettres](#chapitre-12)
 
 ---
 
@@ -14742,6 +14747,10 @@ Orven fut soudainement pris d'une quinte de toux.
 
 — En effet, elle est plutôt persistante. Ça fait déjà plus d'un mois que vous toussez, maintenant. Vous devriez vous reposer un peu.
 
+— Je ne peux pas me le permettre pour le moment. L'impôt de l'atelier doit être réglé avant la fin du mois. J'ai encore plusieurs commandes à honorer.
+
+— Vous travaillez beaucoup trop, maître !
+
 — Et te laisser seule dans mon atelier ? Certainement pas !
 
 — Comme si je pouvais encore faire des bêtises !
@@ -15241,3 +15250,11174 @@ Puis le son changea.
 **DING.**
 
 *Fin du chapitre 7 — Le poids du sang.*
+
+
+---
+
+<span id="chapitre-8"></span>
+
+## Chapitre 8 — Les signes que l'on ne voit pas
+
+### I. Une simple infusion
+
+Après avoir souhaité une bonne nuit à ses parents, Hasol regagna sa chambre.
+
+Elle s'installa au bord de son lit et contempla l'anneau que Ray lui avait offert.
+
+Elle avait encore du mal à accepter l'idée qu'ils ne pourraient pas se marier.
+
+Heureusement, les expéditions et l'artisanat runique lui permettaient de s'occuper l'esprit. Malgré toutes ces années passées auprès de maître Orven, elle avait encore énormément de choses à apprendre.
+
+Elle sortit quelques ouvrages de son sac et les disposa sur son bureau.
+
+— Demain, je vais passer la journée à l'atelier !
+
+Elle se glissa sous sa couverture et finit par s'endormir.
+
+Dans son rêve, Hasol se trouvait justement dans l'atelier de son maître. Zéphyr venait de leur rendre visite.
+
+— Qu'est-ce qui vous amène ? demanda Hasol.
+
+— Je retourne au village dans quelques jours. Je voulais passer vous saluer avant de partir.
+
+— Samia vous accompagne ?
+
+— Non, elle restera ici.
+
+— Vous saluerez tout le monde de ma part !
+
+— Je n'y manquerai pas.
+
+Orven fut soudainement pris d'une quinte de toux.
+
+— Vous allez bien, maître ?
+
+— Oui, oui… Une mauvaise toux dont je n'arrive pas à me débarrasser.
+
+— En effet, elle est plutôt persistante. Ça fait déjà plus d'un mois que vous toussez, maintenant. Vous devriez vous reposer un peu.
+
+— Je ne peux pas me le permettre pour le moment. L'impôt de l'atelier doit être réglé avant la fin du mois. J'ai encore plusieurs commandes à honorer.
+
+— Vous travaillez beaucoup trop, maître !
+
+— Et te laisser seule dans mon atelier ? Certainement pas !
+
+— Comme si je pouvais encore faire des bêtises !
+
+— Tu serais bien capable de m'en inventer de nouvelles.
+
+Zéphyr éclata de rire.
+
+Dans son sommeil, Hasol se retourna légèrement.
+
+Le rire de Zéphyr s'estompa progressivement, laissant place aux sanglots de sa mère.
+
+Elle se trouvait désormais dans le salon familial, blottie dans les bras d'Iseria.
+
+— Il toussait depuis plusieurs semaines, expliqua Hasol. Je pensais que ce n'était rien de grave…
+
+Iseria releva brusquement les yeux.
+
+— Il toussait ?
+
+— Oui… Pourquoi ?
+
+— Mais pourquoi ne m'en as-tu pas parlé ? Une simple infusion aurait suffi à le soigner !
+
+Hasol se figea.
+
+— Une infusion ?
+
+Iseria baissa la tête.
+
+— Avec les préparatifs de ton mariage, cela faisait tellement longtemps que je n'étais pas allée le voir…
+
+Les larmes lui montèrent aux yeux.
+
+— J'aurais dû lui rendre visite…
+
+— Et moi, j'aurais dû t'en parler, maman…
+
+Hasol ouvrit brutalement les yeux.
+
+— Maître Orven !
+
+Elle se redressa dans son lit, le cœur battant.
+
+Des larmes coulaient le long de ses joues.
+
+*Encore un cauchemar…*
+
+Elle repensa à la toux persistante de son maître.
+
+Jusqu'à présent, elle ne s'en était jamais véritablement inquiétée. Mais ses précédents cauchemars lui avaient appris à ne plus prendre ce genre de rêve à la légère.
+
+*Une simple infusion…*
+
+Elle regarda par la fenêtre. Le soleil n'était pas encore levé.
+
+Hasol repoussa sa couverture, enfila rapidement quelques vêtements et descendit dans le salon.
+
+Elle attendrait le réveil de sa mère.
+
+Elle ne laisserait pas maître Orven mourir pour quelque chose d'aussi insignifiant qu'une mauvaise toux.
+
+### II. Une visite nécessaire
+
+— Tu es bien matinale, aujourd'hui.
+
+Hasol releva les yeux.
+
+Iseria venait d'entrer dans le salon.
+
+— Maman !
+
+— Bonjour, ma chérie.
+
+— Ça fait longtemps que tu n'as pas rendu visite à maître Orven, n'est-ce pas ?
+
+Iseria réfléchit quelques instants.
+
+— Maintenant que tu en parles, effectivement. Pourquoi ?
+
+— Il tousse depuis plus d'un mois.
+
+Sa mère fronça les sourcils.
+
+— Plus d'un mois ?
+
+— Oui. Il me dit que ce n'est rien de grave, mais ça ne semble pas s'améliorer.
+
+— Et il continue de travailler ?
+
+— Comme d'habitude.
+
+Iseria soupira.
+
+— Cet homme ne changera jamais…
+
+— Tu pourrais aller le voir ?
+
+— Bien sûr. Je passerai à l'atelier cet après-midi.
+
+Hasol lui adressa un large sourire.
+
+— Merci, maman !
+
+Iseria observa attentivement sa fille.
+
+— Tu sembles particulièrement inquiète pour lui.
+
+— Un peu…
+
+Elle baissa les yeux.
+
+— Il compte beaucoup pour moi.
+
+Sa mère posa délicatement une main sur sa joue.
+
+— Je le sais, ma chérie.
+
+Armin arriva quelques instants plus tard.
+
+— Qu'est-ce qui se passe ?
+
+— Il semblerait que maître Orven ait besoin qu'on s'occupe un peu de lui, répondit Iseria.
+
+— Il s'est enfin rendu compte qu'il n'avait plus vingt ans ?
+
+Hasol éclata de rire.
+
+— Tu devrais lui dire ça directement, papa !
+
+— Certainement pas ! J'ai encore besoin de ses services !
+
+Iseria secoua la tête en souriant.
+
+— Vous êtes impossibles, tous les deux.
+
+Hasol prit son petit-déjeuner avec ses parents avant de prendre la direction de l'atelier.
+
+Elle se sentait déjà beaucoup mieux.
+
+### III. Une conversation familière
+
+— Depuis quand passes-tu autant de temps ici ? Ton fiancé ne va pas finir par m'en vouloir ?
+
+Hasol déposa la rune qu'elle examinait.
+
+— Nous ne sommes plus fiancés…
+
+Orven toussa légèrement avant de reprendre.
+
+— Oh… Je suis désolé, Hasol.
+
+— Ne vous inquiétez pas. Vous allez simplement devoir me supporter un peu plus souvent !
+
+— Comme si je ne te supportais pas déjà depuis suffisamment d'années !
+
+Hasol éclata de rire.
+
+— Allez, montre-moi cette rune.
+
+Orven récupéra la pièce lorsque la porte de l'atelier s'ouvrit.
+
+— Bonjour à vous deux !
+
+Hasol releva la tête.
+
+— Oh, Zéphyr ! Bonjour !
+
+— Alors, on travaille dur ?
+
+— Comme toujours !
+
+Orven esquissa un sourire.
+
+— Elle ne me laisse même plus le temps de me reposer.
+
+— Ce n'est pas vrai !
+
+Zéphyr éclata de rire.
+
+— Je vois que les choses n'ont pas beaucoup changé ici.
+
+— Qu'est-ce qui vous amène ? demanda Hasol.
+
+— Je retourne au village dans quelques jours. Je voulais passer vous saluer avant de partir.
+
+— Samia vous accompagne ?
+
+— Non, elle restera ici.
+
+— Vous saluerez tout le monde de ma part !
+
+— Je n'y manquerai pas.
+
+Orven fut soudainement pris d'une quinte de toux.
+
+Hasol se leva immédiatement pour lui apporter un verre d'eau.
+
+— Maman viendra vous rendre visite cet après-midi.
+
+— Iseria ?
+
+— Oui. Je lui ai parlé de votre toux.
+
+— Tu sais, ce n'est qu'une mauvaise toux…
+
+— Ça fait plus d'un mois que vous toussez !
+
+Zéphyr sourit.
+
+— À votre place, je l'écouterais.
+
+— Ne t'y mets pas, toi aussi !
+
+Hasol posa les mains sur ses hanches.
+
+— Et vous allez vous reposer !
+
+— Je ne peux pas me le permettre pour le moment. L'impôt de l'atelier doit être réglé avant la fin du mois. J'ai encore plusieurs commandes à honorer.
+
+— Vous expliquerez ça à maman.
+
+Orven la regarda quelques instants.
+
+— Je suppose qu'il est inutile d'essayer de te faire changer d'avis.
+
+— Vous commencez à bien me connaître !
+
+Zéphyr éclata de rire.
+
+— Bon, je vais vous laisser travailler.
+
+— Bon séjour au village ! lui lança Hasol.
+
+— Merci. À bientôt !
+
+Zéphyr quitta l'atelier.
+
+Hasol se tourna de nouveau vers son maître.
+
+— Vous verrez. Maman trouvera certainement quelque chose pour vous soulager.
+
+— Je n'en doute pas.
+
+Orven récupéra les deux runes disposées sur son établi.
+
+— Maintenant, est-ce qu'on peut se remettre au travail ?
+
+— Oui, maître !
+
+### IV. Le repos du maître
+
+Iseria arriva au milieu de l'après-midi, un panier à la main.
+
+— Bonjour, Orven.
+
+— Ça faisait longtemps !
+
+— Il paraît que tu refuses de prendre soin de toi.
+
+Orven lança un regard à Hasol.
+
+— Certaines personnes parlent beaucoup trop, ici.
+
+La jeune femme détourna les yeux en souriant.
+
+Iseria s'approcha du maître artisan.
+
+— Depuis combien de temps tousses-tu ?
+
+— Quelques semaines.
+
+— Plus d'un mois ! intervint Hasol.
+
+— Merci, Hasol…
+
+Iseria lui posa plusieurs questions avant de sortir différents sachets de son panier.
+
+Elle prépara une infusion et la déposa devant lui.
+
+— Tu vas en prendre régulièrement pendant les prochains jours. Je reviendrai voir comment tu te sens.
+
+— Merci, Iseria.
+
+— Et tu vas cesser de travailler quelque temps.
+
+Orven releva les yeux.
+
+— Comment ça ?
+
+— Tu m'as bien entendue. Tu as besoin de repos.
+
+— Mais mes commandes…
+
+— Elles attendront.
+
+Hasol acquiesça vigoureusement.
+
+— Exactement !
+
+Orven observa successivement la mère et la fille.
+
+— J'ai l'impression que vous vous êtes mises d'accord avant de venir.
+
+— Absolument pas ! répondit Hasol.
+
+Iseria sourit.
+
+— Nous te connaissons simplement depuis suffisamment longtemps.
+
+Hasol aida son maître à ranger son matériel. Elle proposa de terminer les commandes déjà commencées.
+
+Orven accepta de lui en confier quelques-unes, mais préféra reporter celles qu'il souhaitait réaliser lui-même.
+
+— Tu as également tes expéditions, Hasol. Je ne veux pas que tu passes toutes tes journées ici à t'occuper de mon travail.
+
+— Mais je peux vous aider !
+
+— Et tu le fais déjà très bien.
+
+Il posa une main sur l'épaule de son élève.
+
+— Ne t'inquiète pas pour moi.
+
+Durant les jours suivants, Iseria rendit régulièrement visite à Orven.
+
+Sa toux diminua progressivement.
+
+Lorsqu'Hasol vint lui apporter les dernières runes qu'elle avait préparées, il l'accueillit avec un visage bien plus reposé.
+
+— Vous avez meilleure mine !
+
+— Grâce à ta mère.
+
+— Vous voyez ? Vous auriez dû m'écouter plus tôt !
+
+— Tu comptes me le rappeler encore longtemps ?
+
+— Probablement toute votre vie !
+
+Orven éclata de rire.
+
+Hasol le contempla quelques instants.
+
+Elle avait tellement craint de ne plus jamais entendre ce rire.
+
+— Qu'est-ce qu'il y a ? demanda-t-il.
+
+— Rien du tout.
+
+Elle lui adressa un sourire.
+
+— Je suis simplement heureuse que vous alliez mieux.
+
+### V. Une nouvelle manière de choisir ses runes
+
+L'absence temporaire d'Orven permit à Hasol de consacrer davantage de temps à ses expéditions et à ses recherches.
+
+Aimant runique lui permettait désormais de constituer d'importantes réserves.
+
+Elle continuait de mettre de côté les runes les moins intéressantes pour ses utilisations d'Aura runique, tandis qu'elle examinait soigneusement toutes celles susceptibles d'intégrer son équipement.
+
+Un après-midi, elle retrouva Samia à la bibliothèque.
+
+— Encore des runes ? demanda son amie en apercevant les documents disposés sur la table.
+
+— Oui !
+
+— Tu sais qu'il existe d'autres sujets intéressants dans cette bibliothèque ?
+
+— Certainement.
+
+— Et tu comptes en découvrir quelques-uns un jour ?
+
+— Lorsque j'aurai terminé mes recherches.
+
+Samia soupira.
+
+— Autant dire jamais…
+
+Hasol éclata de rire.
+
+Elle lui présenta plusieurs de ses dernières acquisitions.
+
+— Regarde celle-ci.
+
+Samia récupéra la rune.
+
+— Elle n'a rien d'exceptionnel.
+
+— Pour le moment, effectivement.
+
+Hasol lui présenta les futures statistiques secondaires qu'elle avait relevées grâce à Œil runique.
+
+— Ah… Je comprends mieux, répondit Samia.
+
+— Elle possède exactement les statistiques que je recherche. Il me faudra cependant attendre d'avoir suffisamment de cercles supplémentaires pour l'équiper sans sacrifier mes ensembles actuels.
+
+— Tu pourrais également remplacer l'une de tes anciennes runes.
+
+— Oui, mais je préfère conserver celle que je possède actuellement jusqu'à ce que j'en trouve une vraiment meilleure.
+
+Samia examina les autres pièces.
+
+— Et toutes celles-là ?
+
+— Je réfléchis à de nouveaux ensembles.
+
+— Tu en possèdes déjà tellement…
+
+— Ce n'est pas une raison pour m'arrêter !
+
+Samia sourit.
+
+— Dis-moi, qu'est-ce que tu recherches réellement ? À devenir la chasseuse la plus puissante de l'Empire ?
+
+Hasol réfléchit quelques instants.
+
+— J'aimerais surtout pouvoir me sortir de n'importe quelle situation.
+
+— Même lorsque nous ne sommes pas là ?
+
+— Même lorsque vous êtes en difficulté.
+
+Samia releva les yeux.
+
+Hasol poursuivit l'examen de ses runes.
+
+— Si je dispose de suffisamment de résistance, je peux rester plus longtemps au milieu des démons. Si j'améliore mes dégâts, je peux les éliminer plus rapidement et récupérer davantage de points de vie grâce à mes ensembles Vol de vie.
+
+— Et moins solliciter Yoon, ajouta Samia.
+
+— Exactement !
+
+Samia récupéra une feuille vierge.
+
+— Dans ce cas, essayons de trouver quelque chose qui te permettra de continuer à combattre lorsque nous ne serons plus en mesure de t'aider.
+
+Hasol lui adressa un large sourire.
+
+— Voilà pourquoi j'aime travailler avec toi !
+
+— Ne prends pas trop l'habitude, quand même.
+
+Les deux jeunes femmes passèrent une bonne partie de l'après-midi à comparer différentes combinaisons.
+
+### VI. Comme avant
+
+Quelques jours plus tard, Ray vint retrouver Hasol et Samia à la bibliothèque.
+
+— Je ne pensais pas te trouver ici, lui dit Hasol.
+
+— Je cherchais quelques informations concernant les ensembles Arcanique.
+
+Samia lui désigna une chaise.
+
+— Assieds-toi. Tu arrives au bon moment.
+
+— Pourquoi ?
+
+— J'en ai assez de l'entendre parler de runes.
+
+— Samia !
+
+Ray éclata de rire avant de prendre place auprès d'elles.
+
+Hasol lui présenta les résultats de leurs recherches.
+
+Il examina attentivement les documents.
+
+— C'est intéressant. Vous cherchez donc à privilégier ton autonomie au combat ?
+
+— Entre autres, répondit Hasol.
+
+Ray récupéra une plume et commença à inscrire plusieurs annotations sur l'une des feuilles.
+
+— Dans ce cas, je pense que vous devriez également considérer cette combinaison.
+
+Hasol rapprocha sa chaise de la sienne.
+
+— Oh ! Je n'y avais pas pensé !
+
+Les deux chasseurs poursuivirent leurs échanges avec enthousiasme.
+
+Samia les observa quelques instants.
+
+Il était difficile de croire que ces deux-là avaient été contraints de renoncer à leur mariage.
+
+Ils semblaient toujours aussi heureux lorsqu'ils discutaient ensemble.
+
+Au bout d'un moment, Samia referma l'ouvrage qu'elle consultait.
+
+— Bon, je vais devoir vous laisser.
+
+Hasol releva immédiatement les yeux.
+
+— Tu pars déjà ?
+
+— Ça fait presque trois heures que nous sommes ici.
+
+— Déjà ?
+
+— Oui, Hasol…
+
+Samia récupéra ses affaires.
+
+— À demain, tous les deux !
+
+— Attends ! Je vais venir avec toi.
+
+Hasol commença à ranger ses documents.
+
+Ray déposa lentement sa plume.
+
+— Nous n'avons pas terminé, remarqua-t-il.
+
+Elle hésita quelques instants.
+
+— Nous reprendrons une prochaine fois.
+
+— D'accord.
+
+Hasol lui adressa un sourire.
+
+— Merci pour ton aide, Ray.
+
+— Avec plaisir.
+
+Les deux jeunes femmes quittèrent la bibliothèque.
+
+Une fois à l'extérieur, Samia se tourna vers son amie.
+
+— Tu sais que tu peux rester avec lui sans moi ?
+
+Hasol baissa les yeux.
+
+— Je sais.
+
+— Alors pourquoi es-tu partie ?
+
+Hasol contempla l'anneau qu'elle portait à son doigt.
+
+— Parce que j'aurais vraiment aimé rester.
+
+Samia observa silencieusement son amie.
+
+Elle comprit qu'il était préférable de ne pas insister.
+
+— Tu veux qu'on aille manger quelque chose ?
+
+Hasol releva les yeux.
+
+— Avec plaisir.
+
+### VII. Une enseigne retirée
+
+Plusieurs semaines s'écoulèrent.
+
+Hasol poursuivit ses activités de chasseuse tandis qu'Orven achevait sa convalescence.
+
+Un matin, elle décida de se rendre à l'atelier afin de préparer quelques commandes en prévision du retour de son maître.
+
+Lorsqu'elle arriva devant le bâtiment, elle remarqua immédiatement quelque chose d'inhabituel.
+
+L'enseigne avait disparu.
+
+Un document portant le sceau impérial avait été placardé sur la porte.
+
+<blockquote>
+<h3><strong>AVIS DE SAISIE</strong></h3>
+<p>En raison du non-paiement de l'impôt dû au titre de son activité artisanale, le présent établissement fait l'objet d'une saisie définitive.</p>
+<h3><strong>Par ordre impérial.</strong></h3>
+</blockquote>
+
+— Par ordre impérial… murmura Hasol.
+
+Elle relut attentivement le document.
+
+*Pourquoi l'empereur s'intéresserait-il à l'atelier de maître Orven ?*
+
+Elle se remémora soudainement les paroles de son maître.
+
+*L'impôt de l'atelier doit être réglé avant la fin du mois.*
+
+— Oh non…
+
+Elle prit immédiatement la direction de la demeure d'Orven.
+
+Le maître artisan vint lui ouvrir.
+
+— Oh, Hasol !
+
+— Maître ! Qu'est-ce qui s'est passé avec votre atelier ?
+
+Le sourire d'Orven disparut.
+
+— Tu es passée devant ?
+
+— Il y a un avis de saisie sur la porte !
+
+— Entre…
+
+Hasol le suivit jusque dans son salon.
+
+Plusieurs caisses contenant ses outils et ses registres étaient disposées contre les murs.
+
+— Pourquoi ne m'avez-vous rien dit ?
+
+Orven s'installa sur une chaise.
+
+— Je n'ai pas réussi à réunir suffisamment d'argent pour régler l'impôt.
+
+— Mais…
+
+— Avec mon absence, plusieurs clients ont préféré faire appel à d'autres artisans. J'avais demandé un délai supplémentaire, mais ma demande a été rejetée.
+
+— Même en leur expliquant que vous étiez malade ?
+
+— Oui.
+
+— Combien ?
+
+— Pardon ?
+
+— Combien deviez-vous payer ?
+
+Orven lui indiqua la somme.
+
+Hasol écarquilla les yeux.
+
+— C'est tout ?!
+
+Le maître artisan la regarda avec étonnement.
+
+— Hasol, ce n'est pas une petite somme.
+
+— Mais j'avais largement de quoi vous aider !
+
+Elle se leva.
+
+— Je vais aller régler cet impôt immédiatement !
+
+— Hasol…
+
+— Ils vont vous rendre votre atelier !
+
+— Il est trop tard.
+
+Elle s'immobilisa.
+
+— Comment ça, trop tard ?
+
+— L'atelier a déjà été cédé à un nouveau propriétaire.
+
+Hasol secoua la tête.
+
+— Ce n'est pas possible !
+
+— Je suis désolé…
+
+— Pourquoi ne m'avez-vous pas demandé de payer ?
+
+— Tu avais déjà fait bien assez pour moi.
+
+— Mais vous êtes mon maître ! Après tout ce que vous m'avez appris, c'était la moindre des choses !
+
+Orven lui adressa un sourire.
+
+— Je sais que j'aurais pu compter sur toi.
+
+Hasol repensa au document placardé sur la porte.
+
+— Vous avez déjà eu des problèmes avec l'administration impériale ?
+
+— Jamais. Et lorsque j'ai demandé un délai supplémentaire, on m'avait même laissé entendre qu'il ne devrait pas y avoir de problème.
+
+— Et finalement, ils vous l'ont refusé ?
+
+— Oui.
+
+Hasol réfléchit quelques instants.
+
+— Ne vous inquiétez pas, maître. Je vais essayer d'arranger les choses.
+
+Elle récupéra ses affaires.
+
+Elle connaissait quelqu'un qui pourrait certainement lui venir en aide.
+
+### VIII. Une vengeance impériale
+
+Hasol se rendit à la résidence impériale afin de rendre visite à sa grand-mère.
+
+Lorsqu'elle fut conduite auprès de Carmela, celle-ci remarqua immédiatement son expression préoccupée.
+
+— Bonjour, ma chérie. Quelque chose ne va pas ?
+
+— Mamie ! L'atelier de maître Orven a été saisi !
+
+— Pour quelle raison ?
+
+— Un impôt impayé. Il a dû cesser de travailler quelque temps à cause de ses problèmes de santé. Mais ce que je ne comprends pas, c'est que la saisie a été ordonnée par l'empereur lui-même !
+
+Carmela poussa un profond soupir.
+
+— Ça ne me surprend guère…
+
+— Comment ça ?
+
+— Ton oncle n'a toujours pas digéré notre dernière conversation.
+
+— À propos de maman ?
+
+— Pas uniquement. Depuis la rupture de tes fiançailles, il souhaite organiser plusieurs rencontres entre toi et de jeunes nobles de l'Empire.
+
+Hasol écarquilla les yeux.
+
+— Quoi ?!
+
+— Il souhaite te marier, Hasol.
+
+— Mais je n'en ai aucune envie !
+
+— Je le sais, ma chérie. C'est pour cette raison que je m'y suis opposée.
+
+Hasol serra les poings.
+
+— Et il s'en prend à maître Orven pour cette raison ?
+
+— Il sait parfaitement à quel point cet atelier compte pour toi. C'est sa manière de se venger.
+
+— Mais maître Orven n'a rien à voir avec tout ça !
+
+— Malheureusement, ton oncle en a parfaitement conscience.
+
+Hasol baissa les yeux.
+
+— Tu ne pourrais pas faire annuler la saisie ?
+
+Carmela réfléchit quelques instants.
+
+— L'impôt était-il réellement impayé ?
+
+— Oui…
+
+— Dans ce cas, ton oncle s'est assuré de rester dans son droit.
+
+— Mais maître Orven a toujours payé ses impôts ! C'est la première fois qu'il rencontre ce genre de difficultés !
+
+— Je comprends, ma chérie.
+
+— Et j'aurais largement pu payer cet impôt !
+
+Hasol porta une main à son front.
+
+— Il me l'avait pourtant dit…
+
+Carmela posa délicatement une main sur celle de sa petite-fille.
+
+— Je vais me renseigner sur ce qu'il est encore possible de faire. Mais je ne peux rien te promettre.
+
+— Merci, mamie…
+
+Quelques jours plus tard, Carmela fit parvenir une lettre à Hasol.
+
+Malgré ses démarches, elle n'avait pas réussi à faire annuler la saisie.
+
+L'établissement appartenait désormais à quelqu'un d'autre.
+
+Hasol replia lentement la lettre.
+
+Si elle ne pouvait pas récupérer l'ancien atelier de son maître, elle lui en offrirait un nouveau.
+
+### IX. Bien plus qu'un atelier
+
+Hasol retourna auprès d'Orven.
+
+Elle avait consacré une bonne partie de la matinée à rechercher des locaux susceptibles d'accueillir un artisan runique.
+
+— Regardez, maître !
+
+Elle disposa plusieurs documents devant lui.
+
+— Celui-ci est même plus grand que votre ancien atelier ! Et il se trouve dans une rue particulièrement fréquentée par les chasseurs !
+
+Orven examina brièvement les documents.
+
+— Hasol…
+
+— Ne vous inquiétez pas pour l'argent ! J'ai largement de quoi financer votre installation. On pourrait même en profiter pour renouveler une partie de votre matériel !
+
+— C'est très généreux de ta part, mais ce ne sera pas nécessaire.
+
+— Vous préférez un autre quartier ?
+
+— Non.
+
+Orven repoussa doucement les documents.
+
+— Je pense qu'il est temps pour moi de prendre ma retraite.
+
+— Votre retraite ?!
+
+— Oui.
+
+— Mais pourquoi ? Vous allez beaucoup mieux maintenant !
+
+Orven contempla les quelques outils disposés sur sa table.
+
+— Tu sais, cet atelier représentait bien plus qu'un simple lieu de travail pour moi.
+
+Il marqua une courte pause.
+
+— Mon épouse et moi y avons passé une grande partie de notre vie.
+
+Hasol devint silencieuse.
+
+— Lorsque nous étions plus jeunes, elle venait régulièrement me tenir compagnie pendant que je travaillais. Elle s'installait près de la fenêtre et me racontait sa journée.
+
+Orven esquissa un sourire.
+
+— Elle me reprochait souvent de ne pas l'écouter suffisamment lorsque j'étais concentré sur mes runes.
+
+Hasol baissa lentement les yeux.
+
+— Même après sa disparition, lorsque je travaillais là-bas, j'avais parfois l'impression qu'elle était encore à mes côtés.
+
+Il contempla ses mains.
+
+— Je ne retrouverai jamais cela dans un autre atelier.
+
+— Mais…
+
+Hasol tenta de trouver quelque chose à lui répondre.
+
+Elle avait préparé tant d'arguments pour le convaincre.
+
+Aucun ne lui semblait désormais approprié.
+
+— Mais vous avez encore tellement de choses à m'apprendre…
+
+Orven posa délicatement une main sur la tête de son élève.
+
+— Tu es devenue une remarquable artisane runique, Hasol. Il est peut-être temps pour toi de poursuivre ton propre chemin.
+
+— Mais je ne veux pas que ça se termine comme ça…
+
+Orven lui sourit tendrement.
+
+— Ce n'est pas parce que je prends ma retraite que tu dois cesser de venir me rendre visite !
+
+Les larmes montèrent aux yeux d'Hasol.
+
+— Vous me le promettez ?
+
+— Évidemment !
+
+Elle prit son maître dans ses bras.
+
+— Je suis désolée…
+
+— Allons, Hasol. Tu n'as pas à t'excuser.
+
+Elle resserra son étreinte.
+
+*Si seulement j'avais pensé à payer cet impôt…*
+
+En quittant la demeure d'Orven, Hasol passa une nouvelle fois devant son ancien atelier.
+
+Elle observa l'emplacement où se trouvait autrefois l'enseigne.
+
+Elle se souvenait de sa première journée auprès de son maître, de ses premières améliorations et des innombrables heures qu'ils avaient passées à travailler ensemble.
+
+Elle se remémora également sa dernière visite.
+
+Orven se tenait encore derrière son établi.
+
+Zéphyr riait à leurs côtés.
+
+Tout cela lui paraissait désormais bien loin.
+
+Elle avait réussi à sauver son maître.
+
+Mais elle n'avait pas su préserver ce qui lui était le plus cher.
+
+### X. Deux nouvelles expéditions
+
+Hasol retrouva ses compagnons quelques jours plus tard.
+
+Samia avait une nouvelle fois recueilli plusieurs renseignements concernant les apparitions de portails.
+
+Elle déplia une carte devant eux.
+
+— Un nouveau portail bleu est apparu. La guilde organise une expédition et souhaite savoir si nous sommes disponibles.
+
+— Quand est-ce qu'ils comptent partir ? demanda Ray.
+
+— Demain matin.
+
+Hasol acquiesça.
+
+— Ça me convient.
+
+— Il y a également un autre portail bleu apparu près du village de ma tante, poursuivit Samia.
+
+— Encore ? demanda Yoon.
+
+— Oui, mais les chasseurs de la région ont déjà commencé à se mobiliser.
+
+Samia rangea une partie de ses documents.
+
+— Mon père est toujours là-bas. Il participera probablement à l'expédition avec eux.
+
+— Ça fait longtemps qu'il est parti ? demanda Yoon.
+
+— Quelques semaines. Il devrait bientôt rentrer.
+
+— Tu lui passeras le bonjour !
+
+— Bien sûr.
+
+Hasol examinait les renseignements concernant leur propre portail.
+
+Elle releva les yeux.
+
+— Tu connais le responsable de notre raid ?
+
+— Oui. Nous avons déjà combattu avec lui.
+
+Samia lui présenta les informations qu'elle avait recueillies.
+
+Ils passèrent le reste de la matinée à préparer leur expédition.
+
+Le lendemain, Hasol retrouva Ray, Samia, Yoon et Zio auprès des autres chasseurs mobilisés.
+
+— Prête ? demanda Ray.
+
+Hasol enfila son masque de démon.
+
+— Comme toujours !
+
+Les différentes formations pénétrèrent progressivement dans le portail.
+
+Ils ne tardèrent pas à rencontrer les premiers démons.
+
+Zio se plaça à l'avant tandis que Samia et Ray prenaient position derrière lui.
+
+— Flèche d'entrave !
+
+Le projectile de Samia ralentit une créature qui tentait de rejoindre les chasseurs situés à l'arrière.
+
+Hasol l'intercepta avant de poursuivre sa progression.
+
+Plusieurs démons se précipitèrent dans sa direction.
+
+Elle attendit quelques instants.
+
+— Siphon runique !
+
+Une violente onde de vent frappa les créatures qui l'entouraient.
+
+Elle acheva les survivants à l'épée, récupérant une partie de ses points de vie grâce à ses ensembles Vol de vie.
+
+— Hasol ! Écarte-toi ! cria Ray.
+
+Elle bondit en arrière.
+
+— Déflagration !
+
+Les flammes frappèrent un nouveau groupe de démons.
+
+Hasol se déplaça immédiatement vers ceux qui avaient échappé à l'explosion.
+
+— Tu pourrais m'en laisser quelques-uns ! lança Ray.
+
+— Tu n'as qu'à être plus rapide !
+
+— C'est facile à dire avec tous tes cercles !
+
+Hasol éclata de rire.
+
+Un peu plus loin, Zio repoussa plusieurs créatures qui tentaient d'atteindre Yoon.
+
+Hasol vint aussitôt le rejoindre.
+
+— Rempart de lumière !
+
+Une protection lumineuse se déploya devant lui.
+
+Elle profita de l'ouverture pour frapper les démons avant de reculer dans le cercle de soin de Yoon.
+
+— Merci !
+
+— Avec plaisir, princesse !
+
+— Je t'ai déjà dit d'arrêter de m'appeler comme ça !
+
+— Certainement pas !
+
+Les chasseurs poursuivirent leur progression.
+
+Au cours de l'expédition, une notification de Croissance runique apparut devant Hasol.
+
+Elle venait d'obtenir un nouveau cercle de mana.
+
+— Oh !
+
+Ray la regarda.
+
+— Encore un cercle ?
+
+— Oui !
+
+— Tu vas bientôt manquer d'idées pour les remplir.
+
+— Je ne pense pas !
+
+Hasol se remémora les différentes combinaisons étudiées avec Samia.
+
+Elle avait déjà préparé plusieurs runes susceptibles de compléter son équipement.
+
+Après plusieurs heures de combat, les différentes formations parvinrent à éliminer le boss du portail.
+
+Les chasseurs se félicitèrent mutuellement avant de prendre le chemin du retour.
+
+— On va manger ensemble ce soir ? proposa Yoon.
+
+— Excellente idée ! répondit Samia.
+
+Hasol retira son masque.
+
+— Je commence à avoir vraiment faim.
+
+— Comme après chaque expédition, remarqua Ray.
+
+— C'est parce que je travaille plus que vous !
+
+— Bien sûr…
+
+Ils éclatèrent de rire.
+
+### XI. Une terrible nouvelle
+
+À leur sortie du portail, plusieurs représentants de la guilde attendaient les chasseurs.
+
+L'un d'entre eux s'approcha de Samia.
+
+— Mademoiselle Claire ?
+
+— Oui ?
+
+— Pourriez-vous m'accorder quelques instants ?
+
+Samia se tourna vers ses compagnons.
+
+— Allez-y, je vous rejoins.
+
+Hasol s'apprêtait à s'éloigner lorsque l'homme reprit la parole.
+
+— Il s'agit de votre père.
+
+Samia s'immobilisa.
+
+— Mon père ?
+
+L'homme baissa légèrement les yeux.
+
+— Nous venons de recevoir un rapport concernant l'expédition organisée près du village de votre famille.
+
+— Qu'est-ce qui s'est passé ?
+
+Il hésita quelques instants.
+
+— Je suis désolé de vous l'apprendre… Votre père fait partie des chasseurs qui ont perdu la vie lors de cette expédition.
+
+Hasol se figea.
+
+Yoon porta une main à sa bouche.
+
+Samia resta silencieuse.
+
+— Vous êtes certain ? demanda-t-elle finalement.
+
+— Malheureusement, oui.
+
+L'homme lui présenta ses condoléances avant de lui indiquer où elle pourrait obtenir davantage de renseignements.
+
+Samia le remercia.
+
+Puis elle se tourna vers ses compagnons.
+
+— Je crois que je vais rentrer chez moi.
+
+Yoon s'approcha immédiatement d'elle.
+
+— Tu veux que je t'accompagne ?
+
+— Non, ça ira.
+
+— Samia…
+
+— Ne vous inquiétez pas pour moi.
+
+Elle récupéra ses affaires.
+
+— On remettra notre repas à une prochaine fois.
+
+Hasol la regarda s'éloigner, incapable de prononcer le moindre mot.
+
+*Zéphyr est mort…*
+
+Ray baissa la tête.
+
+Zio demeura silencieux.
+
+Personne ne semblait désormais avoir envie d'aller manger.
+
+### XII. Une profonde colère
+
+La nouvelle se répandit rapidement parmi les chasseurs de la capitale.
+
+Zéphyr avait participé à de nombreuses expéditions au cours de sa vie.
+
+Beaucoup de chasseurs avaient eu l'occasion de combattre auprès de lui.
+
+Durant les jours suivants, Hasol aperçut régulièrement des personnes venir présenter leurs condoléances à Samia.
+
+Certaines lui racontaient des anecdotes concernant son père.
+
+D'autres lui expliquaient qu'elles lui devaient la vie.
+
+Samia les écoutait attentivement et les remerciait.
+
+Mais Hasol ne l'avait pas encore vue verser la moindre larme.
+
+Un après-midi, elle proposa à son amie de venir se promener avec elle.
+
+Les deux jeunes femmes s'installèrent sur un banc, à l'écart de l'agitation de la capitale.
+
+Hasol observa Samia quelques instants.
+
+— Comment tu te sens, Samia ?
+
+Son amie contempla les arbres devant elles.
+
+— Tout un tas de personnes viennent me présenter leurs condoléances. Pour moi, ce sont de parfaits inconnus, de simples relations de travail de mon père. Et pourtant, ils me semblent tous sincèrement tristes…
+
+Elle serra les poings.
+
+— Alors que de mon côté, je ne ressens aucune tristesse. Juste un profond sentiment de colère qui me brûle le cœur.
+
+Hasol observa son amie.
+
+*J'arrive parfaitement à ressentir ce qu'elle ressent… Sans même comprendre pourquoi.*
+
+Samia poursuivit.
+
+— Il était expérimenté. Il connaissait parfaitement les dangers des portails. Il m'a appris à me battre, à reconnaître les situations dangereuses et à ne jamais prendre de risques inutiles.
+
+Elle baissa les yeux.
+
+— Combien de fois m'a-t-il demandé de faire attention avant une expédition ?
+
+Ses doigts se crispèrent davantage.
+
+— Et maintenant, toutes ces personnes viennent me dire à quel point il était courageux.
+
+Elle marqua une pause.
+
+— Mais je m'en fiche qu'il ait été courageux, Hasol ! J'aurais simplement voulu qu'il rentre à la maison !
+
+Hasol sentit sa gorge se serrer.
+
+Elle posa délicatement une main sur celle de son amie.
+
+Samia ne la repoussa pas.
+
+— Tu l'avais vu avant son départ ? demanda-t-elle.
+
+— Oui…
+
+Hasol se figea.
+
+Les paroles de Zéphyr lui revinrent soudainement à l'esprit.
+
+*Je retourne au village dans quelques jours. Je voulais passer vous saluer avant de partir.*
+
+Elle se remémora son cauchemar.
+
+Zéphyr se tenait devant elle.
+
+Orven était pris d'une quinte de toux.
+
+Puis sa mère lui expliquait qu'une simple infusion aurait suffi à soigner son maître.
+
+*Zéphyr était lui aussi dans mon rêve…*
+
+Hasol baissa lentement la tête.
+
+Elle s'était tellement préoccupée de la maladie d'Orven qu'elle n'avait accordé aucune importance au reste de la conversation.
+
+*J'aurais peut-être pu le sauver, lui aussi…*
+
+Elle se mordit la lèvre inférieure.
+
+Si elle avait accompagné Zéphyr au village…
+
+Si elle avait participé à cette expédition…
+
+Une goutte de sang tomba sur son genou.
+
+— Hasol ?
+
+Elle releva les yeux.
+
+— Tu saignes.
+
+Hasol porta une main à sa lèvre.
+
+— Désolée…
+
+Samia sortit un mouchoir de sa poche et le lui tendit.
+
+— À quoi tu pensais ?
+
+— À rien…
+
+Hasol récupéra le mouchoir.
+
+Elle aurait tellement aimé lui expliquer.
+
+Mais que pouvait-elle bien lui dire ?
+
+Que son père était apparu dans l'un de ses cauchemars ?
+
+Qu'elle aurait peut-être pu empêcher sa mort ?
+
+Hasol passa doucement ses bras autour de son amie.
+
+— Je suis vraiment désolée, Samia…
+
+Samia posa sa tête contre son épaule.
+
+Les deux jeunes femmes restèrent ainsi de longues minutes.
+
+### XIII. Une nouvelle habitude
+
+Les semaines suivantes, Hasol continua de rendre régulièrement visite à Orven.
+
+Elle ne lui apportait plus de commandes à réaliser.
+
+Parfois, elle venait simplement prendre une infusion auprès de lui et lui raconter ses dernières expéditions.
+
+— Et tu as encore obtenu de nouveaux cercles ? demanda Orven.
+
+— Oui !
+
+— Tu vas bientôt devoir consacrer davantage de temps à l'entretien de tes runes qu'à tes expéditions !
+
+Hasol éclata de rire.
+
+— C'est un risque !
+
+Elle sortit quelques feuilles de son sac.
+
+— D'ailleurs, regardez ce que Samia et moi avons trouvé !
+
+Orven examina les différentes combinaisons inscrites sur les documents.
+
+— C'est intéressant.
+
+— Vous trouvez aussi ?
+
+— Oui. Tu as bien progressé.
+
+Hasol lui adressa un sourire.
+
+— Grâce à vous !
+
+Orven lui rendit ses documents.
+
+— Et grâce à tout le travail que tu as fourni.
+
+Avant de partir, Hasol l'aida à ranger quelques affaires.
+
+Elle aperçut plusieurs outils disposés au fond d'une caisse.
+
+Orven n'y avait manifestement pas touché depuis la fermeture de l'atelier.
+
+Elle referma doucement la caisse.
+
+— À bientôt, maître !
+
+— À bientôt, Hasol.
+
+La jeune femme reprit le chemin de la demeure familiale.
+
+Elle était heureuse de pouvoir encore lui rendre visite.
+
+Mais leurs journées passées côte à côte dans l'atelier lui manquaient terriblement.
+
+### XIV. Un voyage de plus
+
+Un soir, alors qu'Hasol rentrait chez elle, elle aperçut plusieurs bagages dans le hall familial.
+
+Armin vérifiait différents documents auprès de l'un de ses employés.
+
+— Tu pars bientôt, papa ?
+
+— Demain matin, ma princesse.
+
+— Déjà ?
+
+— Mes partenaires m'attendent depuis quelque temps.
+
+Hasol s'approcha de lui.
+
+— Tu vas partir longtemps ?
+
+— Quelques jours, si tout se déroule comme prévu.
+
+Elle remarqua plusieurs documents disposés sur la table.
+
+L'un d'entre eux portait le nom du Griffon d'Argent.
+
+— Tu travailles avec eux ?
+
+Armin suivit son regard.
+
+— Il s'agit simplement de documents concernant certaines de mes affaires.
+
+— Je ne comprends toujours pas pourquoi tu refuses de m'en parler.
+
+Il referma lentement le dossier.
+
+— Hasol…
+
+— Je suis suffisamment grande, maintenant.
+
+— Je le sais parfaitement.
+
+— Alors pourquoi ?
+
+Armin soupira.
+
+— Il existe certaines choses que je ne peux pas t'expliquer pour le moment.
+
+Hasol fronça les sourcils.
+
+— Tu me réponds toujours la même chose.
+
+Iseria, qui venait d'entrer dans le hall, observa son époux et sa fille.
+
+— Vous n'allez tout de même pas vous disputer avant son départ ?
+
+Hasol baissa les yeux.
+
+— Non, maman…
+
+Armin rangea ses documents.
+
+— Nous en reparlerons lorsque je serai rentré.
+
+— Promis ?
+
+Il hésita brièvement.
+
+— Nous en reparlerons.
+
+Hasol lui adressa un léger sourire.
+
+— D'accord.
+
+Le lendemain matin, elle descendit rejoindre ses parents avant le départ de son père.
+
+La calèche attendait devant la demeure.
+
+— Tu n'étais pas obligée de te lever aussi tôt, lui dit Armin.
+
+— Je voulais te souhaiter bon voyage.
+
+Elle s'approcha de lui avant de le prendre dans ses bras.
+
+Armin sourit et resserra son étreinte autour de sa fille.
+
+— Prends bien soin de ta mère pendant mon absence.
+
+— Comme toujours !
+
+Iseria éclata de rire.
+
+— Vous savez que je suis parfaitement capable de prendre soin de moi ?
+
+— On préfère s'en assurer, répondit Hasol.
+
+Armin embrassa son épouse avant de rejoindre la calèche.
+
+— À bientôt, toutes les deux.
+
+— Fais attention à toi, papa !
+
+Il lui adressa un dernier signe de la main.
+
+Hasol et Iseria regardèrent la calèche s'éloigner.
+
+— Ça va te faire bizarre de ne pas l'avoir à la maison, remarqua Hasol.
+
+— Je commence à avoir l'habitude.
+
+Sa mère lui adressa un sourire.
+
+— Allez, rentrons. Nous allons prendre notre petit-déjeuner toutes les deux.
+
+Hasol acquiesça.
+
+### XV. Un père qui ne reviendra pas
+
+Plusieurs jours s'écoulèrent.
+
+Hasol consacra une bonne partie de son temps à ses recherches runiques.
+
+Elle avait également repris l'amélioration de certaines runes qu'elle avait mises de côté pour ses futurs cercles.
+
+Un matin, alors qu'elle examinait plusieurs documents dans sa chambre, elle entendit des voix provenant du hall.
+
+Elle poursuivit sa lecture sans y prêter davantage d'attention.
+
+Puis un bruit sourd retentit.
+
+Comme si quelque chose venait de tomber sur le sol.
+
+— Non…
+
+Hasol releva les yeux.
+
+Elle reconnut immédiatement la voix de sa mère.
+
+— Vous êtes certain ?
+
+Hasol déposa ses documents.
+
+Elle quitta sa chambre avant de descendre les escaliers.
+
+Un homme se tenait près de l'entrée.
+
+Iseria était devant lui, une lettre entre les mains.
+
+— Maman ?
+
+Sa mère ne répondit pas.
+
+Hasol descendit les dernières marches.
+
+— Qu'est-ce qui se passe ?
+
+Le messager baissa les yeux.
+
+Iseria tenta de reprendre la parole.
+
+— Hasol…
+
+Sa voix trembla.
+
+— Qu'est-ce qu'il y a, maman ?
+
+Hasol s'approcha d'elle.
+
+Sa mère serrait la lettre entre ses doigts.
+
+Des larmes commencèrent à couler le long de ses joues.
+
+— C'est ton père…
+
+Hasol sentit son cœur se serrer.
+
+— Qu'est-ce qu'il a ?
+
+Iseria secoua lentement la tête.
+
+— Il ne reviendra pas, ma chérie…
+
+Hasol resta immobile.
+
+— Comment ça ?
+
+Sa mère éclata en sanglots.
+
+— Armin est mort…
+
+— Non…
+
+Hasol récupéra la lettre.
+
+Elle parcourut précipitamment les premières lignes.
+
+Un violent séisme avait frappé une chaîne de montagnes qu'Armin traversait au cours de son déplacement commercial.
+
+Plusieurs portions de la route s'étaient effondrées.
+
+Son père faisait partie des victimes.
+
+Hasol recommença sa lecture depuis le début.
+
+— Non… Ce n'est pas possible.
+
+Elle releva les yeux vers le messager.
+
+— Vous vous trompez !
+
+L'homme demeura silencieux.
+
+— Mon père devait simplement rencontrer des partenaires commerciaux !
+
+Iseria s'approcha de sa fille.
+
+— Hasol…
+
+— Il m'a promis qu'il reviendrait !
+
+La lettre glissa entre ses doigts.
+
+Elle repensa à leur dernière étreinte.
+
+À son sourire lorsqu'elle lui avait promis de prendre soin de sa mère.
+
+— Papa…
+
+Ses jambes cédèrent.
+
+Iseria s'agenouilla immédiatement auprès d'elle.
+
+Hasol enfouit son visage contre la poitrine de sa mère.
+
+— Maman…
+
+Les deux femmes se serrèrent l'une contre l'autre.
+
+Hasol avait déjà vu sa mère pleurer.
+
+Mais jamais de cette manière.
+
+Iseria tremblait de tout son corps.
+
+Elle tentait pourtant de réconforter sa fille, passant doucement une main dans ses cheveux.
+
+— Ma chérie…
+
+Hasol resserra son étreinte.
+
+Elle aurait voulu trouver les mots pour apaiser la douleur de sa mère.
+
+Elle aurait voulu lui promettre que tout allait bien se passer.
+
+Mais elle était incapable de prononcer le moindre mot.
+
+Elle leva légèrement les yeux vers le bureau de son père.
+
+Il ne rentrerait plus dans cette pièce.
+
+Il ne lui raconterait plus ses voyages.
+
+Il ne viendrait plus plaisanter avec elles au petit-déjeuner.
+
+Plus jamais elle ne l'entendrait l'appeler sa princesse.
+
+— Je veux que papa revienne…
+
+Iseria éclata de nouveau en sanglots.
+
+Hasol ferma les yeux.
+
+Un son grave retentit.
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+Elle s'accrocha désespérément à sa mère.
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+— Papa…
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+Elle aurait tellement aimé prendre une nouvelle fois son père dans ses bras.
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+Puis le son changea.
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+---
+
+<span id="chapitre-9"></span>
+
+## Chapitre 9 — Le poids des secrets
+
+### I. Pas mon père
+
+Depuis l'annonce de la mort de Zéphyr, Hasol éprouvait de grandes difficultés à trouver le sommeil.
+
+La culpabilité la rongeait.
+
+Chaque fois qu'elle fermait les yeux, elle repensait aux événements de ces dernières semaines.
+
+Elle avait réussi à sauver maître Orven, mais elle n'avait pas pu empêcher la fermeture de son atelier. Quant à Zéphyr, elle n'avait même pas compris qu'il faisait partie des personnes qu'elle aurait dû protéger.
+
+Elle se retourna dans son lit avant de jeter un regard par la fenêtre.
+
+Son père devait partir le lendemain matin pour un nouveau déplacement commercial. Elle souhaitait se lever suffisamment tôt pour prendre son petit-déjeuner avec lui avant son départ.
+
+*Il faut vraiment que je dorme…*
+
+Elle ferma de nouveau les yeux.
+
+Il lui fallut encore près de deux heures pour finalement trouver le sommeil.
+
+Dans son rêve, Hasol aperçut son père en compagnie de plusieurs membres de la famille de Samia.
+
+— Je tenais à vous présenter personnellement mes condoléances.
+
+— Nous vous remercions d'avoir fait le déplacement, monsieur Shun.
+
+— Ce n'était qu'un léger détour. Je dois poursuivre mon voyage commercial, mais je repasserai vous voir à mon retour.
+
+Le petit cousin de Samia releva immédiatement la tête.
+
+— À votre retour, vous aurez du poisson ! Je vais au lac !
+
+Armin sourit.
+
+— Eh bien, j'espère que la pêche sera bonne !
+
+— Vous verrez !
+
+Les voix s'estompèrent progressivement.
+
+Armin se trouvait désormais sur une route de campagne.
+
+Sa calèche s'arrêta à proximité d'un groupe de jeunes élèves de l'Académie.
+
+Il reconnut un homme installé à l'intérieur d'une autre calèche.
+
+— Monsieur Arowell ! Que faites-vous dans cette région ?
+
+— Oh, monsieur Shun ! J'accompagnais quelques élèves de l'Académie dans les monts de Valdren.
+
+— Et depuis quand voyagez-vous en calèche ?
+
+Elric éclata de rire.
+
+— Une mauvaise rencontre avec un wyvern. Une petite blessure à la jambe, rien de bien méchant !
+
+— Je m'apprête justement à traverser ces montagnes.
+
+— Dans ce cas, soyez prudent, monsieur Shun !
+
+— Je n'y manquerai pas. Bon rétablissement !
+
+Les deux hommes se saluèrent avant de reprendre leur route.
+
+Hasol remua légèrement dans son sommeil.
+
+Elle aperçut désormais la calèche de son père au milieu des montagnes.
+
+Le sol se mit soudainement à trembler.
+
+Les chevaux s'agitèrent.
+
+D'imposants blocs de roche commencèrent à se détacher des parois.
+
+Armin leva les yeux.
+
+Un grondement assourdissant retentit.
+
+Hasol ouvrit brutalement les yeux.
+
+— Oh non… Pas mon père !
+
+Elle repoussa sa couverture.
+
+— Cette fois, ça ne se produira pas !
+
+Elle se remémora la conversation entre son père et Elric.
+
+*Les monts de Valdren !*
+
+Heureusement que monsieur Arowell était apparu dans son cauchemar. Sans cette conversation, elle n'aurait jamais su dans quelles montagnes son père allait perdre la vie.
+
+Elle quitta précipitamment sa chambre.
+
+### II. Le lapin aux figues
+
+Armin se préparait à partir lorsqu'il entendit sa fille descendre les escaliers.
+
+— Attends, papa !
+
+— Qu'est-ce qu'il y a, ma princesse ?
+
+— Samia a découvert quatre portails bleus à proximité des monts de Valdren. Tu devrais reporter ton voyage à demain. Les interventions devraient être terminées d'ici là et ça me rassurerait.
+
+Armin observa sa fille quelques instants avant de sourire.
+
+— Tu sais, ma princesse, tu as d'autres moyens que d'inventer des portails pour me faire comprendre que tu souhaites passer un peu de temps avec moi.
+
+— Mais, papa…
+
+Il posa tendrement une main sur sa tête.
+
+— Désolé, ma princesse. C'est vrai que le travail m'occupe beaucoup en ce moment.
+
+Il se tourna vers l'un de ses employés.
+
+— Faites reporter mon départ à demain matin.
+
+— Bien, monsieur Shun.
+
+Armin regarda de nouveau sa fille.
+
+— Bon, allez ! Je reste avec toi aujourd'hui !
+
+Hasol lui adressa un immense sourire.
+
+Il se tourna ensuite vers son épouse.
+
+— Iseria, chérie ! Et si je vous préparais mon fameux lapin aux figues ce soir ?
+
+— Excellente idée ! Mais il va falloir que j'aille chercher quelques plantes aromatiques en forêt.
+
+— Ah oui ! Sans tes précieux ingrédients, mon lapin n'aurait certainement pas la même saveur !
+
+— Je peux venir avec toi, maman ? demanda Hasol.
+
+— Bien sûr, ma chérie ! Mais c'est toi qui t'occupes de chasser le lapin !
+
+— Avec plaisir !
+
+Armin sourit.
+
+— Parfait ! Vous vous occupez des ingrédients et moi, je m'occupe de la cuisine !
+
+Hasol se jeta dans les bras de son père.
+
+— Merci, papa !
+
+— Eh bien ! Il semblerait que je doive vraiment passer plus de temps à la maison !
+
+Hasol resserra son étreinte.
+
+*Cette fois, papa ne mourra pas.*
+
+### III. Une journée ordinaire
+
+Hasol accompagna sa mère en forêt.
+
+Cela faisait longtemps qu'elles n'avaient pas passé une journée toutes les deux.
+
+Iseria attendit qu'elles se soient suffisamment éloignées du chemin principal avant d'aborder le sujet.
+
+— Dis-moi, ma chérie… Ton petit caprice de ce matin serait-il lié à l'un de tes cauchemars ?
+
+Hasol baissa les yeux.
+
+— Oui, maman…
+
+Iseria interrompit sa marche.
+
+— Qu'as-tu vu ?
+
+— Un terrible séisme dans les monts de Valdren… Papa se trouvait au milieu des montagnes lorsque tout s'est effondré.
+
+— Je comprends mieux…
+
+Iseria s'approcha de sa fille et la prit tendrement dans ses bras.
+
+— Tu as bien fait de le retenir.
+
+— Je ne voulais pas vous inquiéter…
+
+— Je sais, ma chérie. Mais tu peux toujours m'en parler.
+
+Hasol resserra son étreinte.
+
+— J'ai tellement peur de vous perdre…
+
+Iseria lui caressa doucement les cheveux.
+
+— Allez, profitons de cette journée en famille. Et n'oublie pas que ton père compte sur toi pour le lapin !
+
+Hasol esquissa enfin un sourire.
+
+— Je vais même lui trouver le plus gros de la forêt !
+
+Iseria s'arrêta régulièrement pour récolter différentes plantes, prenant le temps d'expliquer à sa fille leurs propriétés.
+
+— Celle-ci est particulièrement intéressante pour les infusions.
+
+Hasol se pencha pour l'examiner.
+
+— C'est celle que tu as utilisée pour soigner maître Orven ?
+
+— Non, mais elles appartiennent à la même famille.
+
+— Comment arrives-tu à toutes les reconnaître ?
+
+Iseria sourit.
+
+— De la même manière que tu arrives à reconnaître toutes tes runes. Avec beaucoup de pratique.
+
+Hasol éclata de rire.
+
+— Sauf que moi, j'ai Œil runique !
+
+— Et tu crois que je ne suis pas jalouse ? Je suis moi aussi très douée en matière d'artisanat runique, tu sais !
+
+— Mais tu n'as pas Œil runique !
+
+— Malheureusement !
+
+Les deux femmes éclatèrent de rire.
+
+Un peu plus tard, Hasol laissa sa mère poursuivre sa cueillette et partit à la recherche de leur repas.
+
+Elle revint moins d'une heure plus tard, particulièrement fière de sa prise.
+
+— Regarde, maman !
+
+Iseria contempla l'imposant lapin que sa fille venait de chasser.
+
+— Eh bien ! Ton père va avoir du travail !
+
+— On en aura même pour demain !
+
+Iseria sourit.
+
+— Dans ce cas, je vais récolter quelques plantes supplémentaires.
+
+À leur retour, Armin était installé dans le salon, plusieurs documents à la main.
+
+Hasol posa les mains sur ses hanches.
+
+— Papa !
+
+— Quoi ?
+
+— Tu travailles encore ?
+
+— Je termine simplement de lire quelques documents.
+
+Elle s'approcha de lui et lui retira délicatement les feuilles des mains.
+
+— Ça attendra demain !
+
+Armin éclata de rire.
+
+— Je vois que tu as prévu de prendre cette journée très au sérieux.
+
+— Exactement ! Et puis, nous t'avons rapporté ton lapin !
+
+Iseria déposa son panier.
+
+— J'ai également trouvé tout ce dont tu avais besoin.
+
+Armin contempla les ingrédients avant de retrousser ses manches.
+
+— Dans ce cas, il est temps de vous montrer les talents culinaires de votre père et époux !
+
+Hasol s'empressa de le suivre dans la cuisine.
+
+— Je peux t'aider ?
+
+— Bien sûr, ma princesse !
+
+Iseria les rejoignit quelques instants plus tard afin de préparer les plantes aromatiques.
+
+Hasol observa attentivement les gestes de son père, lui posant régulièrement des questions.
+
+Lorsqu'ils s'installèrent enfin autour de la table, une délicieuse odeur embaumait la pièce.
+
+— Alors ? demanda Armin.
+
+Hasol acquiesça vigoureusement.
+
+— Toujours aussi délicieux ! Tu devrais m'apprendre à le préparer, papa !
+
+— Avec plaisir !
+
+Iseria sourit.
+
+— Mais il faudra également que tu apprennes à reconnaître les bonnes plantes.
+
+— Vous allez devoir me donner des cours tous les deux !
+
+Armin prit un air pensif.
+
+— Une artisane runique, une chasseuse et bientôt une excellente cuisinière… Que de talents !
+
+— Et peut-être même une meilleure cuisinière que toi !
+
+— Ah ! Ça, ma princesse, il faudra me le prouver !
+
+Iseria éclata de rire.
+
+Hasol profita de chaque instant de cette soirée.
+
+Lorsqu'elle regagna sa chambre, elle se sentait enfin un peu plus apaisée.
+
+### IV. Les monts de Valdren
+
+Le lendemain matin, Hasol retrouva ses parents dans le salon.
+
+Armin discutait avec l'un de ses employés.
+
+— Toutes les routes ?
+
+— Les principales voies commerciales sont impraticables, monsieur. Il semblerait que plusieurs éboulements aient enseveli les chemins permettant de traverser les montagnes.
+
+Hasol s'immobilisa.
+
+— Qu'est-ce qui s'est passé ? demanda Iseria.
+
+— Un violent séisme a frappé les monts de Valdren hier. Nous ignorons encore l'étendue des dégâts.
+
+Armin posa lentement les documents qu'il tenait.
+
+— Hier ?
+
+— Oui, monsieur.
+
+Il tourna la tête vers sa fille.
+
+— Eh bien, ma princesse… Il semblerait que j'aie bien fait de t'écouter !
+
+Iseria échangea un regard avec Hasol.
+
+Elle savait.
+
+Hasol s'approcha de son père et se réfugia dans ses bras.
+
+— Tu ne vas pas partir aujourd'hui non plus ?
+
+— Je crains que mon voyage ne soit reporté de plusieurs jours.
+
+Armin caressa doucement les cheveux de sa fille.
+
+— Ne t'inquiète pas, je ne prendrai aucun risque inutile.
+
+Hasol ferma les yeux.
+
+Elle avait réussi.
+
+Son père était vivant.
+
+Elle pouvait encore profiter de sa présence et voir sa mère sourire à ses côtés.
+
+— Finalement, reprit Armin, je devrais peut-être prendre quelques jours de vacances.
+
+— Oh oui !
+
+Iseria éclata de rire devant l'enthousiasme de sa fille.
+
+— Je crois que quelqu'un approuve cette idée.
+
+— Depuis le temps que je vous le demande !
+
+Armin sourit.
+
+— Très bien, très bien…
+
+Pour la première fois depuis plusieurs semaines, Hasol avait l'impression que les choses commençaient enfin à s'arranger.
+
+### V. Une visite à l'Académie
+
+Quelques jours plus tard, Hasol entendit des rumeurs concernant une excursion de l'Académie dans les monts de Valdren.
+
+Un professeur aurait été grièvement blessé en protégeant ses élèves.
+
+Elle repensa immédiatement à son cauchemar.
+
+*Une mauvaise rencontre avec un wyvern. Une petite blessure à la jambe, rien de bien méchant !*
+
+Inquiète, elle se rendit à l'Académie afin d'obtenir davantage d'informations.
+
+— Bonjour ! Je souhaiterais voir monsieur Arowell.
+
+— Monsieur Arowell est actuellement en convalescence à son domicile.
+
+— Est-ce lui qui a été blessé lors de l'excursion dans les monts de Valdren ?
+
+— Malheureusement, oui.
+
+— Sa blessure est-elle grave ?
+
+— Je pense qu'il serait préférable que vous en discutiez directement avec lui.
+
+De plus en plus inquiète, Hasol prit aussitôt la direction de la demeure de son ancien professeur.
+
+Elle frappa à la porte.
+
+— Entrez !
+
+— Monsieur Arowell ?
+
+— Oh, Hasol !
+
+Elric était installé dans un fauteuil, un livre à la main.
+
+— Ça faisait longtemps !
+
+— Oui ! J'ai appris que vous aviez été blessé lors d'une…
+
+Hasol s'interrompit.
+
+Son regard venait de se poser sur la jambe d'Elric.
+
+Ou plutôt sur l'endroit où elle aurait dû se trouver.
+
+— Monsieur Arowell…
+
+Elric referma son livre.
+
+— Ah, oui… Il y a eu quelques complications.
+
+— Votre jambe…
+
+— Je crains de l'avoir définitivement perdue.
+
+Hasol s'approcha lentement de lui.
+
+— Mais qu'est-ce qui vous est arrivé ?
+
+— Une mauvaise rencontre avec un wyvern.
+
+Elle sentit son cœur se serrer.
+
+— Un wyvern ?
+
+— L'un de mes élèves n'a pas vu venir son attaque. Je me suis interposé pour le protéger. La créature a bien failli m'arracher la jambe.
+
+Elric contempla brièvement sa blessure.
+
+— Les guérisseurs ont réussi à stabiliser mon état. Malheureusement, ils n'ont pas pu neutraliser le venin de la créature. Il a fallu m'amputer avant qu'il ne se propage davantage.
+
+Hasol resta silencieuse.
+
+Les paroles de son ancien professeur dans son cauchemar lui revinrent à l'esprit.
+
+*Une petite blessure à la jambe, rien de bien méchant !*
+
+— Mais pourquoi…
+
+— Pourquoi quoi ?
+
+Elle secoua la tête.
+
+— Rien…
+
+Elric lui désigna une chaise.
+
+— Assieds-toi donc ! Raconte-moi plutôt ce que tu deviens.
+
+Hasol s'installa auprès de lui.
+
+— Vous allez vraiment bien ?
+
+— Je suis encore en vie, ce qui est déjà une excellente nouvelle !
+
+Il esquissa un sourire.
+
+— En revanche, je crois que je vais devoir renoncer à mes excursions dans les montagnes.
+
+Hasol tenta de lui rendre son sourire.
+
+*Ce n'était donc pas uniquement pour m'indiquer le nom des montagnes…*
+
+Elle passa le reste de l'après-midi auprès de son ancien professeur.
+
+### VI. Une nouvelle tragédie
+
+Lorsqu'Hasol retrouva Samia quelques jours plus tard, elle remarqua immédiatement que quelque chose n'allait pas.
+
+— Tu as un souci ?
+
+Samia referma lentement le livre qu'elle consultait.
+
+— J'ai reçu une lettre de ma tante.
+
+— Tout va bien ?
+
+— Mon petit cousin est mort…
+
+Hasol écarquilla les yeux.
+
+— Quoi ?!
+
+— Il était parti pêcher au lac. Un accident…
+
+Hasol se figea.
+
+*À votre retour, vous aurez du poisson ! Je vais au lac !*
+
+— Oh non…
+
+— Hasol ?
+
+La jeune femme s'approcha de son amie.
+
+— Je suis désolée, Samia…
+
+Elle la prit dans ses bras, incapable de lui avouer ce qu'elle venait de comprendre.
+
+Samia ne pleura pas.
+
+Elle demeura silencieuse, le regard perdu dans le vide.
+
+— D'abord papa… Et maintenant lui…
+
+Elle serra les poings.
+
+Hasol aurait aimé trouver les mots susceptibles de la réconforter.
+
+Mais aucun ne lui vint.
+
+Elle se contenta de la serrer davantage contre elle.
+
+Dans les jours qui suivirent, le comportement de Samia changea profondément.
+
+Ses plaisanteries disparurent.
+
+Elle ne riait plus aux remarques de Yoon et consacrait l'essentiel de son temps à ses recherches.
+
+Lorsqu'on l'interrogeait sur son état, elle répondait brièvement avant de reprendre ses occupations.
+
+Elle ne négligeait pas ses compagnons.
+
+Bien au contraire.
+
+Elle se montrait encore plus attentive à leur sécurité, à la préparation de leurs expéditions et aux menaces qui pesaient sur les villages.
+
+Mais quelque chose en elle semblait s'être éteint.
+
+Et chaque fois qu'Hasol contemplait le visage désormais si sérieux de son amie, elle repensait à ce petit garçon qui lui avait échappé.
+
+### VII. Une amie que l'on évite
+
+— Hasol, tu viens à la bibliothèque cet après-midi ?
+
+La jeune femme releva les yeux.
+
+Samia venait de la rejoindre devant la guilde.
+
+— Pas aujourd'hui, désolée. J'ai plusieurs runes à améliorer.
+
+— Demain ?
+
+— Oui… Peut-être.
+
+Hasol lui adressa un sourire forcé avant de prendre congé.
+
+Elle avait de plus en plus de mal à soutenir le regard de son amie.
+
+Lorsqu'elle rentra chez elle, elle déposa ses affaires sur son bureau.
+
+Elle contempla les différentes runes qu'elle avait prévu d'améliorer.
+
+Elle en récupéra une, l'examina quelques instants, puis la reposa.
+
+Elle n'arrivait pas à se concentrer.
+
+Quelques jours plus tard, à l'issue d'une expédition, Yoon proposa à ses compagnons d'aller manger ensemble.
+
+— Excellente idée ! répondit Ray.
+
+Samia se tourna vers Hasol.
+
+— Tu viens ?
+
+— Je crois que je vais rentrer. Je suis un peu fatiguée.
+
+— Encore ? s'étonna Yoon.
+
+— Oui… Désolée.
+
+Hasol récupéra son sac.
+
+— À demain !
+
+Ray la regarda s'éloigner.
+
+— Elle ne semble pas aller très bien ces derniers temps.
+
+Samia acquiesça silencieusement.
+
+Le lendemain, Hasol passa devant l'ancien atelier de maître Orven.
+
+Elle s'arrêta quelques instants.
+
+Une nouvelle enseigne avait été installée au-dessus de la porte.
+
+À travers la fenêtre, elle aperçut le nouveau propriétaire derrière son établi.
+
+Elle aurait tellement aimé retrouver son maître, s'asseoir à ses côtés et passer quelques heures à ne penser qu'aux runes.
+
+Mais cet endroit n'existait plus pour elle.
+
+Elle reprit lentement son chemin.
+
+### VIII. Un secret trop lourd à porter
+
+— Hasol, est-ce que tu m'évites ?
+
+Hasol releva les yeux.
+
+Samia se tenait devant elle.
+
+— Non, pourquoi tu dis ça ?
+
+— Ça fait plusieurs jours que tu refuses de passer du temps avec moi. J'ai fait quelque chose de mal ?
+
+— Non ! Absolument pas !
+
+— Alors, qu'est-ce qui se passe ?
+
+Hasol baissa les yeux.
+
+Les larmes commencèrent à lui monter aux yeux.
+
+— Samia… Je ne peux plus garder ça pour moi. Je dois t'avouer quelque chose.
+
+Samia observa son amie avec inquiétude.
+
+— Tu me fais peur, Hasol…
+
+— Mais avant, tu dois me promettre de ne jamais en parler à qui que ce soit.
+
+— Hasol…
+
+— Promets-le-moi, s'il te plaît !
+
+— Je te le promets.
+
+Hasol s'assura qu'elles étaient seules avant de reprendre.
+
+— Depuis plusieurs années, je fais d'étranges cauchemars. Certains événements que je vois dans mes rêves finissent réellement par se produire.
+
+Samia écarquilla les yeux.
+
+— De la divination ?!
+
+— Je n'en sais rien…
+
+Samia baissa immédiatement la voix.
+
+— Mais tu connais la position de l'empereur concernant la divination !
+
+— Bien évidemment ! C'est justement pour cette raison que j'en parle si peu !
+
+Toute personne possédant un don de divination devait mettre ses capacités au service exclusif de la couronne.
+
+L'empereur ne tolérait aucune exception. Ceux qui refusaient de se soumettre à son autorité ou dissimulaient volontairement leur don étaient condamnés à mort.
+
+— Je ne veux pas passer le reste de ma vie à son service, poursuivit Hasol.
+
+Samia acquiesça.
+
+— Ton secret restera entre nous. Mais dis-moi… Qui d'autre est au courant ?
+
+— Uniquement mon cercle familial…
+
+Hasol marqua une courte pause.
+
+— Et Ray…
+
+Sa voix se brisa.
+
+Elle contempla l'anneau qu'elle portait toujours à son doigt.
+
+— Enfin… Il devait en faire partie…
+
+Les larmes commencèrent à couler le long de ses joues.
+
+Samia s'approcha immédiatement de son amie et la prit dans ses bras.
+
+Hasol éclata en sanglots contre son épaule.
+
+— Samia… J'en ai tellement assez…
+
+— Je suis là, Hasol.
+
+Samia lui caressa doucement les cheveux, la laissant pleurer aussi longtemps qu'elle en avait besoin.
+
+### IX. Désormais, ensemble
+
+Après plusieurs minutes, Hasol parvint finalement à se calmer.
+
+— Justement… Tout a commencé avec Ray. J'avais vu sa mort dans l'un de mes cauchemars.
+
+— C'est pour cette raison que tu tenais absolument à ce qu'il nous accompagne ?
+
+Hasol acquiesça.
+
+— Puis ce fut ton tour, Samia…
+
+Elle lui raconta brièvement ses différents cauchemars et les événements qu'elle avait réussi à empêcher.
+
+À mesure que son amie avançait dans son récit, Samia comprenait mieux certaines de ses décisions passées.
+
+— Tout s'explique… Même la découverte de tes origines impériales.
+
+— Oui… Mais depuis quelque temps, j'accumule les erreurs.
+
+Hasol lui parla alors d'Orven et de la mort de Zéphyr.
+
+— Depuis la fermeture de l'atelier, j'ai perdu l'un des rares endroits où je parvenais à oublier mes soucis et à me ressourcer…
+
+Elle lui expliqua ensuite les circonstances dans lesquelles elle avait sauvé son père, tout en négligeant la blessure d'Elric et le départ du petit cousin de Samia pour le lac.
+
+— J'étais tellement fatiguée que j'étais incapable de réfléchir correctement. Je n'ai pensé qu'à sauver papa…
+
+Hasol baissa les yeux, incapable de contenir ses larmes.
+
+— Je suis…
+
+— Pas besoin d'en dire plus, l'interrompit Samia. Tu n'y es pour rien, Hasol.
+
+Elle prit les mains de son amie.
+
+— En revanche, promets-moi de m'en parler si tu fais un nouveau cauchemar. Tu ne dois plus y faire face toute seule.
+
+— Mais je ne veux pas t'imposer…
+
+— Hasol ! À quoi servent les amies, selon toi ?
+
+Hasol éclata de nouveau en sanglots et se réfugia dans les bras de Samia.
+
+— Je te le promets…
+
+— Bien. Désormais, nous essaierons de comprendre tes cauchemars ensemble.
+
+Pour la première fois depuis longtemps, Hasol sentit le poids de son secret s'alléger.
+
+### X. Retrouver ses habitudes
+
+Les jours suivants, Hasol reprit progressivement ses habitudes.
+
+Elle rejoignit Samia à la bibliothèque, plusieurs ouvrages à la main.
+
+— J'ai trouvé quelque chose d'intéressant !
+
+Samia examina les documents que son amie venait de déposer devant elle.
+
+— Concernant tes prochaines runes ?
+
+— Oui ! Regarde cette combinaison !
+
+Hasol s'installa auprès d'elle avant de lui présenter les différentes possibilités qu'elle avait envisagées.
+
+Samia l'écouta attentivement, prenant le temps de lui poser quelques questions.
+
+Lorsque Ray vint les rejoindre, elle lui désigna une chaise.
+
+— Tu arrives au bon moment. Hasol souhaiterait avoir un avis sur ses futures améliorations.
+
+— Voyons ça !
+
+Ray récupéra plusieurs feuilles avant de s'installer.
+
+Les deux passionnés commencèrent à discuter des différentes caractéristiques runiques.
+
+Samia, quant à elle, poursuivit ses recherches.
+
+Un peu plus tard, elle referma son livre.
+
+— Je vais devoir passer à la guilde pour transmettre les dernières localisations de portails.
+
+Hasol releva les yeux.
+
+— Attends, je vais venir avec toi.
+
+— Tu n'as pas terminé ?
+
+— Nous reprendrons une prochaine fois.
+
+Ray lui adressa un sourire.
+
+— Ne t'inquiète pas, je vais continuer à examiner tes propositions.
+
+— Merci, Ray.
+
+En quittant la bibliothèque, Hasol passa son bras autour de celui de Samia.
+
+— On pourrait manger quelque chose ensemble après ?
+
+— D'accord.
+
+Hasol lui adressa un sourire.
+
+Elle savait que son amie n'était plus tout à fait la même.
+
+Mais elle était toujours là.
+
+Et désormais, Hasol parvenait enfin à dormir correctement.
+
+Elle n'avait plus fait de cauchemar depuis quelque temps.
+
+Et si cela devait se reproduire, elle savait qu'elle pourrait compter sur Samia.
+
+### XI. La rancœur d'Armin
+
+Un soir, alors qu'Hasol rentrait d'une expédition, elle retrouva son père dans le salon.
+
+Armin parcourait plusieurs documents commerciaux.
+
+— Bonsoir, papa !
+
+— Bonsoir, ma princesse ! Ta journée s'est bien passée ?
+
+— Très bien ! J'ai même reçu une nouvelle commande d'améliorations runiques.
+
+— Ah oui ? De qui ?
+
+— Du Griffon d'Argent.
+
+L'expression d'Armin changea immédiatement.
+
+— Encore eux…
+
+Hasol soupira.
+
+— Papa, ce sont d'excellents clients.
+
+— Tu pourrais très bien travailler pour d'autres guildes.
+
+— Mais pourquoi refuses-tu toujours que je travaille avec eux ?
+
+Armin resta silencieux quelques instants.
+
+— Je n'aime pas cette guilde.
+
+— Tu me le répètes depuis des années ! Mais tu ne m'as jamais expliqué pourquoi !
+
+Son père contempla les documents qu'il tenait.
+
+— Je préfère simplement que tu évites de leur accorder trop de confiance.
+
+Hasol comprit qu'elle n'obtiendrait rien de plus.
+
+Un peu plus tard, elle retrouva sa mère.
+
+— Maman ?
+
+— Oui, ma chérie ?
+
+— Pourquoi papa semble-t-il autant détester la guilde des Griffons ?
+
+Iseria demeura silencieuse quelques instants.
+
+— Disons que les relations entre cette guilde et notre famille ont toujours été compliquées.
+
+— Mais qu'est-ce qu'ils lui ont fait ?
+
+— C'est une longue histoire, ma chérie… Une histoire dont je ne peux malheureusement pas encore te parler.
+
+— Même à mon âge ?
+
+— Ce n'est pas une question d'âge, Hasol…
+
+Iseria baissa les yeux.
+
+— Certaines blessures ne disparaissent jamais complètement.
+
+Hasol observa sa mère.
+
+Elle aurait aimé insister.
+
+Mais quelque chose dans son expression l'en dissuada.
+
+— D'accord, maman…
+
+Iseria lui prit tendrement la main.
+
+— Merci, ma chérie.
+
+Hasol se blottit contre elle.
+
+— Mais un jour, vous devrez tout m'expliquer !
+
+Sa mère lui caressa doucement les cheveux.
+
+— Oui…
+
+### XII. Les années passent
+
+Hasol poursuivit ses activités de chasseuse et d'artisane runique.
+
+Depuis la fermeture de l'atelier de maître Orven, elle avait aménagé une partie de son bureau afin de pouvoir y réaliser ses propres améliorations.
+
+Elle disposait désormais de suffisamment de matériel pour travailler de manière autonome.
+
+Elle continuait néanmoins de rendre régulièrement visite à son ancien maître.
+
+Un jour, elle lui présenta une rune dont les améliorations avaient atteint les valeurs qu'elle espérait.
+
+— Qu'en pensez-vous ?
+
+Orven examina attentivement la pièce.
+
+— Remarquable.
+
+— Vous trouvez aussi ?
+
+— Oui. Je crois même que tu es devenue bien meilleure que moi dans ce domaine.
+
+Hasol secoua immédiatement la tête.
+
+— Certainement pas !
+
+— Pourquoi ?
+
+— Vous avez encore beaucoup plus d'expérience que moi !
+
+Orven éclata de rire.
+
+— Si ça peut te faire plaisir…
+
+Hasol récupéra sa rune.
+
+— De toute manière, vous resterez toujours mon maître.
+
+Orven lui adressa un sourire attendri.
+
+Elle rendait également régulièrement visite à Elric.
+
+Bien qu'il ne puisse plus accompagner ses élèves lors de leurs excursions, il continuait de leur transmettre ses connaissances en donnant des cours théoriques à l'Académie.
+
+Quant à Samia, elle consacrait une part grandissante de son existence à la recherche des portails et à l'organisation des interventions.
+
+Elle avait considérablement progressé.
+
+Ses compétences avaient évolué, mais elle conservait sa classe de Marcheuse du voile, de rang Commun.
+
+Son amie maîtrisait de mieux en mieux ses capacités.
+
+Pourtant, Samia ne manifesta aucune joie particulière en lui présentant ses progrès.
+
+— Cela nous permettra peut-être de sauver davantage de personnes, avait-elle simplement déclaré.
+
+Les années continuèrent de s'écouler.
+
+Les portails bleus, autrefois considérés comme une menace exceptionnelle, faisaient désormais partie du quotidien des chasseurs les plus expérimentés.
+
+Puis une nouvelle couleur fit son apparition.
+
+Le violet.
+
+<div class="system-window lit-window" data-window-id="L2-C9-F01" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C9-F01-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C9-F01.svg" alt="Fenêtre du système — SYSTÈME — NOUVELLE CLASSIFICATION. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — NOUVELLE CLASSIFICATION</div>
+<h3><strong>Portail démoniaque violet</strong></h3>
+<p class="lit-window__row"><strong>Niveau des démons :</strong> <span><strong>40</strong></span></p>
+<p class="lit-window__row"><strong>Niveau du boss :</strong> <span><strong>60</strong></span></p>
+<p><strong>Capacité du raid :</strong></p><p><strong>250 points</strong></p>
+<p class="lit-window__row"><strong>Délai avant ouverture :</strong> <span><strong>48 heures</strong></span></p>
+  </details>
+</div>
+
+Les guildes durent une nouvelle fois revoir leur organisation.
+
+Les interventions nécessitaient davantage de chasseurs expérimentés, et certaines formations devaient parcourir de longues distances pour participer aux affrontements.
+
+Samia consacrait de plus en plus de temps à l'actualisation des cartes.
+
+Hasol, quant à elle, multipliait les expéditions.
+
+Les démons des portails lui permettaient de poursuivre sa croissance runique à un rythme remarquable.
+
+Les runes s'accumulaient également dans son inventaire.
+
+Depuis l'apparition des portails violets, elle avait obtenu un nombre considérable de runes de quatre à six étoiles grâce à Aimant runique.
+
+Elle prenait soin de conserver celles dont Œil runique lui révélait un potentiel particulièrement intéressant.
+
+Même lorsqu'elles ne correspondaient pas à ses propres besoins.
+
+Certaines de ces pierres pourraient un jour valoir une petite fortune.
+
+Mais les portails violets apportèrent également une nouveauté qui suscita l'intérêt de nombreux artisans.
+
+Un nouvel ensemble runique.
+
+Déchirure.
+
+<div class="system-window lit-window" data-window-id="L2-C9-F02" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C9-F02-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C9-F02.svg" alt="Fenêtre du système — SYSTÈME — NOUVEL ENSEMBLE RUNIQUE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — NOUVEL ENSEMBLE RUNIQUE</div>
+<h3><strong>Déchirure</strong></h3>
+<p><strong>Bonus d'ensemble — 4 runes</strong></p>
+<p>Détruit les PV maximaux du monstre à hauteur de <strong>10 % des dégâts infligés par ensemble actif</strong>.</p>
+<p>Les PV détruits ne peuvent être restaurés par les soins ou la régénération.</p>
+<p>Nombre maximal de bonus cumulables : 2 (20 %).</p>
+  </details>
+</div>
+
+Hasol entreprit immédiatement d'en étudier les possibilités.
+
+### XIII. Quarante-quatre cercles
+
+— Alors, Hasol, quel ensemble as-tu choisi pour tes quatre nouveaux cercles de mana ? demanda Ray.
+
+— Déchirure ! Les nouvelles runes apparues avec les portails violets.
+
+— Excellent choix ! Avec tes deux ensembles Fatal, tu disposes déjà d'une puissance offensive considérable. Déchirure te permettra désormais de mieux affronter les créatures capables de régénérer leurs points de vie.
+
+— C'est exactement ce que je me suis dit !
+
+— Je serais curieux de mesurer son efficacité lors d'un combat prolongé.
+
+— Moi aussi !
+
+Hasol ouvrit son interface avant de partager les informations de son équipement avec Ray.
+
+<div class="system-window lit-window" data-window-id="L2-C9-F03" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C9-F03-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C9-F03.svg" alt="Fenêtre du système — SYSTÈME — ÉQUIPEMENT RUNIQUE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — ÉQUIPEMENT RUNIQUE</div>
+<h3><strong>Hasol Shun</strong></h3>
+<p><strong><span class="lit-badge lit-badge--astral" data-rarity="astral" title="classe astrale" aria-label="Arcaniste runique, classe astrale">Arcaniste runique</span><span class="lit-sr-only"> (classe astrale)</span></strong></p>
+<p class="lit-window__row"><strong>Cercles de mana :</strong> <span><strong>44</strong></span></p>
+<p class="lit-window__row"><strong>Runes équipées :</strong> <span><strong>44 / 44</strong></span></p>
+<p>Amélioration des runes</p>
+<h3><span class="upgrade-badge">+15</span></h3>
+<p class="lit-window__row"><strong>Bonus d'ensemble actifs :</strong> <span><strong>13</strong></span></p>
+<p><strong>Vol de vie</strong></p>
+<p>8 runes</p>
+<p>×2</p>
+<p><strong>Arcanique</strong></p>
+<p>8 runes</p>
+<p>×2</p>
+<p><strong>Vitesse</strong></p>
+<p>8 runes</p>
+<p>×2</p>
+<p><strong>Fatal</strong></p>
+<p>8 runes</p>
+<p>×2</p>
+<p><strong>Déchirure</strong></p>
+<p>4 runes</p>
+<p>×1</p>
+<p><strong>Énergie</strong></p>
+<p>4 runes</p>
+<p>×2</p>
+<p><strong>Gardien</strong></p>
+<p>4 runes</p>
+<p>×2</p>
+  </details>
+</div>
+
+Ray examina les informations.
+
+— Quarante-quatre cercles…
+
+— Oui !
+
+— Tu te rends compte que je commence à manquer de place sur mes feuilles pour noter toutes tes runes ?
+
+Hasol éclata de rire.
+
+— Tu n'as qu'à utiliser plusieurs feuilles !
+
+Ray récupéra quelques feuilles supplémentaires.
+
+— Bon. Il va falloir revoir nos estimations.
+
+— Je t'écoute !
+
+Ils poursuivirent leurs recherches en compagnie de Samia jusqu'à la fermeture de la bibliothèque.
+
+Lorsqu'ils quittèrent l'établissement, Ray se tourna vers Hasol.
+
+— Tu sais, ça me fait plaisir de pouvoir encore passer du temps avec toi.
+
+Hasol baissa légèrement les yeux.
+
+— Moi aussi…
+
+Elle contempla quelques instants son anneau.
+
+Malgré les années écoulées depuis la rupture de leurs fiançailles, elle n'avait jamais envisagé de le retirer.
+
+— À demain, Ray.
+
+— À demain, Hasol.
+
+### XIV. Une lumière orange
+
+À trente-quatre ans, Hasol faisait partie des chasseurs les plus sollicités de l'Empire.
+
+Sa capacité à combattre au milieu de nombreux adversaires sans dépendre constamment des soins de ses compagnons faisait d'elle un atout considérable lors des interventions.
+
+Un matin, alors qu'elle préparait plusieurs runes, Samia vint précipitamment la retrouver.
+
+— Hasol !
+
+— Qu'est-ce qui se passe ?
+
+— Un nouveau portail est apparu.
+
+Hasol releva les yeux.
+
+— Un violet ?
+
+— Non.
+
+Samia déplia une carte.
+
+— Un orange.
+
+Hasol fronça les sourcils.
+
+— Orange ?
+
+— C'est le premier signalement de cette couleur.
+
+Les deux femmes prirent immédiatement la direction de la guilde.
+
+De nombreux chasseurs étaient déjà présents.
+
+Les responsables tentaient d'organiser une mobilisation exceptionnelle.
+
+Lorsqu'Hasol découvrit les caractéristiques du nouveau portail, elle comprit rapidement leur inquiétude.
+
+<div class="system-window lit-window" data-window-id="L2-C9-F04" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C9-F04-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C9-F04.svg" alt="Fenêtre du système — SYSTÈME — NOUVELLE CLASSIFICATION. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — NOUVELLE CLASSIFICATION</div>
+<h3><strong>Portail démoniaque orange</strong></h3>
+<p class="lit-window__row"><strong>Niveau des démons :</strong> <span><strong>50</strong></span></p>
+<p class="lit-window__row"><strong>Niveau du boss :</strong> <span><strong>70</strong></span></p>
+<p><strong>Capacité du raid :</strong></p><p><strong>400</strong></p>
+<p>Points de rareté</p>
+<p class="lit-window__row"><strong>Délai avant ouverture :</strong> <span><strong>48 h</strong></span></p>
+  </details>
+</div>
+
+— Niveau soixante-dix… murmura Hasol.
+
+Elle observa l'emplacement du portail sur la carte.
+
+Il se trouvait à proximité de la capitale.
+
+— Nous allons participer à l'intervention, annonça-t-elle.
+
+Samia acquiesça.
+
+— Ray et Yoon sont déjà en route.
+
+— Et Zio ?
+
+— La guilde l'a également contacté.
+
+Hasol contempla de nouveau les informations du portail.
+
+Quatre cents points.
+
+Jamais autant de chasseurs n'avaient été mobilisés pour affronter un seul portail.
+
+Elle était curieuse de découvrir les nouvelles créatures qui les attendaient.
+
+Mais elle éprouvait également une certaine inquiétude.
+
+### XV. Quatre cents points
+
+Les quarante-huit heures précédant l'ouverture du portail furent consacrées aux préparatifs.
+
+Les autorités ordonnèrent l'évacuation des quartiers les plus exposés, tandis que les guildes réunissaient leurs meilleurs chasseurs.
+
+Hasol retrouva ses parents avant de rejoindre les autres participants.
+
+— Vous serez prudents, hein ?
+
+Armin sourit.
+
+— C'est plutôt à toi que nous devrions dire ça, ma princesse !
+
+— Je suis sérieuse, papa !
+
+Iseria posa une main sur son épaule.
+
+— Ne t'inquiète pas pour nous, ma chérie.
+
+Hasol les serra tous les deux dans ses bras avant de prendre congé.
+
+Les guildes étaient parvenues à atteindre la capacité maximale du raid.
+
+<div class="system-window lit-window" data-window-id="L2-C9-F05" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C9-F05-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C9-F05.svg" alt="Fenêtre du système — SYSTÈME — RAID ORANGE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — RAID ORANGE</div>
+<h3><strong>400 / 400 points</strong></h3>
+<p>Capacité maximale atteinte</p>
+  </details>
+</div>
+
+Hasol retrouva ses compagnons auprès des responsables de l'intervention.
+
+— Alors, princesse ? Prête à découvrir ce qui nous attend ? demanda Yoon.
+
+— Évidemment !
+
+Ray observa les nombreux chasseurs présents.
+
+— C'est impressionnant.
+
+— Avec autant de monde, ça devrait bien se passer, répondit Hasol.
+
+Zio les rejoignit quelques instants plus tard.
+
+— Je ne serais pas aussi confiant à votre place.
+
+Hasol se tourna vers lui.
+
+— Tu t'inquiètes ?
+
+— Les démons sont de niveau cinquante. Nous ne savons pas encore combien nous allons en affronter simultanément, ni de quelles capacités ils disposent.
+
+Samia acquiesça.
+
+— Et plusieurs autres portails mobilisent déjà une partie importante des chasseurs de l'Empire. Nous ne pouvons pas compter sur des renforts supplémentaires.
+
+Zio déplia le plan du dispositif défensif.
+
+Les cinq compagnons appartenaient désormais à deux groupes distincts, mais ils avaient obtenu l'autorisation de combattre côte à côte.
+
+Ils pourraient ainsi conserver une partie de leurs habitudes de combat.
+
+— Nous maintiendrons nos positions respectives aussi longtemps que possible, expliqua Zio. Il faudra surtout éviter de nous disperser.
+
+Ray acquiesça.
+
+— Compris.
+
+Hasol ajusta sa tenue rouge avant d'enfiler son masque.
+
+Yoon et Samia terminèrent également leurs préparatifs.
+
+Zio récupéra son bouclier.
+
+Autour d'eux, les dernières formations rejoignaient leurs positions.
+
+Puis le portail commença à vibrer.
+
+Les conversations cessèrent.
+
+Une ouverture sombre apparut au milieu de la lumière orange.
+
+Les premiers démons émergèrent.
+
+### XVI. Des adversaires différents
+
+Zio leva son bouclier.
+
+— Rempart de lumière !
+
+La première vague de démons percuta les lignes défensives.
+
+Plusieurs chasseurs reculèrent sous la violence du choc.
+
+Hasol s'élança immédiatement.
+
+Son épée frappa le premier démon au flanc.
+
+Elle enchaîna rapidement plusieurs attaques avant de se repositionner.
+
+— Siphon runique !
+
+Une tempête turquoise s'abattit sur les créatures qui l'entouraient.
+
+Elle acheva plusieurs adversaires, récupérant une partie de ses points de vie grâce à ses ensembles Vol de vie.
+
+Derrière les défenseurs, Ray termina son incantation.
+
+— Déflagration !
+
+Une violente explosion de feu frappa un groupe de démons.
+
+Samia décocha plusieurs flèches afin de soutenir les chasseurs qui se trouvaient à proximité de Zio.
+
+Yoon maintenait ses compagnons en bonne santé.
+
+Pendant les premières minutes, leur formation fonctionna parfaitement.
+
+Cependant, de nouveaux démons apparurent.
+
+Puis d'autres encore.
+
+— Il y en a beaucoup trop ! cria l'un des chasseurs.
+
+Hasol se tourna vers la formation située sur leur droite.
+
+Plusieurs combattants avaient déjà été blessés.
+
+Elle quitta brièvement sa position afin de leur venir en aide.
+
+— Siphon runique !
+
+La tempête permit aux chasseurs de reprendre leur souffle.
+
+— Merci !
+
+Hasol acquiesça avant de rejoindre ses compagnons.
+
+Samia venait de décocher une nouvelle flèche lorsqu'un démon situé à plusieurs dizaines de mètres tourna brusquement la tête dans sa direction.
+
+La créature se précipita vers elle, ignorant les autres chasseurs sur son passage.
+
+— Samia, attention ! cria Hasol.
+
+Samia décocha immédiatement une flèche pour ralentir son adversaire.
+
+Malgré le ralentissement, le démon poursuivit sa charge.
+
+Elle fut contrainte de quitter sa position pour esquiver ses attaques successives, s'éloignant progressivement de ses compagnons.
+
+— Samia ! Reviens vers nous ! cria Zio.
+
+— J'essaie !
+
+Le démon ne lui laissait aucun répit.
+
+Hasol abandonna momentanément sa position pour lui venir en aide.
+
+— Siphon runique !
+
+La créature, déjà affaiblie par les flèches de Samia, s'effondra.
+
+— Tu n'as rien ?
+
+— Non. Merci.
+
+— Retournons auprès des autres !
+
+Pendant leur absence, plusieurs démons avaient réussi à atteindre Ray et Yoon, contraignant Zio à abandonner sa position initiale pour les protéger.
+
+Leur formation commençait à se désorganiser.
+
+### XVII. Une formation qui se brise
+
+Ray venait d'interrompre son incantation.
+
+Un démon avait réussi à l'atteindre.
+
+— Yoon !
+
+La Sage runique s'approcha immédiatement de lui.
+
+— Chant runique !
+
+Un cercle de soin se dessina sur le sol.
+
+Ray consulta ses points de vie.
+
+Ils remontaient, mais pas suffisamment rapidement pour lui permettre de reprendre sa position.
+
+— Je vais devoir reculer un peu.
+
+Zio se déplaça afin de couvrir son retrait.
+
+Hasol se précipita vers les démons qui venaient de profiter de cette ouverture.
+
+Samia ralentit l'une des créatures.
+
+Hasol l'acheva avant de rejoindre Zio.
+
+— Ça va ? lui demanda-t-elle.
+
+— Pour le moment !
+
+Yoon poursuivait ses interventions auprès des blessés.
+
+Ray tenta de reprendre son attaque.
+
+Il commença une nouvelle incantation, mais plusieurs démons se précipitèrent une nouvelle fois dans sa direction.
+
+Il fut contraint d'interrompre son sort pour esquiver.
+
+La zone qu'il protégeait se retrouva momentanément sans défense.
+
+Zio dut une nouvelle fois se repositionner.
+
+— Ray, reste derrière moi !
+
+— Désolé !
+
+— Ce n'est pas le moment de t'excuser !
+
+Hasol combattait désormais plusieurs groupes de démons simultanément.
+
+Grâce à ses runes, elle parvenait à récupérer une part importante des points de vie qu'elle perdait.
+
+Mais chacun de ses compagnons ne disposait pas d'une telle autonomie.
+
+— Yoon ! Tu peux venir ici ? cria un chasseur.
+
+— J'arrive !
+
+À peine avait-elle rejoint le blessé qu'un autre appel retentissait.
+
+— Nous avons besoin de soins !
+
+Yoon serra les dents.
+
+— Je fais ce que je peux !
+
+Samia tenta de rejoindre une position depuis laquelle elle pourrait soutenir les deux groupes.
+
+Mais plusieurs démons se dirigèrent immédiatement vers elle.
+
+Elle dut à nouveau interrompre ses attaques pour se déplacer.
+
+Hasol remarqua que leur progression s'était arrêtée.
+
+Ils combattaient pratiquement au même endroit depuis plusieurs minutes.
+
+Chaque fois qu'une formation parvenait à avancer, une autre était contrainte de reculer.
+
+Les chasseurs n'arrivaient plus à maintenir leurs positions respectives.
+
+Et les démons continuaient d'affluer.
+
+### XVIII. L'ordre de repli
+
+— Rempart de lumière !
+
+Zio se plaça devant plusieurs chasseurs blessés.
+
+Hasol profita de sa protection pour frapper les démons qui s'approchaient.
+
+Un peu plus loin, Ray interrompit une nouvelle fois son incantation.
+
+Il posa un genou à terre.
+
+— Ray !
+
+Hasol se précipita dans sa direction.
+
+— Ça va, répondit-il difficilement.
+
+— Yoon !
+
+La Sage runique vint immédiatement le rejoindre.
+
+— Je m'en occupe !
+
+Hasol leva les yeux.
+
+Une formation entière venait de commencer à se replier.
+
+— Qu'est-ce qu'ils font ?
+
+Samia s'approcha.
+
+— Ils ont trop de blessés.
+
+— Mais s'ils reculent, nous allons devoir couvrir leur position !
+
+— Je sais.
+
+Hasol observa les démons qui continuaient d'avancer.
+
+Elle pouvait encore combattre.
+
+Ses réserves de Mana lui permettaient d'utiliser Siphon runique, et ses ensembles Vol de vie compensaient une grande partie des dégâts qu'elle subissait.
+
+Elle n'avait aucune envie de reculer.
+
+Mais derrière elle, la situation était bien différente.
+
+Plusieurs chasseurs n'étaient déjà plus en mesure de combattre.
+
+Un officier s'approcha de leur formation.
+
+— Repli général !
+
+Hasol se tourna brusquement vers lui.
+
+— Quoi ?!
+
+— Nous ne pouvons pas poursuivre dans ces conditions !
+
+— Mais nous n'avons même pas atteint le boss !
+
+— Justement !
+
+L'officier désigna les blessés.
+
+— Si nous continuons, nous n'aurons bientôt plus suffisamment de chasseurs capables de protéger notre retraite !
+
+Hasol serra les poings.
+
+— Je peux encore combattre !
+
+Zio se tourna vers elle.
+
+— Hasol !
+
+— Quoi ?
+
+— Regarde autour de toi !
+
+Elle observa Ray, puis les chasseurs qui tentaient de rejoindre les formations encore capables de les protéger.
+
+Yoon semblait épuisée.
+
+Samia avait déjà commencé à aider plusieurs blessés à se déplacer.
+
+— Tu ne pourras pas tous les protéger toute seule, reprit Zio.
+
+Hasol baissa les yeux.
+
+Elle le savait.
+
+Mais elle avait beaucoup de mal à accepter l'idée d'abandonner.
+
+— Très bien…
+
+Elle se tourna vers les démons.
+
+— Je vais couvrir votre retraite.
+
+— Je reste avec toi, répondit Zio.
+
+Samia ralentit les créatures qui tentaient de les contourner, tandis qu'Hasol et les autres combattants encore capables de tenir le front protégeaient le retrait des blessés.
+
+Lorsqu'ils atteignirent finalement le premier poste de repli, Hasol retira lentement son masque.
+
+Autour d'elle, les guérisseurs prenaient immédiatement en charge les blessés.
+
+Ray s'installa auprès de Yoon.
+
+— Je suis désolée, Ray, murmura la Sage runique.
+
+— Pourquoi ?
+
+— Je n'arrivais plus à vous soigner suffisamment vite…
+
+Ray secoua la tête.
+
+— Tu as fait tout ce que tu pouvais.
+
+Hasol les observa silencieusement.
+
+Ils n'avaient pas seulement échoué à vaincre le boss.
+
+Ils ne l'avaient même pas aperçu.
+
+### XIX. La chute des défenses
+
+Les responsables des guildes tentèrent de réorganiser les chasseurs encore capables de combattre.
+
+Mais les nouvelles qui leur parvenaient étaient de plus en plus inquiétantes.
+
+Plusieurs groupes de démons avaient déjà échappé au dispositif défensif.
+
+— Nous allons devoir protéger les accès à la capitale ! annonça un officier.
+
+Hasol observa le portail orange.
+
+— Nous devons retourner là-bas !
+
+Samia secoua la tête.
+
+— Avec qui ?
+
+— Les chasseurs encore capables de combattre !
+
+— Hasol, nous venons d'échouer avec quatre cents points de raid.
+
+La jeune Arcaniste demeura silencieuse.
+
+— Si nous tentons de reprendre nos positions avec les seuls chasseurs disponibles, poursuivit Samia, nous risquons de perdre ceux dont nous avons besoin pour protéger la population.
+
+Hasol serra les poings.
+
+— Alors, qu'est-ce qu'on fait ?
+
+— Nous défendons la ville.
+
+Hasol confia un message à l'un des hommes chargés des évacuations, lui demandant de s'assurer que ses parents avaient bien rejoint une zone sécurisée.
+
+Puis elle reprit sa place auprès des autres chasseurs.
+
+Les affrontements se poursuivirent.
+
+Plusieurs démons tentèrent de franchir les dernières lignes de défense.
+
+— Siphon runique !
+
+Hasol abattit une partie des créatures avant de rejoindre une autre formation en difficulté.
+
+Mais chaque fois qu'elle venait en aide à un groupe, un autre demandait des renforts.
+
+— Ils se dirigent vers les habitations !
+
+Hasol se retourna.
+
+Des chasseurs furent envoyés à leur poursuite.
+
+D'autres créatures profitèrent immédiatement des ouvertures laissées dans le dispositif.
+
+Au loin, une épaisse fumée commença à s'élever.
+
+Puis une seconde.
+
+Les démons avaient atteint la ville.
+
+### XX. La demeure Shun
+
+Les affrontements se poursuivirent durant plusieurs heures.
+
+Hasol avait perdu toute notion du temps.
+
+Elle courait d'une formation à une autre, venant en aide aux chasseurs qui ne parvenaient plus à contenir les démons.
+
+À plusieurs reprises, elle tenta d'obtenir des informations concernant ses parents.
+
+Personne n'était en mesure de lui répondre.
+
+— Les habitants de ce quartier ont-ils été évacués ? demanda-t-elle à un officier.
+
+— Nous attendons encore plusieurs rapports.
+
+— Et le domaine Shun ?
+
+L'homme consulta rapidement ses documents.
+
+— Je suis désolé. Je n'ai aucune information précise pour le moment.
+
+Hasol observa les différentes colonnes de fumée qui s'élevaient au-dessus de la ville.
+
+Elle ne parvenait plus à se concentrer sur le combat.
+
+— Samia !
+
+Son amie vint la rejoindre.
+
+— Qu'est-ce qu'il y a ?
+
+— Je n'ai toujours aucune nouvelle de mes parents !
+
+Samia observa les alentours.
+
+— Va les retrouver. Nous allons rester ici.
+
+Hasol hésita.
+
+— Mais…
+
+— Vas-y, Hasol !
+
+Elle acquiesça avant de prendre la direction de la demeure familiale.
+
+À mesure qu'elle progressait, elle découvrait l'étendue des dégâts.
+
+De nombreuses habitations avaient été détruites.
+
+Des habitants erraient dans les rues, à la recherche de leurs proches.
+
+Les chasseurs encore disponibles éliminaient les démons qui s'étaient dispersés dans les différents quartiers.
+
+Hasol abattit plusieurs créatures sur son chemin.
+
+Elle ne ralentissait que lorsque cela était nécessaire.
+
+*Pourvu qu'ils aient reçu mon message…*
+
+Elle emprunta la dernière rue menant à sa demeure.
+
+Puis elle s'arrêta brusquement.
+
+— Non…
+
+Elle resta immobile.
+
+Une partie du mur entourant le domaine avait été détruite.
+
+Les arbres du jardin étaient couchés sur le sol.
+
+De la demeure familiale, il ne restait que des pans de murs et un immense amas de décombres.
+
+— Papa ?!
+
+Hasol se précipita à l'intérieur du domaine.
+
+— Maman ?!
+
+Elle observa les ruines.
+
+— Papa ! Maman !
+
+Aucune réponse.
+
+Elle commença à déplacer les débris qui encombraient l'entrée.
+
+— Il y a quelqu'un ?!
+
+Elle aperçut une partie de l'escalier qui menait autrefois à sa chambre.
+
+Elle poursuivit ses recherches.
+
+— Maman !
+
+Ses mains tremblaient.
+
+Elle souleva un morceau de bois avant de le jeter derrière elle.
+
+— Répondez-moi !
+
+Ses yeux se remplirent de larmes.
+
+Elle repensa à cette journée passée en forêt avec sa mère.
+
+À son père qui lui apprenait à préparer son fameux lapin aux figues.
+
+À leurs rires.
+
+À toutes ces soirées qu'elle aurait aimé pouvoir revivre indéfiniment.
+
+Elle contempla les ruines de la pièce où ils avaient partagé tant de repas.
+
+— Non…
+
+Elle avait réussi à sauver sa mère.
+
+Elle avait réussi à sauver son père.
+
+Elle ne pouvait pas les perdre tous les deux.
+
+— S'il vous plaît…
+
+Ses jambes cédèrent.
+
+Elle s'effondra au milieu des décombres.
+
+— Papa… Maman…
+
+Un son grave retentit.
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+Hasol tenta de se relever.
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+— Répondez-moi…
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+Les larmes coulaient le long de ses joues.
+
+Elle ne savait même pas s'ils étaient encore en vie.
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+Puis le son changea.
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+---
+
+<span id="chapitre-10"></span>
+
+## Chapitre 10 — La force d'un groupe
+
+### I. Encore un cauchemar
+
+— Papa ! Maman !
+
+Hasol se redressa brutalement dans son lit.
+
+Elle observa les alentours.
+
+Son bureau, ses livres, les différents coffrets contenant ses runes…
+
+Tout était intact.
+
+Elle repoussa sa couverture et quitta précipitamment sa chambre pour rejoindre celle de ses parents.
+
+— Papa ? Maman ?
+
+Elle frappa plusieurs fois à la porte.
+
+Quelques instants plus tard, Armin ouvrit, encore à moitié endormi.
+
+— Hasol ? Qu'est-ce qui t'arrive, ma princesse ?
+
+Elle se jeta dans ses bras.
+
+Surprise par le bruit, Iseria se redressa à son tour.
+
+— Ma chérie ?
+
+Hasol tendit immédiatement une main vers elle.
+
+Iseria quitta son lit et rejoignit son époux.
+
+— Qu'est-ce qui se passe ?
+
+Hasol les serra tous les deux contre elle.
+
+— Désolée de vous avoir réveillés…
+
+Armin contempla son épouse avec inquiétude.
+
+Iseria, quant à elle, comprit immédiatement.
+
+— Encore un cauchemar ?
+
+Hasol acquiesça.
+
+— Notre maison était entièrement détruite… Je n'arrivais pas à vous retrouver…
+
+Armin lui caressa doucement les cheveux.
+
+— Nous sommes là, ma princesse.
+
+Hasol ferma les yeux.
+
+Elle resta ainsi plusieurs minutes, incapable de se détacher de ses parents.
+
+Lorsqu'elle regagna finalement sa chambre, elle alluma une petite lampe et récupéra son carnet.
+
+Elle se remémora les différentes scènes de son cauchemar.
+
+Une lumière orange.
+
+Des centaines de chasseurs mobilisés.
+
+Des créatures bien plus redoutables que celles qu'elle avait affrontées jusqu'à présent.
+
+Elle revit Samia, contrainte de quitter sa position pour échapper à un démon qui l'avait repérée à plusieurs dizaines de mètres.
+
+Puis Ray, incapable de terminer ses incantations.
+
+Yoon, débordée par les demandes de soins.
+
+Et Zio, obligé de se déplacer continuellement pour protéger leurs compagnons.
+
+Une phrase lui revint avec une étonnante précision.
+
+*Tu ne pourras pas tous les protéger toute seule, Hasol.*
+
+Elle posa sa plume quelques instants.
+
+Dans son cauchemar, elle avait utilisé toutes ses capacités. Ses runes lui permettaient de poursuivre les affrontements malgré les blessures qu'elle recevait.
+
+Pourtant, leur formation avait fini par céder.
+
+Elle nota soigneusement les paroles de Zio.
+
+Puis elle repensa aux ruines de la demeure familiale.
+
+Ses mains se mirent à trembler.
+
+— Il faut absolument que nous fermions ce portail…
+
+Elle reprit sa plume.
+
+Cette fois, elle ne voulait négliger aucun détail.
+
+### II. Un souvenir qui n'existe pas
+
+Une autre scène de son cauchemar lui revint à l'esprit.
+
+Une scène bien différente des précédentes.
+
+— Yoon, regarde !
+
+Hasol présentait deux runes à son amie.
+
+— Elles sont pour moi ?
+
+— Oui !
+
+Yoon contempla les deux runes Énergie, trois étoiles, améliorées à +9.
+
+Hasol lui expliqua que l'augmentation de ses PV maximaux améliorerait considérablement l'efficacité de Chant runique.
+
+Yoon finit par accepter les deux pierres.
+
+Elle consulta sa fiche de personnage avant de relever les yeux avec enthousiasme.
+
+Hasol contempla son carnet.
+
+Quelque chose la dérangeait profondément dans cette scène.
+
+Yoon paraissait beaucoup plus jeune.
+
+Elle retrouvait les traits de son amie à l'époque où elles fréquentaient encore l'Académie.
+
+Pourtant, Hasol était certaine de ne jamais lui avoir offert ces deux runes.
+
+Elle tenta de se remémorer leurs premières années, leurs entraînements et leurs différentes expéditions.
+
+Rien.
+
+— Pourquoi est-ce que j'ai rêvé de ça ?
+
+Jusqu'à présent, les événements qu'elle voyait dans ses cauchemars semblaient appartenir à son avenir.
+
+Mais cette fois, elle avait aperçu une Yoon beaucoup plus jeune qu'elle ne l'était aujourd'hui.
+
+Comment cette scène pourrait-elle encore se produire ?
+
+Hasol nota également cette étrange observation.
+
+Puis elle se remémora la promesse qu'elle avait faite à Samia.
+
+*Tu ne dois plus y faire face toute seule.*
+
+Elle referma son carnet.
+
+Elle irait la retrouver dès le lendemain matin.
+
+### III. Deux regards valent mieux qu'un
+
+Samia était déjà installée devant plusieurs cartes lorsqu'Hasol vint la rejoindre.
+
+— Bonjour, Hasol.
+
+— Bonjour…
+
+Samia releva immédiatement les yeux.
+
+— Tu as fait un nouveau cauchemar ?
+
+Hasol acquiesça.
+
+— Oui.
+
+Samia referma les documents qu'elle consultait.
+
+— Assieds-toi. Raconte-moi tout.
+
+Hasol posa son carnet sur la table avant de s'installer auprès de son amie.
+
+— Un nouveau type de portail va apparaître. Un portail orange.
+
+Samia récupéra une feuille.
+
+— Tu connais son emplacement ?
+
+— À proximité de la capitale.
+
+— Et ses caractéristiques ?
+
+Hasol lui présenta les informations qu'elle avait notées durant la nuit.
+
+Samia les examina attentivement.
+
+— Des démons de niveau cinquante… Un boss de niveau soixante-dix…
+
+Elle releva les yeux.
+
+— Quatre cents points de raid ?
+
+— Oui. Et malgré ça, nous avons échoué.
+
+— Vous avez été vaincus par le boss ?
+
+— Non… Nous ne l'avons même pas aperçu.
+
+Samia demeura silencieuse quelques instants.
+
+— Dans ce cas, reprenons depuis le début.
+
+Hasol lui raconta le déroulement de l'affrontement.
+
+Elle lui décrivit les premières vagues de démons, les difficultés rencontrées par les autres groupes, puis les événements qui avaient progressivement désorganisé leur formation.
+
+Lorsqu'elle évoqua la demeure familiale, sa voix se brisa.
+
+— Je ne savais même pas si mes parents étaient encore en vie…
+
+Samia posa sa main sur celle de son amie.
+
+— Nous allons faire en sorte que cela ne se produise pas.
+
+Hasol acquiesça.
+
+Samia contempla les notes qu'elle venait de prendre.
+
+— Mais nous devons d'abord comprendre pourquoi nous avons échoué.
+
+### IV. Les détails que l'on néglige
+
+— Reviens sur ce qui m'est arrivé, demanda Samia.
+
+— Un démon t'a repérée de très loin. Il s'est précipité vers toi et tu as été obligée de quitter ta position pour esquiver ses attaques.
+
+— Il n'a attaqué personne d'autre sur son passage ?
+
+Hasol réfléchit quelques instants.
+
+— Non… Maintenant que tu en parles, plusieurs démons sont passés juste devant des chasseurs vêtus de tenues sombres, comme s'ils ne les voyaient pas !
+
+Samia contempla la manche rouge de sa tenue.
+
+— Hasol… Et si c'était la couleur de nos tenues qui attirait leur attention ?
+
+— Tu crois ?
+
+— Cela expliquerait pourquoi nous affrontions davantage de démons que les autres formations.
+
+Hasol se remémora les différentes scènes de son cauchemar.
+
+— Les démons des portails précédents ne réagissaient pas de cette manière…
+
+— Ceux des portails orange semblent différents.
+
+Hasol acquiesça avant de récupérer sa plume.
+
+— Je vais demander à maman de nous fournir de nouvelles tenues. Du noir, cette fois-ci !
+
+— Ce serait effectivement plus prudent.
+
+Hasol nota cette première décision.
+
+Samia désigna ensuite une autre partie du récit.
+
+— Maintenant, parlons de Ray et de Yoon.
+
+Elles reconstituèrent progressivement les déplacements de leurs compagnons.
+
+Chaque fois que Ray avait été blessé, il avait été contraint de reculer pour permettre à Yoon de le soigner.
+
+Zio devait alors modifier sa position afin de le protéger.
+
+Pendant ce temps, Hasol était obligée de délaisser les créatures qu'elle affrontait pour combler les ouvertures laissées dans leur formation.
+
+— Si Yoon avait pu soigner Ray plus efficacement, expliqua Hasol, il n'aurait peut-être pas été obligé de se replier aussi souvent.
+
+— Et s'il avait pu terminer ses incantations plus rapidement, ajouta Samia, il aurait été moins exposé aux attaques.
+
+Hasol acquiesça.
+
+— Exactement !
+
+Elle contempla longuement ses notes.
+
+Puis elle relut les paroles de Zio.
+
+*Tu ne pourras pas tous les protéger toute seule, Hasol.*
+
+Elle posa lentement son carnet.
+
+— Samia… Depuis combien de temps n'ai-je pas examiné vos équipements runiques ?
+
+— Plusieurs années, probablement.
+
+Hasol baissa les yeux.
+
+Elle avait consacré énormément de temps à perfectionner ses propres runes.
+
+À préparer ses nouveaux cercles.
+
+À augmenter sa puissance et son autonomie au combat.
+
+Mais elle ignorait presque tout de l'évolution des équipements de ses compagnons.
+
+— Il va falloir que j'y remédie.
+
+### V. Une étrange question
+
+Avant de quitter la bibliothèque, Hasol évoqua la dernière scène de son cauchemar.
+
+— Il y a autre chose dont je voulais te parler.
+
+— Je t'écoute.
+
+— J'ai vu Yoon recevoir deux runes Énergie que je lui avais offertes.
+
+— Qu'est-ce qui t'inquiète là-dedans ?
+
+— Elle était beaucoup plus jeune que maintenant.
+
+Samia releva les yeux.
+
+— Beaucoup plus jeune ?
+
+— Oui. Elle ressemblait à la Yoon que nous connaissions à l'Académie. Et je suis certaine de ne jamais lui avoir offert ces runes.
+
+Samia posa sa plume.
+
+— Tu n'as aucun souvenir de cette scène ?
+
+— Aucun.
+
+— Tu es certaine qu'il s'agissait de Yoon ?
+
+— Absolument !
+
+Les deux amies demeurèrent silencieuses.
+
+— C'est étrange, reprit Samia. Si tes cauchemars te montrent réellement des événements futurs, cette scène n'a aucun sens.
+
+— C'est justement ce qui m'inquiète…
+
+Samia nota soigneusement cette observation sur une feuille distincte.
+
+— Pour le moment, nous ne disposons pas de suffisamment d'éléments pour comprendre la nature de tes rêves. Mais ne négligeons pas cette information.
+
+— D'accord.
+
+Hasol contempla les nombreuses feuilles qu'elles avaient remplies.
+
+La présence de Samia changeait énormément de choses.
+
+Seule, elle se serait probablement concentrée sur la demeure détruite de ses parents.
+
+Ensemble, elles avaient identifié plusieurs événements qui auraient pu paraître insignifiants au milieu de l'affrontement.
+
+Il était désormais temps d'agir.
+
+### VI. Montrez-moi vos runes !
+
+Le lendemain, Hasol demanda à Yoon, Ray et Samia de la retrouver à la bibliothèque.
+
+Lorsqu'ils furent tous installés, elle posa son carnet sur la table.
+
+— J'aimerais que vous me montriez vos runes.
+
+Yoon pencha légèrement la tête.
+
+— Nos runes ?
+
+— Oui, toutes vos runes.
+
+— Tu travailles sur une nouvelle combinaison ? demanda Ray.
+
+— Pas pour moi, cette fois-ci.
+
+Yoon fut la première à partager son équipement.
+
+<div class="system-window lit-window" data-window-id="L2-C10-F01" data-window-type="equipment">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F01-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F01.svg" alt="Fenêtre du système — SYSTÈME — ÉQUIPEMENT RUNIQUE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — ÉQUIPEMENT RUNIQUE</div>
+<h3><strong>Yoon Notos</strong></h3>
+<p>8 cercles de mana · 8 runes équipées</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F02" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F02-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F02.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R001"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Énergie, légendaire, orange">Énergie</span><span class="lit-sr-only"> (légendaire, orange)</span> 4★ <span class="upgrade-badge">+9</span></td><td class="rune-bonus">PV +840</td><td class="rune-bonus">Défense +58 ; Vitesse +8 ; Mana +60 ; Résistance +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F03" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F03-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F03.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R002"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Énergie, légendaire, orange">Énergie</span><span class="lit-sr-only"> (légendaire, orange)</span> 4★ <span class="upgrade-badge">+9</span></td><td class="rune-bonus">PV +840</td><td class="rune-bonus">Défense +72 ; Vitesse +8 ; Mana +60 ; Résistance +10 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F04" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F04-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F04.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R003"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Énergie, légendaire, orange">Énergie</span><span class="lit-sr-only"> (légendaire, orange)</span> 4★ <span class="upgrade-badge">+6</span></td><td class="rune-bonus">PV +620</td><td class="rune-bonus">Défense +46 ; Vitesse +6 ; Mana +40 ; Résistance +8 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F05" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F05-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F05.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R004"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Énergie, légendaire, orange">Énergie</span><span class="lit-sr-only"> (légendaire, orange)</span> 4★ <span class="upgrade-badge">+9</span></td><td class="rune-bonus">PV +840</td><td class="rune-bonus">Défense +64 ; Vitesse +6 ; Mana +80 ; Résistance +9 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F06" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F06-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F06.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R005"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Énergie, légendaire, orange">Énergie</span><span class="lit-sr-only"> (légendaire, orange)</span> 4★ <span class="upgrade-badge">+6</span></td><td class="rune-bonus">PV +620</td><td class="rune-bonus">Défense +52 ; Vitesse +8 ; Mana +40 ; Résistance +7 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F07" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F07-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F07.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R006"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Énergie, légendaire, orange">Énergie</span><span class="lit-sr-only"> (légendaire, orange)</span> 4★ <span class="upgrade-badge">+9</span></td><td class="rune-bonus">PV +840</td><td class="rune-bonus">Défense +60 ; Vitesse +8 ; Mana +60 ; Résistance +11 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F08" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F08-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F08.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R007"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Gardien, rare, bleue">Gardien</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+9</span></td><td class="rune-bonus">PV +1 280</td><td class="rune-bonus">Défense +30 ; Vitesse +6 ; Mana +30</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F09" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F09-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F09.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R008"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Gardien, rare, bleue">Gardien</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+6</span></td><td class="rune-bonus">PV +960</td><td class="rune-bonus">Défense +30 ; Mana +30</td></tr></tbody></table>
+<p><strong>Ensembles actifs</strong></p>
+<p>Énergie ×3 : <span class="rune-bonus">PV +45 %</span></p>
+<p>Gardien ×1 : <span class="rune-bonus">Défense +15 %</span></p>
+  </details>
+</div>
+
+— Maintenant, montre-moi ta fiche de personnage.
+
+— Très bien !
+
+<div class="character-sheet lit-window" data-window-id="L2-C10-F10" data-window-type="character">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F10-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F10.svg" alt="Fenêtre du système — SYSTÈME — FICHE DE PERSONNAGE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — FICHE DE PERSONNAGE</div>
+<h3><strong>Yoon Notos — Niveau 58</strong></h3>
+<p><strong><span class="lit-badge lit-badge--legendary" data-rarity="legendary" title="classe légendaire" aria-label="Sage runique, classe légendaire">Sage runique</span><span class="lit-sr-only"> (classe légendaire)</span></strong></p>
+<p>Statistique</p>
+<h3>PV</h3>
+<p><strong>Naturelle :</strong> 10 050</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+6 840</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">+45 %</span></p>
+<p><strong>Total :</strong> <strong>21 413</strong></p>
+<h3>Attaque</h3>
+<p><strong>Naturelle :</strong> 402</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>402</strong></p>
+<h3>Défense</h3>
+<p><strong>Naturelle :</strong> 685</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+412</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">+15 %</span></p>
+<p><strong>Total :</strong> <strong>1 200</strong></p>
+<h3>Vitesse</h3>
+<p><strong>Naturelle :</strong> 111</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+50</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>161</strong></p>
+<h3>Mana</h3>
+<p><strong>Naturelle :</strong> 1 000</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+400</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>1 400</strong></p>
+<h3>PA</h3>
+<p><strong>Naturelle :</strong> 880</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>880</strong></p>
+<p>Bonus de résistance : +57 %</p>
+  </details>
+</div>
+
+Hasol parcourut plusieurs fois les informations.
+
+— Mais pourquoi n'avez-vous pas amélioré vos runes plus que ça ?
+
+Yoon éclata de rire.
+
+— On n'est pas tous aussi riches que toi, princesse !
+
+Hasol conserva son sérieux.
+
+— Peut-être… Mais il va falloir que j'y remédie.
+
+Yoon cessa progressivement de rire.
+
+— Tu es sérieuse ?
+
+— Bien évidemment !
+
+Hasol désigna les six runes Énergie.
+
+— Il te faut absolument un ensemble Vitesse.
+
+— Tu penses ? Mes runes Énergie sont légendaires. Ça va me coûter une fortune de les remplacer !
+
+— Peut-être, mais elles ne sont même pas à six étoiles ! C'est fou que, depuis toutes ces années, tu utilises encore les runes que l'Académie t'avait fournies !
+
+Yoon haussa les épaules.
+
+— Elles me convenaient très bien jusqu'à présent.
+
+— Tu devrais acheter moins de sacs et investir un peu plus dans tes runes à l'avenir…
+
+— Hé ! Ne mêle pas mes sacs à cette histoire !
+
+— Bref, je vais te fournir les runes nécessaires.
+
+Hasol rapprocha naturellement sa chaise de celle de Ray.
+
+— Qu'en penses-tu ? Un ensemble Vitesse et le reste en Énergie, en privilégiant les PV ?
+
+Ray examina les caractéristiques de la Sage.
+
+— Oui. Avec de bonnes caractéristiques principales et secondaires, elle pourrait largement compenser la perte d'un ensemble Énergie. Et l'ensemble Vitesse réduirait ses temps d'incantation.
+
+— Exactement !
+
+— Surtout si tu portes toutes ses runes à +15.
+
+— Parfait ! On part là-dessus !
+
+Yoon contempla les deux passionnés.
+
+— Vous pourriez au moins faire semblant de me demander mon avis !
+
+— Non ! répondirent Hasol et Ray simultanément.
+
+Yoon éclata de rire.
+
+Samia, quant à elle, resta silencieuse.
+
+Elle connaissait les raisons qui poussaient son amie à se montrer aussi déterminée.
+
+### VII. Deux ensembles Vitesse
+
+Hasol se tourna ensuite vers Ray.
+
+— À ton tour !
+
+Le mage partagea sa fiche.
+
+<div class="system-window lit-window" data-window-id="L2-C10-F11" data-window-type="equipment">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F11-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F11.svg" alt="Fenêtre du système — SYSTÈME — ÉQUIPEMENT RUNIQUE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — ÉQUIPEMENT RUNIQUE</div>
+<h3><strong>Ray Corvus</strong></h3>
+<p>12 cercles de mana · 12 runes équipées</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F12" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F12-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F12.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R001"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">PV +150 ; Attaque +20 ; Défense +30 ; Vitesse +8</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F13" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F13-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F13.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R002"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 5★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +600</td><td class="rune-bonus">PV +200 ; Attaque +25 ; Défense +30 ; Vitesse +6</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F14" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F14-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F14.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R003"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+12</span></td><td class="rune-bonus">PA +750</td><td class="rune-bonus">PV +150 ; Attaque +20 ; Défense +30 ; Vitesse +6</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F15" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F15-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F15.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R004"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">PV +100 ; Attaque +20 ; Défense +15 ; Vitesse +8</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F16" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F16-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F16.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R005"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 5★ <span class="upgrade-badge">+12</span></td><td class="rune-bonus">PA +360</td><td class="rune-bonus">PV +150 ; Attaque +15 ; Défense +30 ; Vitesse +6</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F17" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F17-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F17.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R006"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">PV +300 ; Attaque +30 ; Défense +45 ; Vitesse +12</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F18" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F18-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F18.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R007"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+12</span></td><td class="rune-bonus">PA +750</td><td class="rune-bonus">PV +150 ; Attaque +20 ; Défense +30 ; Vitesse +6</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F19" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F19-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F19.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R008"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 5★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +600</td><td class="rune-bonus">PV +150 ; Attaque +20 ; Défense +15 ; Vitesse +8</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F20" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F20-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F20.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R009"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Énergie, rare, bleue">Énergie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+12</span></td><td class="rune-bonus">Mana +200</td><td class="rune-bonus">PV +150 ; Défense +30 ; Vitesse +6 ; PA +60</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F21" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F21-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F21.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R010"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Énergie, rare, bleue">Énergie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">Mana +300</td><td class="rune-bonus">PV +300 ; Défense +45 ; Vitesse +8 ; PA +120</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F22" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F22-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F22.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R011"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Gardien, rare, bleue">Gardien</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+12</span></td><td class="rune-bonus">Défense +118</td><td class="rune-bonus">PV +150 ; Vitesse +6 ; Mana +40 ; PA +120</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F23" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F23-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F23.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R012"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Gardien, rare, bleue">Gardien</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">Défense +160</td><td class="rune-bonus">PV +300 ; Vitesse +8 ; Mana +60 ; PA +120</td></tr></tbody></table>
+<p><strong>Ensembles actifs</strong></p>
+<p>Arcanique ×2 : <span class="rune-bonus">Puissance arcanique +2 400</span></p>
+<p>Énergie ×1 : <span class="rune-bonus">PV +15 %</span></p>
+<p>Gardien ×1 : <span class="rune-bonus">Défense +15 %</span></p>
+  </details>
+</div>
+
+<div class="character-sheet lit-window" data-window-id="L2-C10-F24" data-window-type="character">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F24-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F24.svg" alt="Fenêtre du système — SYSTÈME — FICHE DE PERSONNAGE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — FICHE DE PERSONNAGE</div>
+<h3><strong>Ray Corvus — Niveau 62</strong></h3>
+<p><strong><span class="lit-badge lit-badge--common" data-rarity="common" title="classe commune" aria-label="Mage de feu, classe commune">Mage de feu</span><span class="lit-sr-only"> (classe commune)</span></strong></p>
+<p>Statistique</p>
+<h3>PV</h3>
+<p><strong>Naturelle :</strong> 9 020</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+2 250</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">+15 %</span></p>
+<p><strong>Total :</strong> <strong>12 623</strong></p>
+<h3>Attaque</h3>
+<p><strong>Naturelle :</strong> 1 510</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+170</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>1 680</strong></p>
+<h3>Défense</h3>
+<p><strong>Naturelle :</strong> 470</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+578</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">+15 %</span></p>
+<p><strong>Total :</strong> <strong>1 119</strong></p>
+<h3>Vitesse</h3>
+<p><strong>Naturelle :</strong> 110</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+88</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>198</strong></p>
+<h3>Mana</h3>
+<p><strong>Naturelle :</strong> 800</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+600</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>1 400</strong></p>
+<h3>PA</h3>
+<p><strong>Naturelle :</strong> 2 050</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+7 080</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">+2 400</span></p>
+<p><strong>Total :</strong> <strong>11 530</strong></p>
+  </details>
+</div>
+
+Yoon se pencha pour examiner les runes du mage.
+
+— Eh bien, Ray ! Je vois qu'être le fiancé de notre artisane préférée t'a valu quelques privilèges !
+
+Hasol baissa légèrement les yeux tandis que Ray demeura silencieux.
+
+Réalisant aussitôt la maladresse de ses propos, Yoon perdit son sourire.
+
+— Désolée… Je n'aurais pas dû dire ça.
+
+— Ce n'est rien, Yoon, répondit Hasol en lui adressant un léger sourire.
+
+Elle reporta rapidement son attention sur les runes de Ray.
+
+— Bon, revenons à nos ensembles…
+
+Samia préféra ne pas intervenir.
+
+— Pour toi, Ray, je partirais sur deux ensembles Vitesse et un ensemble Arcanique.
+
+— Deux ensembles Vitesse ?
+
+— Oui. Le temps durant lequel tu dois rester immobile pour incanter tes sorts est devenu un véritable handicap depuis l'apparition des portails bleus.
+
+Ray acquiesça.
+
+— J'ai effectivement de plus en plus de difficultés à terminer certaines incantations sans devoir me repositionner.
+
+— Et nous allons privilégier exclusivement la Puissance arcanique en caractéristique principale.
+
+Le mage réfléchit quelques instants.
+
+— Avec deux ensembles Vitesse, je perdrais une partie de ma Puissance arcanique provenant des bonus d'ensemble. Mais de bonnes caractéristiques principales sur les douze runes pourraient largement compenser cette différence.
+
+Hasol sourit.
+
+— C'est précisément ce que j'avais en tête !
+
+Ray contempla ses runes.
+
+— Oui, mais tu te rends compte de l'effort financier que ça va représenter ? En revendant mes runes actuelles, j'aurais à peine de quoi me procurer un ensemble Vitesse de qualité moyenne.
+
+Hasol sourit.
+
+— Depuis l'apparition des portails violets, j'ai accumulé un stock énorme de runes de quatre à six étoiles à fort potentiel. Grâce à mon passif Aimant runique, les runes me tombent entre les mains comme par magie ! Si je sélectionne les plus intéressantes et que je les améliore à +12 avant de les revendre, je suis certaine de pouvoir financer l'intégralité de vos nouveaux équipements.
+
+Elle se tourna vers Samia.
+
+— Même le tien, Samia ! Donc, à ton tour, montre-moi tes runes !
+
+Samia acquiesça avec sérieux.
+
+— Très bien.
+
+### VIII. Toujours plus de folie
+
+Une nouvelle fenêtre apparut.
+
+<div class="system-window lit-window" data-window-id="L2-C10-F25" data-window-type="equipment">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F25-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F25.svg" alt="Fenêtre du système — SYSTÈME — ÉQUIPEMENT RUNIQUE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — ÉQUIPEMENT RUNIQUE</div>
+<h3><strong>Samia Claire</strong></h3>
+<p>8 cercles de mana · 8 runes équipées</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F26" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F26-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F26.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R001"><td><span class="lit-badge lit-badge--rune-epic" data-rarity="epic" title="épique, violette" aria-label="Fatal, épique, violette">Fatal</span><span class="lit-sr-only"> (épique, violette)</span> 6★ <span class="upgrade-badge">+12</span></td><td class="rune-bonus">Attaque +118</td><td class="rune-bonus">PV +150 ; Défense +30 ; Vitesse +8 ; PA +120</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F27" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F27-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F27.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R002"><td><span class="lit-badge lit-badge--rune-epic" data-rarity="epic" title="épique, violette" aria-label="Fatal, épique, violette">Fatal</span><span class="lit-sr-only"> (épique, violette)</span> 6★ <span class="upgrade-badge">+12</span></td><td class="rune-bonus">Attaque +118</td><td class="rune-bonus">PV +150 ; Défense +30 ; Vitesse +8 ; PA +140</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F28" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F28-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F28.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R003"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Fatal, légendaire, orange">Fatal</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+9</span></td><td class="rune-bonus">Attaque +94</td><td class="rune-bonus">Vitesse +8 ; PA +120 ; Défense +9 % ; Résistance +6 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F29" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F29-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F29.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R004"><td><span class="lit-badge lit-badge--rune-epic" data-rarity="epic" title="épique, violette" aria-label="Fatal, épique, violette">Fatal</span><span class="lit-sr-only"> (épique, violette)</span> 6★ <span class="upgrade-badge">+12</span></td><td class="rune-bonus">Attaque +118</td><td class="rune-bonus">PV +150 ; Défense +30 ; Vitesse +8 ; PA +120</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F30" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F30-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F30.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R005"><td><span class="lit-badge lit-badge--rune-epic" data-rarity="epic" title="épique, violette" aria-label="Vitesse, épique, violette">Vitesse</span><span class="lit-sr-only"> (épique, violette)</span> 6★ <span class="upgrade-badge">+12</span></td><td class="rune-bonus">Vitesse +30</td><td class="rune-bonus">PV +150 ; Attaque +20 ; PA +120 ; Défense +9 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F31" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F31-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F31.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R006"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Vitesse, légendaire, orange">Vitesse</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+9</span></td><td class="rune-bonus">Attaque +94</td><td class="rune-bonus">PV +150 ; Vitesse +8 ; PA +120 ; Résistance +6 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F32" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F32-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F32.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R007"><td><span class="lit-badge lit-badge--rune-epic" data-rarity="epic" title="épique, violette" aria-label="Vitesse, épique, violette">Vitesse</span><span class="lit-sr-only"> (épique, violette)</span> 6★ <span class="upgrade-badge">+12</span></td><td class="rune-bonus">Attaque +118</td><td class="rune-bonus">PV +150 ; Vitesse +8 ; PA +120 ; Défense +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F33" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F33-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F33.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R008"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Vitesse, légendaire, orange">Vitesse</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+9</span></td><td class="rune-bonus">Vitesse +23</td><td class="rune-bonus">PV +150 ; Attaque +20 ; PA +120 ; Résistance +6 %</td></tr></tbody></table>
+<p><strong>Ensembles actifs</strong></p>
+<p>Fatal ×1 : <span class="rune-bonus">Attaque +35 %</span></p>
+<p>Vitesse ×1 : <span class="rune-bonus">Vitesse +30 %</span></p>
+  </details>
+</div>
+
+<div class="character-sheet lit-window" data-window-id="L2-C10-F34" data-window-type="character">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F34-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F34.svg" alt="Fenêtre du système — SYSTÈME — FICHE DE PERSONNAGE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — FICHE DE PERSONNAGE</div>
+<h3><strong>Samia Claire — Niveau 59</strong></h3>
+<p><strong><span class="lit-badge lit-badge--common" data-rarity="common" title="classe commune" aria-label="Marcheuse du voile, classe commune">Marcheuse du voile</span><span class="lit-sr-only"> (classe commune)</span></strong></p>
+<p>Statistique</p>
+<h3>PV</h3>
+<p><strong>Naturelle :</strong> 8 950</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+1 050</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>10 000</strong></p>
+<h3>Attaque</h3>
+<p><strong>Naturelle :</strong> 650</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+700</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">+35 %</span></p>
+<p><strong>Total :</strong> <strong>1 578</strong></p>
+<h3>Défense</h3>
+<p><strong>Naturelle :</strong> 540</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+90 / 30 %</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>792</strong></p>
+<h3>Vitesse</h3>
+<p><strong>Naturelle :</strong> 125</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+101</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">+30 %</span></p>
+<p><strong>Total :</strong> <strong>264</strong></p>
+<h3>Mana</h3>
+<p><strong>Naturelle :</strong> 950</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>950</strong></p>
+<h3>PA</h3>
+<p><strong>Naturelle :</strong> 2 180</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+980</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>3 160</strong></p>
+<p>Bonus de résistance : +18 %</p>
+  </details>
+</div>
+
+Hasol examina attentivement les informations.
+
+— Toutes à six étoiles… Tu as de très belles runes, Samia !
+
+— J'ai consacré une partie de mes récompenses de raid à les acquérir.
+
+— Tes ensembles sont cohérents, Samia. En revanche, il va falloir passer à des runes offrant des pourcentages d'Attaque en caractéristique principale.
+
+— Ah bah oui… Toujours plus de folie ! réagit Ray.
+
+Hasol lui adressa un sourire amusé.
+
+— Je compte bien faire la même chose pour toi et Yoon ! Dans ton cas, Ray, nous conserverons la Puissance arcanique en caractéristique principale, mais tes caractéristiques secondaires sont essentiellement constituées de valeurs fixes. Nous pouvons largement les optimiser en privilégiant les pourcentages lorsqu'ils existent.
+
+— Effectivement, à notre niveau, ce serait bien plus intéressant.
+
+— Quant à toi, Yoon, nous allons privilégier les pourcentages de PV.
+
+Yoon leva les mains.
+
+— D'accord, je vous fais confiance ! De toute façon, j'ai toujours détesté les mathématiques !
+
+Hasol et Ray éclatèrent de rire, tandis que Samia poursuivait attentivement la lecture de sa fiche.
+
+### IX. Quarante-quatre cercles
+
+Yoon se tourna soudainement vers Hasol.
+
+— Et sinon, toi, tu en es où avec tes runes ?
+
+— Moi ?
+
+— Oui ! Depuis tout à l'heure, tu examines nos équipements, mais ça fait longtemps que tu ne nous as pas montré le tien !
+
+Ray releva les yeux avec intérêt.
+
+— C'est vrai. Combien de cercles de mana possèdes-tu désormais ?
+
+Hasol leur adressa un sourire avant de partager son équipement.
+
+— Regardez par vous-mêmes !
+
+<div class="system-window lit-window" data-window-id="L2-C10-F35" data-window-type="equipment">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F35-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F35.svg" alt="Fenêtre du système — SYSTÈME — ÉQUIPEMENT RUNIQUE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — ÉQUIPEMENT RUNIQUE</div>
+<h3><strong>Hasol Shun</strong></h3>
+<p class="lit-window__row"><strong>Cercles de mana :</strong> <span><strong>44</strong></span></p>
+<p class="lit-window__row"><strong>Runes équipées :</strong> <span><strong>44/44</strong></span></p>
+<p>Runes 6★</p>
+<h3><strong>40</strong></h3>
+<p>Runes 5★</p>
+<h3><strong>4</strong></h3>
+<p><strong>25 runes</strong></p>
+<p><strong>15 runes</strong></p>
+<p><strong>4 runes</strong></p>
+<p><strong>Vol de vie</strong></p>
+<p>8 runes</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F36" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F36-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F36.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R001"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vol de vie, rare, bleue">Vol de vie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">ATK +12 % ; VIT +6 ; DEF +14 % ; PRÉ +10 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F37" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F37-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F37.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R002"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vol de vie, rare, bleue">Vol de vie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +63 %</td><td class="rune-bonus">PA +60 ; VIT +12 ; PV +12 % ; RÉS +8 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F38" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F38-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F38.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R003"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vol de vie, rare, bleue">Vol de vie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">PA +60 ; ATK +24 % ; VIT +3 ; Mana +40</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F39" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F39-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F39.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R004"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vol de vie, rare, bleue">Vol de vie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">VIT +42</td><td class="rune-bonus">PA +60 ; ATK +9 % ; Mana +65 ; DEF +15 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F40" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F40-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F40.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R005"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vol de vie, rare, bleue">Vol de vie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">ATK +21 % ; VIT +13 ; Mana +60 ; DEF +7 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F41" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F41-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F41.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R006"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vol de vie, rare, bleue">Vol de vie</span><span class="lit-sr-only"> (rare, bleue)</span> 5★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +51 %</td><td class="rune-bonus">PA +100 ; VIT +10 ; PRÉ +12 % ; DEF +6 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F42" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F42-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F42.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R007"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vol de vie, rare, bleue">Vol de vie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">DEF +63 %</td><td class="rune-bonus">PA +60 ; ATK +6 % ; VIT +15 ; PV +11 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F43" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F43-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F43.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R008"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vol de vie, rare, bleue">Vol de vie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +63 %</td><td class="rune-bonus">PA +120 ; VIT +9 ; PV +325 ; DEF +5 %</td></tr></tbody></table>
+<p><strong>Arcanique</strong></p>
+<p>8 runes</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F44" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F44-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F44.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R009"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">ATK +16 % ; VIT +10 ; DEF +25 ; ATK +20</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F45" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F45-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F45.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R010"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">ATK +8 % ; VIT +3 ; ATK +20 ; PRÉ +24 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F46" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F46-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F46.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R011"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +63 %</td><td class="rune-bonus">PA +120 ; VIT +5 ; DEF +8 % ; PRÉ +14 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F47" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F47-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F47.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R012"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">PA +120 ; ATK +10 % ; VIT +4 ; DEF +13 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F48" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F48-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F48.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R013"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">ATK +4 % ; VIT +10 ; DEF +85 ; PV +75</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F49" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F49-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F49.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R014"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 5★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +51 %</td><td class="rune-bonus">PA +60 ; VIT +17 ; PV +7 % ; PV +125</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F50" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F50-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F50.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R015"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">VIT +42</td><td class="rune-bonus">PA +120 ; ATK +12 % ; PV +150 ; PRÉ +16 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F51" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F51-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F51.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R016"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">PA +220 ; ATK +12 % ; VIT +4 ; PRÉ +5 %</td></tr></tbody></table>
+<p><strong>Vitesse</strong></p>
+<p>8 runes</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F52" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F52-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F52.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R017"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">VIT +42</td><td class="rune-bonus">PA +140 ; ATK +8 % ; DEF +7 % ; RÉS +11 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F53" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F53-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F53.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R018"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +63 %</td><td class="rune-bonus">PA +200 ; VIT +6 ; DEF +8 % ; DEF +35</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F54" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F54-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F54.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R019"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">ATK +12 % ; VIT +7 ; Mana +40 ; DEF +55</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F55" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F55-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F55.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R020"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">DEF +63 %</td><td class="rune-bonus">PA +80 ; ATK +16 % ; VIT +13 ; PV +7 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F56" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F56-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F56.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R021"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">VIT +42</td><td class="rune-bonus">PA +160 ; ATK +7 % ; RÉS +6 % ; DEF +11 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F57" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F57-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F57.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R022"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 5★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +51 %</td><td class="rune-bonus">PA +60 ; VIT +9 ; PV +8 % ; ATK +40</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F58" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F58-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F58.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R023"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">ATK +6 % ; VIT +4 ; RÉS +29 % ; DEF +11 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F59" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F59-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F59.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R024"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">PA +20 ; ATK +29 % ; VIT +9 ; PV +125</td></tr></tbody></table>
+<p><strong>Énergie</strong></p>
+<p>2 runes</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F60" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F60-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F60.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R025"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Énergie, rare, bleue">Énergie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">PA +200 ; ATK +13 % ; VIT +5 ; Mana +20</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F61" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F61-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F61.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R026"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Énergie, rare, bleue">Énergie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +63 %</td><td class="rune-bonus">PA +100 ; VIT +3 ; Mana +75 ; PV +18 %</td></tr></tbody></table>
+<p><strong>Gardien</strong></p>
+<p>2 runes</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F62" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F62-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F62.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R027"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Gardien, rare, bleue">Gardien</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">DEF +63 %</td><td class="rune-bonus">PA +140 ; ATK +8 % ; VIT +14 ; RÉS +5 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F63" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F63-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F63.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R028"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Gardien, rare, bleue">Gardien</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">ATK +6 % ; VIT +11 ; DEF +27 % ; PV +11 %</td></tr></tbody></table>
+<p><strong>Fatal</strong></p>
+<p>8 runes</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F64" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F64-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F64.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R029"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Fatal, rare, bleue">Fatal</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +63 %</td><td class="rune-bonus">PA +40 ; VIT +10 ; Mana +95 ; PV +14 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F65" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F65-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F65.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R030"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Fatal, rare, bleue">Fatal</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">ATK +8 % ; VIT +11 ; ATK +20 ; DEF +14 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F66" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F66-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F66.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R031"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Fatal, rare, bleue">Fatal</span><span class="lit-sr-only"> (rare, bleue)</span> 5★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +51 %</td><td class="rune-bonus">PA +80 ; VIT +4 ; RÉS +15 % ; PV +250</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F67" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F67-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F67.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R032"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Fatal, rare, bleue">Fatal</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">PA +160 ; ATK +7 % ; VIT +16 ; ATK +20</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F68" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F68-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F68.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R033"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Fatal, rare, bleue">Fatal</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +160</td><td class="rune-bonus">VIT +8 ; PV +25 ; PA +60 ; RÉS +6 %</td></tr></tbody></table>
+<p>Cadeau d'Armin</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F69" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F69-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F69.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R034"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Fatal, rare, bleue">Fatal</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">VIT +42</td><td class="rune-bonus">PA +160 ; ATK +6 % ; ATK +30 ; RÉS +5 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F70" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F70-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F70.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R035"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Fatal, rare, bleue">Fatal</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">ATK +17 % ; VIT +10 ; RÉS +13 % ; DEF +7 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F71" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F71-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F71.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R036"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Fatal, rare, bleue">Fatal</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +63 %</td><td class="rune-bonus">PA +100 ; VIT +14 ; Mana +40 ; PV +100</td></tr></tbody></table>
+<p><strong>Énergie</strong></p>
+<p>2 runes</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F72" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F72-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F72.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R037"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Énergie, rare, bleue">Énergie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">PA +60 ; ATK +25 % ; VIT +8 ; RÉS +7 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F73" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F73-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F73.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R038"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Énergie, rare, bleue">Énergie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +63 %</td><td class="rune-bonus">PA +100 ; VIT +23 ; PV +8 % ; Mana +30</td></tr></tbody></table>
+<p><strong>Gardien</strong></p>
+<p>2 runes</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F74" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F74-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F74.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R039"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Gardien, rare, bleue">Gardien</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">DEF +160</td><td class="rune-bonus">PV +60 ; Mana +20 ; VIT +4 ; RÉS +6 %</td></tr></tbody></table>
+<p>Cadeau d'Armin</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F75" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F75-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F75.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R040"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Gardien, rare, bleue">Gardien</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">PA +120 ; ATK +13 % ; VIT +10 ; ATK +20</td></tr></tbody></table>
+<p><strong>Déchirure</strong></p>
+<p>4 runes</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F76" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F76-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F76.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R041"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Déchirure, rare, bleue">Déchirure</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">ATK +63 %</td><td class="rune-bonus">PA +100 ; VIT +10 ; PV +17 % ; PRÉ +7 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F77" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F77-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F77.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R042"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Déchirure, rare, bleue">Déchirure</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">ATK +5 % ; VIT +13 ; DEF +55 ; PRÉ +8 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F78" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F78-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F78.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R043"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Déchirure, rare, bleue">Déchirure</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">VIT +42</td><td class="rune-bonus">PA +100 ; ATK +14 % ; DEF +45 ; ATK +15</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F79" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F79-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F79.svg" alt="Fenêtre du système — Hasol Shun. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Hasol Shun</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-HAS-R044"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Déchirure, rare, bleue">Déchirure</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">ATK +26 % ; VIT +5 ; PV +5 % ; PV +125</td></tr></tbody></table>
+<p>ATK : Attaque · DEF : Défense · VIT : Vitesse · PA : Puissance arcanique · PRÉ : Précision · RÉS : Résistance.</p>
+  </details>
+</div>
+
+<div class="character-sheet lit-window" data-window-id="L2-C10-F80" data-window-type="character">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F80-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F80.svg" alt="Fenêtre du système — SYSTÈME — FICHE DE PERSONNAGE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — FICHE DE PERSONNAGE</div>
+<h3><strong>Hasol Shun</strong></h3>
+<h3><strong><span class="lit-badge lit-badge--astral" data-rarity="astral" title="classe astrale" aria-label="Arcaniste runique, classe astrale">Arcaniste runique</span><span class="lit-sr-only"> (classe astrale)</span></strong></h3>
+<p class="lit-window__row"><strong>Niveau :</strong> <span><strong>64</strong></span></p>
+<p class="lit-window__row"><strong>Cercles de mana :</strong> <span><strong>44</strong></span></p>
+<p class="lit-window__row"><strong>Runes équipées :</strong> <span><strong>44/44</strong></span></p>
+<p class="lit-window__row"><strong>Bonus d'ensemble actifs :</strong> <span><strong>13</strong></span></p>
+<p><strong>Points de vie</strong></p>
+<h3><strong>100 624</strong></h3>
+<p class="lit-window__row"><strong>Naturelle :</strong> <span>13 200</span></p>
+<p class="lit-window__row"><strong>Bonus fixe :</strong> <span class="rune-bonus">+1 360</span></p>
+<p class="lit-window__row"><strong>Bonus en % :</strong> <span class="rune-bonus">+622 %</span></p>
+<p class="lit-window__row"><strong>Bonus d'ensemble :</strong> <span class="rune-bonus">+30 %</span></p>
+<p><strong>Attaque</strong></p>
+<h3><strong>5 289</strong></h3>
+<p class="lit-window__row"><strong>Naturelle :</strong> <span>380</span></p>
+<p class="lit-window__row"><strong>Bonus fixe :</strong> <span class="rune-bonus">+345</span></p>
+<p class="lit-window__row"><strong>Bonus en % :</strong> <span class="rune-bonus">+1 131 %</span></p>
+<p class="lit-window__row"><strong>Bonus d'ensemble :</strong> <span class="rune-bonus">+70 %</span></p>
+<p><strong>Défense</strong></p>
+<h3><strong>1 734</strong></h3>
+<p class="lit-window__row"><strong>Naturelle :</strong> <span>270</span></p>
+<p class="lit-window__row"><strong>Bonus fixe :</strong> <span class="rune-bonus">+460</span></p>
+<p class="lit-window__row"><strong>Bonus en % :</strong> <span class="rune-bonus">+342 %</span></p>
+<p class="lit-window__row"><strong>Bonus d'ensemble :</strong> <span class="rune-bonus">+30 %</span></p>
+<p><strong>Vitesse</strong></p>
+<h3><strong>811</strong></h3>
+<p class="lit-window__row"><strong>Naturelle :</strong> <span>132</span></p>
+<p class="lit-window__row"><strong>Bonus fixe :</strong> <span class="rune-bonus">+600</span></p>
+<p class="lit-window__row"><strong>Bonus en % :</strong> <span class="rune-bonus">—</span></p>
+<p class="lit-window__row"><strong>Bonus d'ensemble :</strong> <span class="rune-bonus">+60 %</span></p>
+<p><strong>Mana</strong></p>
+<h3><strong>4 285</strong></h3>
+<p class="lit-window__row"><strong>Naturelle :</strong> <span>3 800</span></p>
+<p class="lit-window__row"><strong>Bonus fixe :</strong> <span class="rune-bonus">+485</span></p>
+<p class="lit-window__row"><strong>Bonus en % :</strong> <span class="rune-bonus">—</span></p>
+<p class="lit-window__row"><strong>Bonus d'ensemble :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Puissance arcanique</strong></p>
+<h3><strong>22 430</strong></h3>
+<p class="lit-window__row"><strong>Naturelle :</strong> <span>2 350</span></p>
+<p class="lit-window__row"><strong>Bonus fixe :</strong> <span class="rune-bonus">+17 680</span></p>
+<p class="lit-window__row"><strong>Bonus en % :</strong> <span class="rune-bonus">—</span></p>
+<p class="lit-window__row"><strong>Bonus d'ensemble :</strong> <span class="rune-bonus">+2 400</span></p>
+<p class="lit-window__row"><strong>Chance critique effective :</strong> <span><strong>100 %</strong></span></p>
+<p class="lit-window__row"><strong>Dégâts critiques :</strong> <span><strong>374,3 %</strong></span></p>
+<p class="lit-window__row"><strong>Bonus de précision :</strong> <span class="rune-bonus"><strong>+96 %</strong></span></p>
+<p class="lit-window__row"><strong>Bonus de résistance :</strong> <span class="rune-bonus"><strong>+111 %</strong></span></p>
+<p><strong>Ensembles actifs</strong></p>
+<p><strong>Vol de vie ×2</strong></p>
+<p>Récupération de PV</p>
+<p><strong>Arcanique ×2</strong></p>
+<p>PA +2 400</p>
+<p><strong>Vitesse ×2</strong></p>
+<p>Vitesse +60 %</p>
+<p><strong>Fatal ×2</strong></p>
+<p>Attaque +70 %</p>
+<p><strong>Énergie ×2</strong></p>
+<p>PV +30 %</p>
+<p><strong>Gardien ×2</strong></p>
+<p>Défense +30 %</p>
+<p><strong>Déchirure ×1</strong></p>
+<p>Destruction de PV maximaux : 10 % des dégâts infligés</p>
+<p>Caractéristiques hors effets temporaires de compétences.</p>
+  </details>
+</div>
+
+Yoon resta bouche bée.
+
+— Quarante-quatre cercles ?! Plus de cent mille points de vie ?! Mais quand est-ce que tu vas t'arrêter ?
+
+— Pourquoi devrais-je m'arrêter ? répondit Hasol en riant.
+
+Ray examina attentivement sa fiche.
+
+— Vingt-deux mille quatre cent trente points de Puissance arcanique… Et huit cent onze de Vitesse !
+
+— Pas mal, hein ?
+
+Yoon secoua la tête.
+
+— Et dire que le Système considère toujours que tu as une classe de soutien…
+
+Hasol éclata de rire.
+
+Ray poursuivit l'examen de ses runes.
+
+— Et elle pourrait avoir des caractéristiques encore plus impressionnantes si elle n'était pas aussi sentimentale à l'égard de deux de ses runes…
+
+Hasol lui adressa un regard réprobateur.
+
+— Il est hors de question que je les remplace ! Ce sont les premières runes que papa m'a offertes !
+
+— Je sais, je sais… répondit Ray en souriant.
+
+Yoon éclata de rire.
+
+— Même notre grande Arcaniste runique a ses petites faiblesses !
+
+— Et je les assume parfaitement !
+
+Samia, quant à elle, comprenait désormais comment son amie parvenait à affronter autant de démons sans leur assistance.
+
+### X. Une course contre le temps
+
+Les semaines suivantes, Hasol passa une grande partie de son temps dans son atelier.
+
+Un calendrier était accroché au mur, juste au-dessus de son établi.
+
+Une date y était entourée à l'encre orange : celle de l'apparition du nouveau portail.
+
+Chaque matin, elle prenait soin de barrer la journée précédente.
+
+Elle savait exactement de combien de temps elle disposait pour préparer les nouveaux équipements de ses compagnons.
+
+Il était hors de question que le portail apparaisse avant qu'elle ait terminé son travail.
+
+Hasol ouvrit son Anneau runique et en sortit plusieurs coffrets.
+
+Des dizaines de runes apparurent sur son établi.
+
+Puis d'autres encore.
+
+— Bon… Au travail !
+
+Elle entreprit de sélectionner les runes les plus intéressantes grâce à Œil runique.
+
+Certaines étaient destinées à ses compagnons. D'autres seraient améliorées à +12 avant d'être revendues.
+
+Elle prenait également soin de conserver suffisamment de runes ordinaires pour ses futures utilisations d'Aura runique.
+
+Après plusieurs journées de préparation, Hasol disposait enfin d'un premier lot de runes à vendre.
+
+Elle contempla les différentes pierres améliorées à +12 et inscrivit leur prix de vente sur une feuille.
+
+— Ça me fait mal au cœur de vendre d'aussi belles runes à un prix aussi bas… Mais j'ai vraiment besoin de fonds.
+
+Elle leva les yeux vers son calendrier.
+
+Elle aurait certainement pu en tirer un bien meilleur prix en prenant le temps de trouver les bons acheteurs.
+
+Mais le temps lui manquait.
+
+À la fin de la journée, Hasol n'en revenait pas.
+
+Toutes les runes qu'elle avait mises en vente avaient trouvé preneur. Certains acheteurs s'étaient même engagés à revenir le lendemain, espérant profiter de nouvelles offres.
+
+Elle comptabilisa ses recettes avec satisfaction.
+
+— Je ne pensais vraiment pas qu'elles partiraient aussi vite !
+
+Elle contempla les nombreux coffrets de runes qu'il lui restait à améliorer, puis leva les yeux vers son calendrier.
+
+— À ce rythme, je devrais réunir les fonds nécessaires bien plus rapidement que prévu !
+
+Encouragée par les résultats de cette première journée, Hasol reprit son travail avec enthousiasme.
+
+### XI. Un cadeau de mamie
+
+Hasol profita d'une soirée en famille pour aborder la question de leurs tenues.
+
+— Maman, j'aurais également besoin de ton aide.
+
+— Je t'écoute, ma chérie.
+
+— Il faudrait que nous changions nos équipements de combat.
+
+— Ils ne vous conviennent plus ?
+
+— Nous avons toujours nos tenues rouges. Mais je pense qu'il serait préférable d'adopter une couleur plus discrète.
+
+Iseria observa attentivement sa fille.
+
+— C'est encore lié à ton cauchemar ?
+
+Hasol acquiesça.
+
+— Samia et moi pensons que nos tenues attirent l'attention des démons de trop loin. Nous aimerions porter du noir, cette fois-ci.
+
+— Très bien.
+
+— Et il faudrait conserver des tenues légères pour favoriser notre mobilité. Si nous pouvions également obtenir de nouvelles armes…
+
+Iseria sourit.
+
+— Autre chose ?
+
+Hasol réfléchit.
+
+— Une nouvelle armure pour Zio, avec une épée et un bouclier. Et j'aimerais également remplacer mon masque par un chapeau.
+
+— Un chapeau ?
+
+— Oui ! Les éclairs lumineux provoqués par les sorts des autres chasseurs sont parfois tellement intenses qu'ils m'aveuglent. Avec un chapeau suffisamment large, je pourrais simplement incliner la tête pour protéger mes yeux.
+
+— Je vois ce que tu veux dire.
+
+— Et si possible, j'aimerais qu'il porte le symbole de la rune Arcanique !
+
+Iseria éclata de rire.
+
+— Tu ne changeras donc jamais, ma chérie !
+
+Hasol lui adressa un sourire innocent.
+
+— S'il te plaît, maman…
+
+— Très bien, je vais m'en occuper.
+
+Quelques semaines plus tard, Iseria invita les cinq compagnons à venir récupérer leurs nouveaux équipements.
+
+Hasol découvrit une magnifique tenue noire.
+
+Le tissu était souple et les différentes protections avaient été disposées de manière à ne pas entraver ses mouvements.
+
+Une nouvelle épée accompagnait sa tenue.
+
+Ray bénéficiait d'un équipement léger et d'un nouveau bâton. Yoon disposait d'une tenue similaire, adaptée à ses fonctions de soutien.
+
+Samia examina attentivement son nouvel arc avant de vérifier la souplesse de ses protections.
+
+Quant à Zio, il découvrit une armure noire, accompagnée d'une nouvelle épée et d'un imposant bouclier.
+
+Le Gardien examina soigneusement les différentes articulations de son armure.
+
+— Elle est étonnamment légère.
+
+— C'était l'une de nos priorités, répondit Iseria.
+
+Zio acquiesça.
+
+— La qualité du travail est remarquable.
+
+Iseria tendit ensuite un dernier coffret à sa fille.
+
+Hasol l'ouvrit avec curiosité.
+
+À l'intérieur reposait un chapeau conique noir, orné du symbole de la rune Arcanique.
+
+— Oh ! Maman, il est magnifique !
+
+Elle s'empressa de l'essayer.
+
+Elle inclina légèrement la tête, constatant que le bord du chapeau protégeait effectivement ses yeux de la lumière directe.
+
+— C'est exactement ce que je voulais !
+
+Yoon se contempla devant un miroir.
+
+— J'adore nos nouvelles tenues !
+
+Elle se tourna vers Hasol.
+
+— Et regarde ! Ton chapeau te donne vraiment l'air d'une grande artisane runique !
+
+Hasol éclata de rire.
+
+— N'est-ce pas ?
+
+Puis elle se tourna vers sa mère.
+
+— Combien te devons-nous ?
+
+Iseria sourit.
+
+— Cette fois-ci, c'est un cadeau de mamie !
+
+— De mamie ?!
+
+— Oui, ma chérie.
+
+Hasol contempla de nouveau les équipements.
+
+— Il faudra absolument que j'aille la remercier !
+
+— Je pense qu'elle sera ravie de te voir.
+
+Ray inclina respectueusement la tête.
+
+— Vous lui transmettrez également nos remerciements.
+
+— Bien évidemment.
+
+Samia s'approcha d'Iseria.
+
+— Merci pour votre aide.
+
+Iseria lui adressa un sourire chaleureux.
+
+— Prenez surtout soin les uns des autres.
+
+Hasol contempla ses compagnons.
+
+C'était précisément ce qu'elle comptait faire.
+
+
+### XII. Le résultat de plusieurs semaines de travail
+
+Hasol termina finalement les dernières améliorations runiques.
+
+Elle contempla son calendrier.
+
+Il lui restait encore suffisamment de temps pour permettre à ses compagnons de s'habituer à leurs nouveaux équipements.
+
+— Enfin !
+
+Elle referma les derniers coffrets avant de prévenir ses amis.
+
+Yoon fut la première à découvrir ses nouvelles runes.
+
+<div class="system-window lit-window" data-window-id="L2-C10-F81" data-window-type="equipment">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F81-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F81.svg" alt="Fenêtre du système — SYSTÈME — NOUVEL ÉQUIPEMENT RUNIQUE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — NOUVEL ÉQUIPEMENT RUNIQUE</div>
+<h3><strong>Yoon Notos</strong></h3>
+<p>8 runes · Toutes à +15</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F82" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F82-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F82.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R009"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">Vitesse +16 ; Mana +80 ; Défense +12 % ; Résistance +6 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F83" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F83-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F83.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R010"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">Vitesse +12 ; Mana +60 ; Défense +12 % ; PA +120</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F84" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F84-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F84.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R011"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">Vitesse +14 ; Mana +100 ; Défense +9 % ; Résistance +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F85" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F85-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F85.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R012"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">Vitesse +16 ; Mana +80 ; Défense +12 % ; Résistance +9 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F86" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F86-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F86.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R013"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Énergie, rare, bleue">Énergie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">Vitesse +12 ; Mana +80 ; Défense +12 % ; Résistance +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F87" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F87-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F87.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R014"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Énergie, rare, bleue">Énergie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">Vitesse +14 ; Mana +60 ; Défense +15 % ; PA +120</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F88" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F88-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F88.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R015"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Énergie, rare, bleue">Énergie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">Vitesse +16 ; Mana +100 ; Défense +9 % ; Résistance +9 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F89" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F89-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F89.svg" alt="Fenêtre du système — Yoon Notos. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Yoon Notos</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-YOO-R016"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Énergie, rare, bleue">Énergie</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PV +63 %</td><td class="rune-bonus">Vitesse +16 ; Mana +80 ; Défense +12 % ; Résistance +12 %</td></tr></tbody></table>
+<p><strong>Ensembles actifs</strong></p>
+<p>Vitesse ×1 : <span class="rune-bonus">Vitesse +30 %</span></p>
+<p>Énergie ×2 : <span class="rune-bonus">PV +30 %</span></p>
+  </details>
+</div>
+
+<div class="character-sheet lit-window" data-window-id="L2-C10-F90" data-window-type="character">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F90-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F90.svg" alt="Fenêtre du système — SYSTÈME — FICHE DE PERSONNAGE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — FICHE DE PERSONNAGE</div>
+<h3><strong>Yoon Notos — Niveau 58</strong></h3>
+<p><strong><span class="lit-badge lit-badge--legendary" data-rarity="legendary" title="classe légendaire" aria-label="Sage runique, classe légendaire">Sage runique</span><span class="lit-sr-only"> (classe légendaire)</span></strong></p>
+<p>Statistique</p>
+<h3>PV</h3>
+<p><strong>Naturelle :</strong> 10 050</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+504 %</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">+30 %</span></p>
+<p><strong>Total :</strong> <strong>63 717</strong></p>
+<h3>Attaque</h3>
+<p><strong>Naturelle :</strong> 402</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>402</strong></p>
+<h3>Défense</h3>
+<p><strong>Naturelle :</strong> 685</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+93 %</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>1 322</strong></p>
+<h3>Vitesse</h3>
+<p><strong>Naturelle :</strong> 111</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+116</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">+30 %</span></p>
+<p><strong>Total :</strong> <strong>260</strong></p>
+<h3>Mana</h3>
+<p><strong>Naturelle :</strong> 1 000</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+640</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>1 640</strong></p>
+<h3>PA</h3>
+<p><strong>Naturelle :</strong> 880</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+240</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>1 120</strong></p>
+<p>Bonus de résistance : +60 %</p>
+<p><strong>Évolution des caractéristiques</strong></p>
+<p>PV</p>
+<p class="lit-window__row"><strong>Avant :</strong> <span>21 413</span></p>
+<p class="lit-window__row"><strong>Après :</strong> <span><strong>63 717</strong></span></p>
+<p>Vitesse</p>
+<p class="lit-window__row"><strong>Avant :</strong> <span>161</span></p>
+<p class="lit-window__row"><strong>Après :</strong> <span><strong>260</strong></span></p>
+<p><strong>Chant runique — Soin par impulsion</strong></p>
+<h3><strong>≈ 2 141</strong></h3>
+<h3><strong>≈ 6 372 PV</strong></h3>
+<p>Une impulsion toutes les cinq secondes.</p>
+  </details>
+</div>
+
+Yoon resta bouche bée devant sa nouvelle fiche.
+
+— Mais… Hasol !
+
+— Quoi ?
+
+— Regarde mes PV !
+
+Hasol sourit.
+
+— Je sais.
+
+— Non, mais regarde vraiment !
+
+— Yoon, c'est moi qui ai amélioré tes runes !
+
+La Sage éclata de rire.
+
+— Mes soins vont être presque trois fois plus puissants !
+
+— Et tu pourras également incanter tes sorts plus rapidement.
+
+Yoon se jeta dans les bras de son amie.
+
+— Merci !
+
+Hasol lui rendit son étreinte.
+
+*J'espère que ça suffira…*
+
+Ray fut le suivant.
+
+<div class="system-window lit-window" data-window-id="L2-C10-F91" data-window-type="equipment">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F91-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F91.svg" alt="Fenêtre du système — SYSTÈME — NOUVEL ÉQUIPEMENT RUNIQUE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — NOUVEL ÉQUIPEMENT RUNIQUE</div>
+<h3><strong>Ray Corvus</strong></h3>
+<p>12 runes · Toutes à +15</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F92" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F92-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F92.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R013"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">Vitesse +16 ; Mana +100 ; PV +12 % ; Défense +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F93" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F93-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F93.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R014"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">Vitesse +12 ; Mana +120 ; PV +9 % ; Défense +15 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F94" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F94-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F94.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R015"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">Vitesse +16 ; Mana +80 ; PV +15 % ; Défense +9 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F95" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F95-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F95.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R016"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">Vitesse +14 ; Mana +100 ; PV +12 % ; Défense +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F96" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F96-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F96.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R017"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">Vitesse +12 ; Mana +120 ; PV +9 % ; Défense +15 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F97" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F97-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F97.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R018"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">Vitesse +16 ; Mana +100 ; PV +12 % ; Défense +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F98" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F98-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F98.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R019"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">Vitesse +14 ; Mana +80 ; PV +15 % ; Défense +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F99" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F99-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F99.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R020"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">Vitesse +16 ; Mana +100 ; PV +12 % ; Défense +9 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F100" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F100-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F100.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R021"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">Vitesse +12 ; Mana +120 ; PV +12 % ; Défense +15 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F101" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F101-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F101.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R022"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">Vitesse +16 ; Mana +100 ; PV +15 % ; Défense +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F102" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F102-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F102.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R023"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">Vitesse +14 ; Mana +100 ; PV +12 % ; Défense +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F103" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F103-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F103.svg" alt="Fenêtre du système — Ray Corvus. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ray Corvus</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-RAY-R024"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Arcanique, rare, bleue">Arcanique</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">Vitesse +16 ; Mana +120 ; PV +9 % ; Défense +15 %</td></tr></tbody></table>
+<p><strong>Ensembles actifs</strong></p>
+<p>Vitesse ×2 : <span class="rune-bonus">Vitesse +60 %</span></p>
+<p>Arcanique ×1 : <span class="rune-bonus">Puissance arcanique +1 200</span></p>
+  </details>
+</div>
+
+<div class="character-sheet lit-window" data-window-id="L2-C10-F104" data-window-type="character">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F104-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F104.svg" alt="Fenêtre du système — SYSTÈME — FICHE DE PERSONNAGE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — FICHE DE PERSONNAGE</div>
+<h3><strong>Ray Corvus — Niveau 62</strong></h3>
+<p><strong><span class="lit-badge lit-badge--common" data-rarity="common" title="classe commune" aria-label="Mage de feu, classe commune">Mage de feu</span><span class="lit-sr-only"> (classe commune)</span></strong></p>
+<p>Statistique</p>
+<h3>PV</h3>
+<p><strong>Naturelle :</strong> 9 020</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+144 %</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>22 009</strong></p>
+<h3>Attaque</h3>
+<p><strong>Naturelle :</strong> 1 510</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>1 510</strong></p>
+<h3>Défense</h3>
+<p><strong>Naturelle :</strong> 470</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+150 %</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>1 175</strong></p>
+<h3>Vitesse</h3>
+<p><strong>Naturelle :</strong> 110</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+174</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">+60 %</span></p>
+<p><strong>Total :</strong> <strong>350</strong></p>
+<h3>Mana</h3>
+<p><strong>Naturelle :</strong> 800</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+1 240</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>2 040</strong></p>
+<h3>PA</h3>
+<p><strong>Naturelle :</strong> 2 050</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+14 400</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">+1 200</span></p>
+<p><strong>Total :</strong> <strong>17 650</strong></p>
+<p><strong>Évolution des caractéristiques</strong></p>
+<p>Vitesse</p>
+<p class="lit-window__row"><strong>Avant :</strong> <span>198</span></p>
+<p class="lit-window__row"><strong>Après :</strong> <span><strong>350</strong></span></p>
+<p>Puissance arcanique</p>
+<p class="lit-window__row"><strong>Avant :</strong> <span>11 530</span></p>
+<p class="lit-window__row"><strong>Après :</strong> <span><strong>17 650</strong></span></p>
+<p>PV</p>
+<p class="lit-window__row"><strong>Avant :</strong> <span>12 623</span></p>
+<p class="lit-window__row"><strong>Après :</strong> <span><strong>22 009</strong></span></p>
+  </details>
+</div>
+
+Ray resta silencieux pendant plusieurs instants.
+
+Il examina successivement sa Vitesse, sa Puissance arcanique, puis sa réserve de Mana.
+
+— Hasol…
+
+— Alors ?
+
+— Tu as réussi à augmenter considérablement ma Puissance arcanique malgré la perte d'un ensemble Arcanique. Et ma Vitesse est désormais bien supérieure à ce que j'aurais pu espérer.
+
+— Je te l'avais dit !
+
+Ray poursuivit l'examen de sa fiche.
+
+— Même mes PV ont considérablement augmenté.
+
+Hasol acquiesça.
+
+— Il était important que tu puisses encaisser quelques attaques sans devoir immédiatement quitter ta position.
+
+Ray releva les yeux.
+
+— Je ne sais vraiment pas comment te remercier.
+
+Hasol lui adressa un sourire.
+
+— En faisant bon usage de tes nouvelles runes !
+
+Samia reçut enfin son équipement.
+
+<div class="system-window lit-window" data-window-id="L2-C10-F105" data-window-type="equipment">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F105-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F105.svg" alt="Fenêtre du système — SYSTÈME — NOUVEL ÉQUIPEMENT RUNIQUE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — NOUVEL ÉQUIPEMENT RUNIQUE</div>
+<h3><strong>Samia Claire</strong></h3>
+<p>8 runes · Toutes à +15</p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F106" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F106-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F106.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R009"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Fatal, rare, bleue">Fatal</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">Attaque +63 %</td><td class="rune-bonus">Attaque +40 ; Vitesse +16 ; PA +180 ; PV +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F107" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F107-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F107.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R010"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Fatal, rare, bleue">Fatal</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">Attaque +63 %</td><td class="rune-bonus">Attaque +30 ; Vitesse +12 ; PA +240 ; Défense +15 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F108" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F108-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F108.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R011"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Fatal, rare, bleue">Fatal</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">Attaque +63 %</td><td class="rune-bonus">Attaque +45 ; Vitesse +16 ; PA +120 ; PV +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F109" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F109-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F109.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R012"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Fatal, rare, bleue">Fatal</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">Attaque +63 %</td><td class="rune-bonus">Attaque +30 ; Vitesse +14 ; PA +180 ; Défense +15 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F110" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F110-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F110.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R013"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">Attaque +63 %</td><td class="rune-bonus">Attaque +40 ; Vitesse +16 ; PA +180 ; PV +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F111" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F111-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F111.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R014"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">Attaque +63 %</td><td class="rune-bonus">Attaque +30 ; Vitesse +12 ; PA +240 ; Défense +15 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F112" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F112-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F112.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R015"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">Attaque +63 %</td><td class="rune-bonus">Attaque +45 ; Vitesse +16 ; PA +120 ; PV +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C10-F113" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F113-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F113.svg" alt="Fenêtre du système — Samia Claire. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Samia Claire</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V8-SAM-R016"><td><span class="lit-badge lit-badge--rune-rare" data-rarity="rare" title="rare, bleue" aria-label="Vitesse, rare, bleue">Vitesse</span><span class="lit-sr-only"> (rare, bleue)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">Attaque +63 %</td><td class="rune-bonus">Attaque +40 ; Vitesse +16 ; PA +180 ; Défense +15 %</td></tr></tbody></table>
+<p><strong>Ensembles actifs</strong></p>
+<p>Fatal ×1 : <span class="rune-bonus">Attaque +35 %</span></p>
+<p>Vitesse ×1 : <span class="rune-bonus">Vitesse +30 %</span></p>
+  </details>
+</div>
+
+<div class="character-sheet lit-window" data-window-id="L2-C10-F114" data-window-type="character">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F114-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F114.svg" alt="Fenêtre du système — SYSTÈME — FICHE DE PERSONNAGE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — FICHE DE PERSONNAGE</div>
+<h3><strong>Samia Claire — Niveau 59</strong></h3>
+<p><strong><span class="lit-badge lit-badge--common" data-rarity="common" title="classe commune" aria-label="Marcheuse du voile, classe commune">Marcheuse du voile</span><span class="lit-sr-only"> (classe commune)</span></strong></p>
+<p>Statistique</p>
+<h3>PV</h3>
+<p><strong>Naturelle :</strong> 8 950</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+48 %</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>13 246</strong></p>
+<h3>Attaque</h3>
+<p><strong>Naturelle :</strong> 650</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+300 / 504 %</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">+35 %</span></p>
+<p><strong>Total :</strong> <strong>4 454</strong></p>
+<h3>Défense</h3>
+<p><strong>Naturelle :</strong> 540</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+60 %</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>864</strong></p>
+<h3>Vitesse</h3>
+<p><strong>Naturelle :</strong> 125</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+118</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">+30 %</span></p>
+<p><strong>Total :</strong> <strong>281</strong></p>
+<h3>Mana</h3>
+<p><strong>Naturelle :</strong> 950</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>950</strong></p>
+<h3>PA</h3>
+<p><strong>Naturelle :</strong> 2 180</p>
+<p><strong>Runes :</strong> <span class="rune-bonus">+1 440</span></p>
+<p><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Total :</strong> <strong>3 620</strong></p>
+<p><strong>Évolution de l'Attaque</strong></p>
+<p class="lit-window__row"><strong>Avant :</strong> <span>1 578</span></p>
+<p class="lit-window__row"><strong>Après :</strong> <span><strong>4 454</strong></span></p>
+  </details>
+</div>
+
+Samia contempla longuement ses nouvelles caractéristiques.
+
+— Tu as vraiment réussi à financer tout ça ?
+
+Hasol acquiesça.
+
+— Oui ! Et il me reste même quelques fonds !
+
+— Merci, Hasol.
+
+Son amie lui adressa un sourire.
+
+Samia referma sa fiche avant de reprendre.
+
+— Nous devrions maintenant vérifier les résultats en situation réelle. Il faudra également nous habituer à nos nouvelles tenues et à nos nouvelles armes.
+
+Hasol acquiesça.
+
+— C'est exactement ce que je comptais proposer.
+
+Samia regarda brièvement le calendrier accroché au mur.
+
+Hasol suivit son regard.
+
+Elles seules, parmi les quatre amis réunis dans l'atelier, connaissaient la signification de cette date entourée à l'encre orange.
+
+### XIII. Une nouvelle manière de combattre
+
+Ils consacrèrent plusieurs interventions à l'apprentissage de leurs nouvelles capacités.
+
+Les résultats furent rapidement perceptibles.
+
+Lors d'un affrontement contre les démons d'un portail violet, Ray parvint à terminer une incantation avant qu'une créature ne puisse atteindre sa position.
+
+— Déflagration !
+
+Une violente explosion terrassa plusieurs adversaires.
+
+Hasol inclina légèrement la tête, profitant de l'ombre projetée par son chapeau pour protéger ses yeux de l'éclair lumineux.
+
+Elle put reprendre immédiatement son offensive.
+
+— Ah ! C'est beaucoup mieux comme ça !
+
+Ray contempla brièvement ses mains.
+
+— Je n'aurais jamais imaginé pouvoir incanter aussi rapidement…
+
+Il avait consacré une grande partie de son existence à perfectionner ses sorts.
+
+Pourtant, les secondes gagnées sur ses incantations transformaient considérablement sa manière de combattre.
+
+Il pouvait désormais lancer des sorts dans des situations qui l'auraient auparavant obligé à se déplacer.
+
+Un peu plus tard, Zio encaissa plusieurs coups particulièrement violents.
+
+— Chant runique !
+
+Yoon déploya son cercle de soin.
+
+Le Gardien consulta ses points de vie.
+
+Les impulsions successives restauraient une quantité de PV bien supérieure à celle dont il avait l'habitude.
+
+— Yoon ?
+
+— Oui ?
+
+— Tu as considérablement progressé.
+
+La Sage désigna Hasol.
+
+— Remercie plutôt notre artisane !
+
+Hasol observa les points de vie de Zio.
+
+Elle contempla ensuite Ray, qui poursuivait ses incantations sans devoir abandonner sa position.
+
+Puis Samia, dont les flèches infligeaient désormais des dégâts considérables.
+
+Leur formation restait intacte.
+
+Les paroles de Zio lui revinrent à l'esprit.
+
+*Tu ne pourras pas tous les protéger toute seule, Hasol.*
+
+Elle sourit légèrement.
+
+*Je n'aurai peut-être plus besoin de le faire.*
+
+### XIV. Le présage orange
+
+Un matin, Samia consulta sa carte.
+
+Plusieurs points lumineux représentaient les futurs portails qu'elle avait détectés.
+
+Mais l'un d'entre eux était différent.
+
+Orange.
+
+Samia se redressa brusquement.
+
+Elle examina attentivement la région concernée.
+
+Puis elle reconnut l'emplacement.
+
+— Hasol…
+
+Elle récupéra immédiatement ses affaires.
+
+— Je l'ai détecté, annonça Samia.
+
+Hasol interrompit son travail.
+
+— L'orange ?
+
+— Oui.
+
+Samia lui présenta sa carte.
+
+Hasol reconnut immédiatement la région.
+
+Elle leva les yeux vers son calendrier.
+
+La date entourée à l'encre orange approchait.
+
+Elle sentit son cœur accélérer.
+
+Malgré tous leurs préparatifs, elle avait secrètement espéré s'être trompée.
+
+— C'est bien celui de mon cauchemar…
+
+— Nous devons prévenir les guildes et préparer l'évacuation des environs.
+
+— Je vais également demander à mes parents de quitter la capitale.
+
+Samia acquiesça.
+
+— C'est préférable.
+
+Hasol contempla une dernière fois le point orange.
+
+Cette fois, elles avaient pu se préparer.
+
+Les runes de ses compagnons avaient été améliorées.
+
+Leurs tenues avaient été remplacées.
+
+Ils avaient eu le temps de s'entraîner.
+
+Et elle connaissait une partie des difficultés qu'ils allaient rencontrer.
+
+— Nous allons y arriver, Samia.
+
+Son amie referma son interface.
+
+— Faisons tout notre possible.
+
+### XV. Une promesse
+
+— Quitter la capitale ? s'étonna Armin.
+
+— Oui, papa. Juste quelques jours.
+
+— À cause de ce nouveau portail ?
+
+Hasol acquiesça.
+
+Iseria observa attentivement sa fille.
+
+— Tu as de nouveau vu quelque chose ?
+
+— Notre maison… Elle était entièrement détruite.
+
+Armin perdit immédiatement son sourire.
+
+Hasol poursuivit difficilement :
+
+— Et je n'arrivais pas à vous retrouver…
+
+Iseria se rapprocha de son époux.
+
+— Armin, nous devrions effectivement nous éloigner quelque temps.
+
+Son père contempla Hasol.
+
+— Très bien, ma princesse. Nous partirons.
+
+— Tu me le promets ?
+
+— Je te le promets.
+
+Hasol se réfugia dans ses bras.
+
+— Merci, papa…
+
+Armin lui caressa doucement les cheveux.
+
+— Mais à ton tour de me faire une promesse.
+
+Elle releva les yeux.
+
+— Laquelle ?
+
+— Reviens-nous saine et sauve.
+
+Hasol lui adressa un sourire.
+
+— Promis !
+
+### XVI. Cette fois, nous sommes prêts
+
+Lorsque les préparatifs du raid furent terminés, Hasol retrouva ses compagnons.
+
+Tous portaient leurs nouveaux équipements noirs.
+
+<div class="system-window lit-window" data-window-id="L2-C10-F115" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F115-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F115.svg" alt="Fenêtre du système — SYSTÈME — RAID DE PORTAIL. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — RAID DE PORTAIL</div>
+<h3><strong>Portail orange</strong></h3>
+<p class="lit-window__row"><strong>Niveau des démons :</strong> <span><strong>50</strong></span></p>
+<p class="lit-window__row"><strong>Niveau du boss :</strong> <span><strong>70</strong></span></p>
+<p><strong>Capacité du raid :</strong></p><p><strong>400 / 400 points</strong></p>
+  </details>
+</div>
+
+Zio vérifia les positions des différents chasseurs.
+
+Bien qu'ils appartiennent à deux groupes distincts, les cinq compagnons avaient obtenu l'autorisation de combattre côte à côte.
+
+— Nous maintenons nos positions habituelles.
+
+Ray acquiesça.
+
+Yoon préparait ses premières compétences.
+
+Samia observait les alentours.
+
+Hasol ajusta son chapeau avant de consulter son inventaire.
+
+Elle avait préparé suffisamment de runes à sacrifier pour utiliser Aura runique à de nombreuses reprises.
+
+Elle ne comptait pas économiser ses ressources.
+
+Puis le portail commença à vibrer.
+
+Hasol inspira profondément.
+
+— C'est parti !
+
+Les premiers démons émergèrent.
+
+### XVII. Un jeu d'enfant
+
+Zio se prépara à recevoir la première vague.
+
+Hasol se plaça à ses côtés.
+
+— Siphon runique !
+
+Une violente onde de vent s'abattit sur les créatures.
+
+Ray termina rapidement son incantation.
+
+— Déflagration !
+
+Plusieurs démons furent terrassés.
+
+Yoon déploya son cercle de soin derrière les défenseurs.
+
+Samia, quant à elle, ralentissait les créatures qui tentaient de contourner leur position.
+
+De nouveaux démons apparurent.
+
+Hasol surveilla immédiatement leur comportement.
+
+L'un d'entre eux se trouvait à plusieurs dizaines de mètres de Samia.
+
+La Marcheuse du voile venait de décocher une flèche.
+
+Le démon poursuivit sa progression vers les chasseurs les plus proches.
+
+Il ne changea pas de direction.
+
+Hasol échangea un regard avec Samia.
+
+Leur hypothèse semblait se confirmer.
+
+Un démon parvint à atteindre Ray.
+
+— Yoon !
+
+La Sage réagit immédiatement.
+
+— Marque runique !
+
+Des inscriptions apparurent sur le corps du mage.
+
+Les soins successifs lui permirent de récupérer rapidement les PV perdus.
+
+Ray resta à sa position.
+
+Il termina son incantation.
+
+— Déflagration !
+
+Hasol inclina légèrement la tête à l'instant où la lumière de l'explosion envahit le champ de bataille.
+
+Elle acheva les créatures qui avaient tenté d'approcher le mage.
+
+Puis elle se tourna vers Zio.
+
+Le Gardien n'avait pas eu besoin de modifier sa position.
+
+— Excellent ! lança Hasol.
+
+Ray ajusta ses lunettes.
+
+— Je commence à vraiment apprécier mes nouvelles runes !
+
+Yoon éclata de rire.
+
+— Et moi donc !
+
+Les vagues de démons se succédaient, mais aucune ne parvenait à mettre leur formation en difficulté.
+
+Hasol éliminait les créatures avec une facilité déconcertante. Les rares démons qui échappaient à ses attaques étaient rapidement terrassés par Ray et Samia.
+
+Zio n'avait presque jamais besoin d'utiliser ses compétences de protection, tandis que Yoon restaurait aisément les quelques PV perdus.
+
+— C'est presque trop facile ! s'exclama Yoon.
+
+— Il faut dire que nos nouveaux équipements font une sacrée différence ! répondit Ray.
+
+Hasol partageait leur enthousiasme.
+
+Elle avait passé des semaines à préparer cet affrontement, redoutant constamment que leurs efforts soient insuffisants.
+
+Pourtant, jusqu'à présent, ce raid lui semblait presque plus facile que certaines de leurs interventions contre les portails violets.
+
+Elle échangea un regard avec Samia.
+
+— On a bien fait de revoir nos équipements !
+
+— Et de changer la couleur de nos tenues, ajouta Samia.
+
+Hasol acquiesça avec un immense sourire.
+
+Les cinq compagnons disposaient même de suffisamment de temps entre les vagues pour venir en aide aux formations voisines.
+
+À plusieurs reprises, Hasol traversa une partie du champ de bataille pour éliminer les démons qui mettaient d'autres chasseurs en difficulté.
+
+Lorsqu'elle revenait auprès de ses compagnons, elle retrouvait leur formation parfaitement intacte.
+
+Pour la première fois, elle pouvait s'éloigner sans craindre pour leur sécurité.
+
+Les dernières créatures furent éliminées sans difficulté.
+
+— Finalement, ce n'était qu'un jeu d'enfant ! lança Yoon.
+
+Ray consulta brièvement sa réserve de Mana.
+
+— Je n'ai même pas utilisé la moitié de mes ressources.
+
+Zio contempla le portail.
+
+— Ne nous réjouissons pas trop vite. Le véritable combat n'a pas encore commencé.
+
+La lumière orange du portail changea brusquement d'intensité.
+
+### XVIII. Le Démon stellaire
+
+Une profonde pulsation traversa le sol.
+
+— Attention ! cria un officier.
+
+Une silhouette apparut.
+
+La créature était bien plus imposante que les démons qu'ils avaient affrontés jusqu'à présent.
+
+Des lignes lumineuses parcouraient son armure sombre, dessinant des motifs semblables à des constellations.
+
+Plusieurs fragments lumineux gravitaient autour de son corps.
+
+Hasol ouvrit sa fiche.
+
+<div class="system-window lit-window" data-window-id="L2-C10-F116" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F116-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F116.svg" alt="Fenêtre du système — SYSTÈME — BOSS DE PORTAIL. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — BOSS DE PORTAIL</div>
+<h3><strong>Démon stellaire</strong></h3>
+<p class="lit-window__row"><strong>Niveau :</strong> <span><strong>70</strong></span></p>
+  </details>
+</div>
+
+— Le voilà… murmura Ray.
+
+Hasol contempla la créature.
+
+Elle ne l'avait jamais aperçue dans son cauchemar.
+
+Ils venaient d'atteindre avec une facilité inattendue une étape qu'ils n'avaient même pas réussi à franchir auparavant.
+
+Désormais, elle ignorait totalement ce qui allait se produire.
+
+Le Démon stellaire leva une main.
+
+Plusieurs lumières apparurent dans le ciel.
+
+Samia leva les yeux.
+
+— Attention !
+
+La première lumière s'abattit au milieu d'une formation.
+
+Une violente explosion projeta plusieurs chasseurs au sol.
+
+Une seconde frappa les défenseurs.
+
+— Rempart de lumière !
+
+Zio protégea immédiatement les chasseurs situés derrière lui.
+
+L'impact fut d'une telle violence qu'il recula de plusieurs pas.
+
+Hasol écarquilla les yeux.
+
+— Zio !
+
+— Ça va !
+
+Yoon déploya un nouveau cercle de soin.
+
+Ray prépara son incantation.
+
+— Déflagration !
+
+Le sort frappa directement le boss.
+
+Samia décocha plusieurs flèches.
+
+Hasol s'élança.
+
+Elle sélectionna une rune ordinaire dans son inventaire.
+
+— Aura runique !
+
+La rune disparut.
+
+Son épée s'illumina.
+
+Elle répéta l'opération jusqu'à obtenir une activation critique.
+
+<div class="system-window lit-window" data-window-id="L2-C10-F117" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F117-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F117.svg" alt="Fenêtre du système — SYSTÈME — ACTIVATION CRITIQUE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — ACTIVATION CRITIQUE</div>
+<h3><strong>Infiltration runique</strong></h3>
+<p class="lit-window__row"><strong>Durée :</strong> <span><strong>30 secondes</strong></span></p>
+<p>Les coups portés avec l'arme imprégnée infligent au minimum des dégâts équivalents à la Puissance arcanique effective d'Hasol, indépendamment de la Défense adverse.</p>
+  </details>
+</div>
+
+Hasol frappa le Démon stellaire à plusieurs reprises avant d'esquiver l'un de ses coups.
+
+— Siphon runique !
+
+Elle récupéra une partie de son Mana avant de reprendre son offensive.
+
+Les attaques successives atteignirent la créature.
+
+Pourtant, celle-ci poursuivait sa progression.
+
+### XIX. Le prix de la protection
+
+Le combat se prolongea.
+
+Les chasseurs multipliaient les attaques.
+
+Les runes Déchirure d'Hasol réduisaient progressivement les PV maximaux de son adversaire.
+
+Ses deux ensembles Vol de vie lui permettaient également de récupérer une partie des PV perdus au cours de l'affrontement.
+
+Mais le Démon stellaire possédait une puissance sans commune mesure avec celle des boss précédents.
+
+Chaque attaque nécessitait une vigilance absolue.
+
+Hasol fut frappée au cours d'une tentative de rapprochement.
+
+Elle roula sur plusieurs mètres avant de parvenir à se relever.
+
+— Hasol ! cria Yoon.
+
+— Ça va !
+
+Elle consulta brièvement ses points de vie avant de retourner au combat.
+
+Ray et Samia continuaient de soutenir son offensive.
+
+Zio, quant à lui, ne se contentait plus de protéger ses propres compagnons.
+
+Les attaques du Démon stellaire touchaient des zones de plus en plus étendues, mettant en difficulté de nombreuses formations.
+
+Il aperçut plusieurs chasseurs blessés, incapables de se relever.
+
+Une lumière apparut au-dessus d'eux.
+
+Zio s'interposa.
+
+— Rempart de lumière !
+
+L'explosion fit trembler son bouclier.
+
+— Évacuez-les ! ordonna-t-il aux chasseurs encore debout.
+
+Yoon s'approcha aussitôt pour le soigner.
+
+— Chant runique !
+
+Le Gardien consulta ses points de vie.
+
+Grâce aux nouvelles runes de la Sage, il pouvait rapidement reprendre le combat.
+
+Ses réserves de Mana, en revanche, diminuaient à chaque utilisation de ses compétences.
+
+Une lumière apparut à proximité de Yoon.
+
+Zio se précipita immédiatement devant sa sœur.
+
+— Rempart de lumière !
+
+L'attaque s'abattit à plusieurs mètres de leur position.
+
+— Zio ! Je n'étais même pas dans la zone de l'attaque !
+
+— Je préfère ne prendre aucun risque.
+
+— Je peux aussi me protéger toute seule, tu sais !
+
+Zio ne répondit pas.
+
+Il reprit sa position, gardant constamment un œil sur sa sœur.
+
+Les attaques du Démon stellaire se succédaient à un rythme effréné.
+
+Le Gardien multipliait les utilisations de ses compétences de protection.
+
+À chaque fois qu'une attaque semblait se diriger vers Yoon, il s'interposait, quitte à utiliser inutilement une partie de ses ressources.
+
+Ray remarqua l'épuisement progressif de ses réserves.
+
+— Zio ! Attention à ton Mana !
+
+— Je sais !
+
+— Yoon possède désormais suffisamment de PV pour encaisser certaines attaques ! Tu n'as plus besoin de la protéger autant !
+
+Zio contempla brièvement sa sœur.
+
+Une nouvelle lumière apparut au-dessus d'un groupe de chasseurs blessés.
+
+Il n'hésita pas une seconde.
+
+— Rempart de lumière !
+
+Pendant ce temps, Hasol poursuivait son offensive.
+
+Les lignes lumineuses du Démon stellaire convergèrent brusquement.
+
+— Écartez-vous ! cria Samia.
+
+Hasol esquiva la première attaque.
+
+Puis une seconde.
+
+Une troisième la frappa avant qu'elle puisse reprendre ses appuis.
+
+Elle sentit ses forces l'abandonner momentanément.
+
+— Chant runique !
+
+Yoon vint immédiatement lui porter secours.
+
+Hasol profita des soins avant de repartir à l'assaut.
+
+Elle devait continuer à infliger des dégâts pour bénéficier de ses ensembles Vol de vie.
+
+Mais plus le combat avançait, plus elle éprouvait de difficultés à compenser les blessures que le boss lui infligeait.
+
+Elle parvenait à se soigner.
+
+Pas suffisamment.
+
+Chaque nouvelle attaque réduisait davantage ses réserves de PV.
+
+Ray termina une nouvelle incantation.
+
+Le sort atteignit le Démon stellaire, permettant à Hasol de reprendre quelques instants son souffle.
+
+— Hasol ! Reviens vers nous !
+
+— J'arrive !
+
+Elle rejoignit ses compagnons.
+
+Yoon consulta ses points de vie.
+
+— Tu ne peux pas continuer comme ça !
+
+— Si nous lui laissons le temps d'avancer, il va atteindre les autres chasseurs !
+
+Zio observa le boss.
+
+— Elle a raison. Mais il faut trouver une autre manière de l'affronter.
+
+Samia contempla les formations environnantes.
+
+De nombreux chasseurs n'étaient déjà plus en mesure de poursuivre le combat.
+
+— Nous perdons progressivement nos lignes défensives.
+
+Hasol serra les poings.
+
+Ils avaient pourtant corrigé toutes les erreurs qu'elle avait identifiées.
+
+Yoon était bien plus efficace.
+
+Ray pouvait terminer ses incantations.
+
+Samia n'était plus contrainte de quitter continuellement sa position.
+
+Ils avaient même éliminé les premières vagues de démons sans rencontrer la moindre difficulté.
+
+Mais cela ne suffisait toujours pas.
+
+### XX. Un nouvel échec
+
+Le Démon stellaire leva lentement les bras.
+
+Les fragments lumineux qui gravitaient autour de lui se rassemblèrent.
+
+Une immense sphère apparut au-dessus de sa tête.
+
+Ray écarquilla les yeux.
+
+— Cette attaque est différente des précédentes !
+
+Samia observa la direction vers laquelle la lumière commençait à se déplacer.
+
+— Il faut évacuer les blessés !
+
+Une autre attaque s'abattit à proximité des chasseurs en cours d'évacuation.
+
+Zio leva son bouclier.
+
+— Rempart de lumière !
+
+La protection absorba une partie de l'explosion, permettant aux derniers blessés de poursuivre leur repli.
+
+Le Gardien posa un genou à terre.
+
+Yoon se précipita vers lui.
+
+— Zio !
+
+— Occupe-toi d'Hasol !
+
+Il releva les yeux vers le Démon stellaire.
+
+Il lui restait encore un moyen d'offrir à ses compagnons une chance de remporter cet affrontement.
+
+Une compétence dont il connaissait parfaitement le prix.
+
+Il ouvrit son interface.
+
+<div class="system-window lit-window" data-window-id="L2-C10-F118" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F118-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F118.svg" alt="Fenêtre du système — SYSTÈME — COMPÉTENCE ACTIVE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — COMPÉTENCE ACTIVE</div>
+<h3><strong>Dernier Rempart</strong></h3>
+<p class="lit-window__row"><strong>PV conservés :</strong> <span><strong>3 %</strong></span></p>
+<p class="lit-window__row"><strong>PV sacrifiés :</strong> <span><strong>97 %</strong></span></p>
+<p>Sacrifice partiel — 3 % de PV conservés.</p>
+  </details>
+</div>
+
+Zio contempla une dernière fois sa sœur.
+
+Puis il tenta d'activer sa compétence.
+
+<div class="system-window lit-window" data-window-id="L2-C10-F119" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F119-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F119.svg" alt="Fenêtre du système — Échec de l&#x27;activation. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Échec de l&#x27;activation</div>
+<p>Mana insuffisant.</p>
+<p>Aucun PV sacrifié.</p>
+  </details>
+</div>
+
+— Oh non…
+
+Zio consulta ses réserves de Mana.
+
+Il avait épuisé ses dernières ressources en protégeant les chasseurs blessés, mais surtout sa sœur. À plusieurs reprises, il avait utilisé ses compétences de protection alors qu'elle n'était pas directement menacée.
+
+Sa tendance à vouloir la protéger de manière excessive avait fini par lui coûter le Mana nécessaire à l'activation de son ultime compétence.
+
+Il serra les dents.
+
+— Si seulement j'avais été plus raisonnable…
+
+Mais il était désormais trop tard.
+
+Une nouvelle attaque du Démon stellaire le projeta au sol.
+
+<div class="system-window lit-window" data-window-id="L2-C10-F120" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C10-F120-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C10-F120.svg" alt="Fenêtre du système — SYSTÈME — ÉTAT CRITIQUE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — ÉTAT CRITIQUE</div>
+<h3><strong>Zio Notos</strong></h3>
+<p class="lit-window__row"><strong>Points de vie :</strong> <span><strong>3 %</strong></span></p>
+<p class="lit-window__row"><strong>Mana :</strong> <span>Insuffisant</span></p>
+  </details>
+</div>
+
+— ZIO ! hurla Yoon.
+
+Elle se précipita vers son frère pour le soigner.
+
+Le Gardien parvint difficilement à se relever en prenant appui sur son bouclier.
+
+Il observa les formations qui s'effondraient les unes après les autres.
+
+— Repli général ! Nous devons battre en retraite !
+
+Hasol se figea.
+
+Ces paroles…
+
+Elle les avait déjà entendues dans son cauchemar.
+
+Elle connaissait trop bien la suite des événements.
+
+Les démons envahissant la capitale.
+
+Les rues dévastées.
+
+Les habitations détruites.
+
+— Non… Pas encore…
+
+Elle resserra sa main autour de la poignée de son épée.
+
+Malgré tous ses efforts, malgré toutes ces semaines de préparation, l'histoire semblait sur le point de se répéter.
+
+— Hasol ! Replie-toi ! lui ordonna Zio.
+
+Mais l'Arcaniste refusait de se résigner.
+
+— Il faut absolument que je le terrasse !
+
+Elle récupéra une nouvelle rune.
+
+— Aura runique !
+
+La pierre disparut.
+
+Elle recommença.
+
+Une fois.
+
+Puis une deuxième.
+
+*Infiltration runique.*
+
+Son épée s'illumina.
+
+— Hasol ! cria Ray.
+
+Elle s'élança vers le Démon stellaire.
+
+Elle ne pouvait pas lui permettre de terminer cette attaque.
+
+Sa lame frappa la créature.
+
+Puis une seconde fois.
+
+— Siphon runique !
+
+L'onde de vent atteignit le boss.
+
+Mais la sphère lumineuse continua de grandir.
+
+Hasol frappa encore.
+
+Et encore.
+
+Ses points de vie diminuaient.
+
+Ses attaques ne lui permettaient plus de récupérer suffisamment de PV.
+
+Elle aperçut une lumière au-dessus d'elle.
+
+Puis une violente explosion.
+
+Lorsqu'elle reprit ses esprits, Hasol était allongée sur le sol.
+
+Un sifflement résonnait dans ses oreilles.
+
+Elle tenta de se relever.
+
+Son chapeau reposait à quelques mètres d'elle.
+
+— Ray… ?
+
+Elle ne distinguait presque plus rien.
+
+— Yoon… Samia… Zio…
+
+Au loin, la silhouette du Démon stellaire se dressait toujours au milieu des chasseurs.
+
+Il était encore en vie.
+
+Hasol récupéra son épée.
+
+Ses bras tremblaient.
+
+Elle tenta de prendre appui sur ses jambes.
+
+En vain.
+
+Elle repensa à la promesse qu'elle avait faite à son père.
+
+*Reviens-nous saine et sauve.*
+
+— Papa…
+
+Ses doigts se refermèrent autour de la poignée de son épée.
+
+— Je vous avais promis…
+
+Un son grave retentit.
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+Hasol essaya une nouvelle fois de se relever.
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+— Pas encore…
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+Son épée lui échappa des mains.
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+Puis le son changea.
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+---
+
+<span id="chapitre-11"></span>
+
+## Chapitre 11 — Le soleil et les ténèbres
+
+### I. Une voix au milieu du chaos
+
+Hasol se retrouvait une nouvelle fois sur le champ de bataille, face au Démon stellaire.
+
+Les explosions se succédaient. Les chasseurs tentaient désespérément de maintenir leurs positions, tandis que d'innombrables lumières s'abattaient autour d'eux.
+
+Elle reconnut immédiatement ses compagnons.
+
+Ray poursuivait ses incantations, Samia décochait ses flèches et Zio multipliait les utilisations de ses compétences de protection.
+
+Soudain, le temps se figea autour d'Hasol.
+
+Les bruits du champ de bataille s'estompèrent progressivement, tandis que son audition se focalisait sur les paroles de Yoon.
+
+— Zio ! Je suis enceinte, pas malade ! Arrête de gaspiller ton Mana pour me protéger !
+
+Cette phrase résonna plusieurs fois dans son esprit.
+
+*Je suis enceinte…*
+
+Des larmes commencèrent à couler le long de ses joues.
+
+Hasol porta instinctivement une main à son ventre.
+
+Une profonde tristesse l'envahit, sans qu'elle puisse en comprendre l'origine.
+
+Elle contempla Zio, dont le visage semblait figé par l'inquiétude.
+
+— Pourquoi…
+
+Elle avait l'impression d'avoir perdu quelque chose de précieux, sans parvenir à se souvenir de quoi il s'agissait.
+
+Le décor changea brusquement.
+
+Hasol se retrouva dans une pièce du château impérial.
+
+Deux voix lui parvenaient.
+
+— J'aimerais obtenir l'autorisation de participer au raid du portail orange.
+
+— Hors de question, Ténébria.
+
+— Mais mes compétences pourraient être utiles aux chasseurs mobilisés.
+
+— Je souhaite évaluer les capacités de l'Arcaniste runique. Ta présence n'est pas nécessaire.
+
+Un silence s'installa.
+
+— Puis-je au moins leur apporter mon soutien ?
+
+— Ma décision est prise. Tu ne participeras pas à ce raid.
+
+Hasol ouvrit brusquement les yeux.
+
+Son oreiller était humide.
+
+Elle essuya ses joues.
+
+— Pourquoi est-ce que je pleure autant ?
+
+Elle se remémora les paroles de Yoon.
+
+— Elle était enceinte… Pourtant, je devrais être heureuse pour elle…
+
+Elle resta quelques instants assise sur son lit, une main posée sur son ventre.
+
+Puis une autre question lui vint à l'esprit.
+
+— Mais depuis quand est-elle en couple ?!
+
+Elle repensa au comportement de Zio sur le champ de bataille.
+
+Ses innombrables compétences de protection.
+
+L'épuisement de ses réserves de Mana.
+
+L'échec de Dernier Rempart.
+
+— Voilà pourquoi il la protégeait autant…
+
+Elle récupéra son carnet et entreprit de noter les différentes informations obtenues durant son cauchemar.
+
+Puis elle repensa à la conversation qu'elle avait entendue au château.
+
+— Ténébria…
+
+Ce prénom lui était totalement inconnu.
+
+Pourtant, cette jeune femme semblait suffisamment puissante pour que sa participation puisse influencer les résultats du raid.
+
+Hasol inscrivit son prénom dans son carnet avant de l'entourer.
+
+Elle devait absolument découvrir qui elle était.
+
+### II. Une amie bien discrète
+
+Hasol profita d'un moment où elles étaient seules pour interroger Yoon.
+
+— Dis-moi, Yoon… Il n'y aurait pas un homme dans ta vie, par hasard ?
+
+Yoon releva brusquement les yeux.
+
+— Pourquoi cette question ?
+
+— Oh, comme ça… Je trouve que tu te fais particulièrement discrète ces derniers temps.
+
+— Ah bon ?
+
+Hasol lui adressa un sourire malicieux.
+
+— Alors ? Il s'appelle comment ?
+
+— Mais de quoi tu parles ?!
+
+— Oh ! Tu rougis !
+
+— Hasol !
+
+L'Arcaniste éclata de rire.
+
+— Depuis le temps qu'on se connaît, tu pourrais quand même me mettre dans la confidence !
+
+Yoon détourna le regard.
+
+— Bon… D'accord. Je fréquente quelqu'un depuis quelque temps.
+
+— Je le savais ! Alors ? Comment s'appelle-t-il ?
+
+Yoon hésita quelques instants.
+
+— Steve Ardi…
+
+Hasol écarquilla les yeux.
+
+— Celui de l'Académie ?! Je le savais qu'il t'avait tapé dans l'œil !
+
+— Mais pas du tout !
+
+— Oh, arrête ! Tu n'arrêtais pas de le regarder pendant les cours !
+
+Yoon rougit.
+
+— Tu avais remarqué ?
+
+— Bien évidemment ! Et tu comptais me cacher ça encore longtemps ?
+
+— Je voulais simplement garder cette histoire pour moi quelque temps…
+
+Hasol lui adressa un sourire malicieux.
+
+— Et Zio ? Il est au courant ?
+
+— Oui…
+
+— Quoi ?! Même ton frère était au courant avant moi ?!
+
+Yoon éclata de rire.
+
+— Ne fais pas cette tête !
+
+— Toutes ces années d'amitié… Quelle trahison !
+
+Les deux amies éclatèrent de rire.
+
+Hasol rapprocha sa chaise de celle de Yoon.
+
+— Bon, maintenant, tu me racontes tout !
+
+### III. La future marraine
+
+Les deux amies poursuivirent leur conversation durant une bonne partie de la matinée.
+
+Yoon finit par se montrer un peu plus hésitante.
+
+— En fait, Hasol… Il y a autre chose.
+
+— Quoi donc ?
+
+Yoon baissa légèrement la voix.
+
+— J'ai quelques jours de retard…
+
+Hasol feignit la surprise.
+
+— Attends… Tu veux dire que tu pourrais être enceinte ?!
+
+Yoon acquiesça timidement.
+
+— Je n'en suis pas encore certaine, mais Steve et moi serions très heureux.
+
+Hasol lui saisit les mains avec enthousiasme.
+
+— Mais c'est merveilleux ! Et Zio, il est au courant ?
+
+— Oui… Et il est insupportable ! Depuis que je lui en ai parlé, j'ai l'impression d'être un vase en porcelaine !
+
+Hasol éclata de rire.
+
+— Ça ne m'étonne absolument pas de lui !
+
+— Tu n'imagines même pas ! Il ne veut plus que je fasse le moindre effort !
+
+Hasol comprenait désormais que le comportement de Zio sur le champ de bataille n'avait rien d'anodin.
+
+Elle retrouva néanmoins rapidement son sourire malicieux.
+
+— Bon, en revanche, je tiens à ce que les choses soient claires dès maintenant !
+
+— Quoi donc ?
+
+— C'est moi qui serai la marraine !
+
+Yoon éclata de rire.
+
+— Hasol ! Je ne sais même pas encore si je suis enceinte !
+
+— Ce n'est pas une raison ! Je prends de l'avance !
+
+— Très bien, très bien !
+
+— C'est promis ?
+
+— C'est promis !
+
+Hasol se jeta dans les bras de son amie.
+
+— Je vais être marraine !
+
+— Mais moins fort ! Tu vas finir par devenir aussi insupportable que mon frère !
+
+Les deux amies éclatèrent de rire.
+
+Pour la première fois depuis son réveil, Hasol parvint à oublier momentanément les événements tragiques de son cauchemar.
+
+### IV. Une mystérieuse chasseuse
+
+Hasol retrouva Samia à la bibliothèque.
+
+Comme à son habitude, son amie était installée devant plusieurs cartes et documents.
+
+— Samia, il faut que je te parle.
+
+La Marcheuse du voile releva les yeux.
+
+— Un nouveau cauchemar ?
+
+— Oui.
+
+Hasol s'installa auprès d'elle et lui présenta son carnet.
+
+Elle lui raconta le déroulement du raid, leurs nouveaux équipements, l'efficacité de leur formation et leur arrivée sans difficulté jusqu'au Démon stellaire.
+
+— Toutes les modifications que nous avions apportées à nos équipements avaient parfaitement fonctionné, expliqua-t-elle. Mais face au boss, je n'arrivais plus à récupérer suffisamment de PV malgré mes deux ensembles Vol de vie.
+
+— Et Zio ?
+
+— Il a épuisé toutes ses réserves de Mana.
+
+Hasol lui expliqua alors ce qu'elle venait de découvrir concernant Yoon.
+
+Samia comprit immédiatement.
+
+— Cela explique effectivement son comportement.
+
+— Oui. Il va falloir que nous lui fassions comprendre que Yoon est parfaitement capable de se protéger.
+
+— Nous devrons surtout lui demander de conserver suffisamment de Mana pour affronter le boss.
+
+Hasol acquiesça.
+
+— Mais il y a autre chose.
+
+Elle ouvrit son carnet à la page suivante.
+
+— Tu as déjà entendu parler d'une certaine Ténébria ?
+
+Samia réfléchit quelques instants.
+
+— Non. Qui est-ce ?
+
+— Je l'ignore. Dans mon cauchemar, elle demandait à l'empereur l'autorisation de participer au raid.
+
+— À l'empereur lui-même ?
+
+— Oui ! Et il a refusé sous prétexte qu'il voulait évaluer mes capacités !
+
+Hasol fronça les sourcils.
+
+— Je commence vraiment à en avoir assez de lui !
+
+Samia examina les notes de son amie.
+
+— Si sa participation pouvait fausser l'évaluation de tes capacités, il est probable qu'elle possède elle-même une puissance considérable.
+
+— C'est exactement ce que je me suis dit !
+
+Hasol désigna les documents disposés autour d'elles.
+
+— Tu crois que nous pourrions trouver des informations sur elle ?
+
+— Nous pouvons toujours essayer.
+
+Les deux amies consacrèrent plusieurs journées à leurs recherches.
+
+Elles consultèrent les registres auxquels elles avaient accès, interrogèrent plusieurs connaissances et examinèrent les informations relatives aux chasseurs les plus expérimentés de l'Empire.
+
+Le résultat fut toujours le même.
+
+Aucune trace de Ténébria.
+
+— C'est quand même incroyable ! s'exclama Hasol. Comment une chasseuse suffisamment importante pour s'entretenir directement avec l'empereur peut-elle être aussi difficile à retrouver ?
+
+Samia referma le dernier registre.
+
+— Il est possible que ses activités soient volontairement tenues secrètes.
+
+Hasol réfléchit.
+
+— Dans ce cas, nous devrions peut-être demander à Zio. Il a participé à bien plus de raids que nous.
+
+— C'est une possibilité.
+
+Hasol se leva.
+
+— Allons le voir !
+
+### V. Une question délicate
+
+Hasol et Samia retrouvèrent Zio à la sortie d'un entraînement.
+
+— Zio ! Tu aurais quelques instants à nous consacrer ?
+
+— Bien sûr.
+
+— Nous recherchons des informations sur une chasseuse, mais nous n'arrivons absolument pas à trouver quoi que ce soit la concernant.
+
+— De qui s'agit-il ?
+
+— Elle s'appelle Ténébria.
+
+Le Gardien perdit immédiatement son sourire.
+
+Il contempla successivement Hasol et Samia. Son regard était devenu particulièrement intimidant.
+
+— Si vous recherchez une certaine Ténébria, je crois savoir de qui il s'agit. En revanche, j'aimerais savoir comment vous avez découvert son existence.
+
+Hasol fut surprise par le changement soudain d'attitude de son ami.
+
+— Zio… Depuis combien d'années nous connaissons-nous ?
+
+Le Gardien demeura silencieux.
+
+— Je suis la future marraine de ton neveu ou de ta nièce ! Tu penses vraiment que je vais vous faire du tort ?
+
+Zio sembla légèrement surpris.
+
+— Yoon t'en a déjà parlé ?
+
+— Oui ! Et elle m'a même promis que je serais la marraine !
+
+Hasol retrouva rapidement son sérieux.
+
+— S'il te plaît, Zio… Il me faut vraiment des informations sur cette Ténébria.
+
+— Pour quelles raisons ?
+
+— J'aimerais simplement la rencontrer. Je ne peux malheureusement pas t'expliquer pourquoi pour le moment, mais je te demande de me faire confiance.
+
+Zio observa longuement Hasol.
+
+— Et si elle ne souhaite pas te rencontrer ?
+
+— Je respecterai sa décision. Tu peux même assister à notre rencontre si cela peut te rassurer.
+
+Le Gardien demeura pensif quelques instants avant de pousser un profond soupir.
+
+— Très bien… Je lui transmettrai ton invitation. Mais je ne te promets rien.
+
+Hasol retrouva immédiatement son sourire.
+
+— Merci, Zio !
+
+Samia, qui était restée silencieuse durant la conversation, comprit à quel point cette mystérieuse Ténébria semblait importante aux yeux du Gardien.
+
+### VI. Une interdiction de trop
+
+Quelques jours plus tard, Zio vint retrouver les deux amies.
+
+— J'ai transmis votre invitation.
+
+Hasol se redressa immédiatement.
+
+— Et alors ?!
+
+— Ténébria serait disposée à vous rencontrer.
+
+— Génial !
+
+— Malheureusement, elle ne pourra pas donner suite à votre invitation.
+
+Hasol perdit son sourire.
+
+— Pourquoi ?
+
+— Les restrictions qui lui sont imposées par l'empereur ne lui permettent pas de vous rencontrer.
+
+— Mais enfin ! Nous souhaitons simplement discuter avec elle !
+
+— Je suis désolé, Hasol. Je n'ai pas le pouvoir de m'opposer à cette décision.
+
+L'Arcaniste croisa les bras.
+
+— Il commence sérieusement à m'énerver, celui-là ! Je vais voir mamie ! Cette fois, il va m'entendre !
+
+Hasol récupéra précipitamment ses affaires avant de quitter la pièce.
+
+Zio la regarda s'éloigner avec étonnement.
+
+— Sa grand-mère ?
+
+Il se tourna vers Samia.
+
+— Quel rapport avec l'empereur ?
+
+Samia rangea tranquillement ses documents.
+
+— Je pense qu'il serait préférable que tu lui poses directement la question.
+
+Elle rejoignit Hasol, laissant le Gardien seul avec ses interrogations.
+
+### VII. Et pourquoi lui demander son avis ?
+
+— Mamie, il faut absolument que tu m'aides !
+
+— Qu'est-ce qui t'arrive, ma chérie ?
+
+Hasol s'installa auprès de Carmela et lui expliqua ses recherches concernant Ténébria, puis les restrictions imposées par l'empereur.
+
+Carmela demeura silencieuse quelques instants.
+
+— Et cette jeune femme souhaite te rencontrer ?
+
+— Oui ! Zio me l'a confirmé ! Mais l'empereur le lui interdit !
+
+— Je vois…
+
+— Tu pourrais lui faire changer d'avis ?
+
+Carmela lui adressa un sourire.
+
+— Et pourquoi devrais-je lui demander son avis ?
+
+Hasol écarquilla les yeux.
+
+— Comment ça ?
+
+— Je vais aller parler directement à cette jeune femme.
+
+— Tu peux faire ça ?!
+
+— Ma chérie, tu sembles parfois oublier qui est ta grand-mère !
+
+Hasol retrouva immédiatement son sourire et se jeta dans ses bras.
+
+— Merci, mamie !
+
+Carmela se rendit auprès de Ténébria sans en informer son fils.
+
+La jeune femme était installée près d'une fenêtre, un livre entre les mains.
+
+Surprise par cette visite, elle se leva immédiatement.
+
+Carmela lui fit signe de se rasseoir.
+
+— J'ai cru comprendre que tu avais reçu une invitation de la part d'une certaine Hasol.
+
+Ténébria referma son livre.
+
+— Effectivement.
+
+— Souhaites-tu la rencontrer ?
+
+— Mon père ne m'y autorise pas.
+
+— Ce n'est pas ce que je t'ai demandé.
+
+Ténébria releva les yeux.
+
+Carmela poursuivit avec douceur :
+
+— Toi, Ténébria, souhaites-tu la rencontrer ?
+
+La jeune femme hésita quelques instants.
+
+— Oui.
+
+— Dans ce cas, je vais organiser votre rencontre.
+
+— Mais mon père…
+
+— Je m'en charge.
+
+Ténébria observa longuement Carmela.
+
+— Pourquoi faites-vous cela ?
+
+— Parce que j'en ai envie.
+
+Carmela lui adressa un sourire chaleureux.
+
+— Je te ferai prévenir lorsque tout sera prêt.
+
+Ténébria inclina respectueusement la tête.
+
+— Je vous remercie.
+
+Lorsque Carmela quitta la pièce, elle sentit une profonde tristesse l'envahir.
+
+Il lui avait suffi de poser une question pour constater à quel point la jeune femme semblait peu habituée à ce que l'on s'intéresse à ses propres désirs.
+
+### VIII. Le soleil et les ténèbres
+
+Hasol et Samia patientaient dans l'un des salons du château, en compagnie de Zio et de Carmela.
+
+La lumière du soleil traversait les grandes fenêtres, illuminant les somptueuses décorations de la pièce.
+
+Lorsque la porte s'ouvrit, Hasol se leva.
+
+Ténébria entra.
+
+Les deux jeunes femmes s'immobilisèrent presque simultanément.
+
+Pendant de longues secondes, elles se fixèrent en silence, comme si chacune contemplait son propre reflet dans un miroir.
+
+Les mêmes traits, la même chevelure, la même silhouette…
+
+Seuls les yeux d'un blanc saisissant de Ténébria permettaient de les différencier.
+
+— C'est incroyable… murmura Samia. On dirait des jumelles !
+
+Si leur ressemblance physique était troublante, leurs tenues offraient un contraste saisissant. Hasol portait une élégante tenue blanche aux broderies dorées, tandis que Ténébria était vêtue d'une majestueuse robe noire aux ornements argentés.
+
+Ténébria observa leurs tenues respectives.
+
+— On dirait deux reflets d'une même personne, l'un incarnant la lumière, l'autre les ténèbres.
+
+Hasol lui adressa un immense sourire.
+
+— C'est joliment dit !
+
+— D'autant plus que ton prénom signifie « soleil ».
+
+Hasol écarquilla les yeux.
+
+— Ah bon ?!
+
+— Tu ne le savais pas ?
+
+— Non ! Comment tu sais ça ?
+
+— Je lis énormément de livres.
+
+Hasol éclata de rire.
+
+— Eh bien, au moins, j'aurai appris quelque chose aujourd'hui !
+
+Ténébria esquissa un sourire.
+
+— Le soleil et les ténèbres… Quelle étrange coïncidence.
+
+Carmela contempla silencieusement les deux jeunes femmes.
+
+
+Hasol continua d'observer Ténébria avant de se tourner brusquement vers Zio.
+
+— Attends… C'est pour ça que tu me regardais constamment à l'Académie ?
+
+Le Gardien sembla légèrement embarrassé.
+
+— Je dois reconnaître que votre ressemblance m'avait particulièrement intrigué.
+
+— Ah ! Je comprends mieux maintenant !
+
+Hasol éclata de rire.
+
+— Et moi qui pensais que je t'avais tapé dans l'œil !
+
+Zio détourna légèrement le regard.
+
+— Tu n'as vraiment pas changé…
+
+Ténébria esquissa un sourire.
+
+— C'est quand même incroyable de se ressembler à ce point sans avoir le moindre lien de parenté ! reprit Hasol.
+
+Carmela s'abstint de tout commentaire.
+
+Elle invita les deux jeunes femmes à s'installer.
+
+### IX. Une autre Astrale
+
+— Et sinon, quelle est ta classe ? demanda Hasol. Tu es chasseuse depuis longtemps ?
+
+Ténébria partagea sa fiche de personnage.
+
+<div class="character-sheet lit-window" data-window-id="L2-C11-F01" data-window-type="character">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F01-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F01.svg" alt="Fenêtre du système — SYSTÈME — FICHE DE PERSONNAGE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — FICHE DE PERSONNAGE</div>
+<h3><strong>Ténébria</strong></h3>
+<h3><strong><span class="lit-badge lit-badge--astral" data-rarity="astral" title="classe astrale" aria-label="Mage astrale, classe astrale">Mage astrale</span><span class="lit-sr-only"> (classe astrale)</span></strong></h3>
+<p class="lit-window__row"><strong>Niveau :</strong> <span><strong>68</strong></span></p>
+<p class="lit-window__row"><strong>Coût de groupe :</strong> <span><strong>25 points</strong></span></p>
+<p class="lit-window__row"><strong>Cercles de mana :</strong> <span><strong>22</strong></span></p>
+<p class="lit-window__row"><strong>Runes équipées :</strong> <span><strong>22/22</strong></span></p>
+<p><strong>Points de vie</strong></p>
+<h3><strong>20 250</strong></h3>
+<p class="lit-window__row"><strong>Naturelle :</strong> <span>15 000</span></p>
+<p class="lit-window__row"><strong>Runes :</strong> <span class="rune-bonus">+3 000</span></p>
+<p class="lit-window__row"><strong>Ensembles :</strong> <span class="rune-bonus">+15 %</span></p>
+<p><strong>Attaque</strong></p>
+<h3><strong>420</strong></h3>
+<p class="lit-window__row"><strong>Naturelle :</strong> <span>420</span></p>
+<p class="lit-window__row"><strong>Runes :</strong> <span class="rune-bonus">—</span></p>
+<p class="lit-window__row"><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Défense</strong></p>
+<h3><strong>1 140</strong></h3>
+<p class="lit-window__row"><strong>Naturelle :</strong> <span>480</span></p>
+<p class="lit-window__row"><strong>Runes :</strong> <span class="rune-bonus">+660</span></p>
+<p class="lit-window__row"><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Vitesse</strong></p>
+<h3><strong>812</strong></h3>
+<p class="lit-window__row"><strong>Naturelle :</strong> <span>190</span></p>
+<p class="lit-window__row"><strong>Runes :</strong> <span class="rune-bonus">+508</span></p>
+<p class="lit-window__row"><strong>Ensembles :</strong> <span class="rune-bonus">+60 %</span></p>
+<p><strong>Mana</strong></p>
+<h3><strong>6 400</strong></h3>
+<p class="lit-window__row"><strong>Naturelle :</strong> <span>4 800</span></p>
+<p class="lit-window__row"><strong>Runes :</strong> <span class="rune-bonus">+1 600</span></p>
+<p class="lit-window__row"><strong>Ensembles :</strong> <span class="rune-bonus">—</span></p>
+<p><strong>Puissance arcanique</strong></p>
+<h3><strong>25 820</strong></h3>
+<p class="lit-window__row"><strong>Naturelle :</strong> <span>3 500</span></p>
+<p class="lit-window__row"><strong>Runes :</strong> <span class="rune-bonus">+19 920</span></p>
+<p class="lit-window__row"><strong>Ensembles :</strong> <span class="rune-bonus">+2 400</span></p>
+<p class="lit-window__row"><strong>Chance critique effective :</strong> <span><strong>100 %</strong></span></p>
+<p class="lit-window__row"><strong>Dégâts critiques :</strong> <span><strong>408,2 %</strong></span></p>
+<p class="lit-window__row"><strong>Bonus de précision :</strong> <span class="rune-bonus"><strong>+140 %</strong></span></p>
+<p class="lit-window__row"><strong>Bonus de résistance :</strong> <span class="rune-bonus"><strong>+120 %</strong></span></p>
+  </details>
+</div>
+
+Hasol écarquilla les yeux.
+
+— Une Astrale ?! Toi aussi ?!
+
+Ténébria releva légèrement les sourcils.
+
+— Toi aussi ?
+
+Hasol s'empressa de lui partager sa propre fiche.
+
+Ténébria l'examina avec intérêt.
+
+— Quarante-quatre cercles de mana… Impressionnant.
+
+— Mais attends ! Tu as autant de Vitesse que moi et tu possèdes même plus de Puissance arcanique avec seulement vingt-deux cercles !
+
+Hasol consulta de nouveau les caractéristiques naturelles de Ténébria.
+
+— Trois mille cinq cents points de Puissance arcanique naturellement… Quelle chance !
+
+Ténébria semblait amusée par l'enthousiasme de la jeune femme.
+
+— Tu t'intéresses beaucoup aux caractéristiques ?
+
+— Énormément ! Je suis artisane runique ! Dis, tu pourrais me montrer tes runes ?
+
+— Bien sûr.
+
+Une nouvelle fenêtre apparut.
+
+<div class="system-window lit-window" data-window-id="L2-C11-F02" data-window-type="equipment">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F02-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F02.svg" alt="Fenêtre du système — SYSTÈME — ÉQUIPEMENT RUNIQUE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — ÉQUIPEMENT RUNIQUE</div>
+<h3><strong>Ténébria</strong></h3>
+<p>22 cercles de mana · 22 runes équipées</p>
+<p><strong>Vitesse — 8 runes</strong></p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F03" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F03-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F03.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R001"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Vitesse, légendaire, orange">Vitesse</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +16 ; PV +300 ; DEF +60 ; Mana +80</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F04" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F04-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F04.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R002"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Vitesse, légendaire, orange">Vitesse</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +18 ; PV +225 ; Mana +100 ; PRÉ +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F05" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F05-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F05.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R003"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Vitesse, légendaire, orange">Vitesse</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">VIT +42</td><td class="rune-bonus">PA +100 ; PV +250 ; Mana +120 ; RÉS +8 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F06" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F06-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F06.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R004"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Vitesse, légendaire, orange">Vitesse</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +14 ; DEF +45 ; Mana +100 ; PRÉ +10 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F07" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F07-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F07.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R005"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Vitesse, légendaire, orange">Vitesse</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +16 ; DEF +60 ; Mana +80 ; RÉS +10 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F08" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F08-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F08.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R006"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Vitesse, légendaire, orange">Vitesse</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +20 ; PV +275 ; PRÉ +12 % ; RÉS +8 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F09" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F09-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F09.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R007"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Vitesse, légendaire, orange">Vitesse</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">VIT +42</td><td class="rune-bonus">PA +140 ; DEF +55 ; PRÉ +8 % ; RÉS +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F10" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F10-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F10.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R008"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Vitesse, légendaire, orange">Vitesse</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +12 ; Mana +120 ; PRÉ +12 % ; RÉS +8 %</td></tr></tbody></table>
+<p><strong>Arcanique — 8 runes</strong></p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F11" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F11-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F11.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R009"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Arcanique, légendaire, orange">Arcanique</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +16 ; PV +225 ; DEF +50 ; PRÉ +10 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F12" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F12-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F12.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R010"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Arcanique, légendaire, orange">Arcanique</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">VIT +42</td><td class="rune-bonus">PA +120 ; PV +250 ; DEF +60 ; RÉS +10 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F13" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F13-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F13.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R011"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Arcanique, légendaire, orange">Arcanique</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +18 ; PV +300 ; DEF +45 ; Mana +100</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F14" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F14-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F14.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R012"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Arcanique, légendaire, orange">Arcanique</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +14 ; PV +200 ; Mana +100 ; PRÉ +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F15" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F15-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F15.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R013"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Arcanique, légendaire, orange">Arcanique</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +16 ; PV +250 ; Mana +120 ; RÉS +8 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F16" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F16-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F16.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R014"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Arcanique, légendaire, orange">Arcanique</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">VIT +42</td><td class="rune-bonus">PA +80 ; DEF +60 ; Mana +80 ; PRÉ +10 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F17" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F17-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F17.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R015"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Arcanique, légendaire, orange">Arcanique</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +12 ; DEF +55 ; Mana +100 ; RÉS +10 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F18" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F18-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F18.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R016"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Arcanique, légendaire, orange">Arcanique</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +20 ; PV +275 ; PRÉ +10 % ; RÉS +8 %</td></tr></tbody></table>
+<p><strong>Déchirure — 4 runes</strong></p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F19" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F19-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F19.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R017"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Déchirure, légendaire, orange">Déchirure</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +16 ; DEF +60 ; PRÉ +12 % ; RÉS +10 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F20" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F20-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F20.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R018"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Déchirure, légendaire, orange">Déchirure</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">VIT +42</td><td class="rune-bonus">PA +160 ; Mana +120 ; PRÉ +10 % ; RÉS +10 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F21" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F21-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F21.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R019"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Déchirure, légendaire, orange">Déchirure</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +14 ; PV +225 ; Mana +100 ; PRÉ +10 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F22" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F22-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F22.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R020"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Déchirure, légendaire, orange">Déchirure</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +18 ; PV +225 ; Mana +80 ; RÉS +10 %</td></tr></tbody></table>
+<p><strong>Énergie — 2 runes</strong></p>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F23" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F23-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F23.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R021"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Énergie, légendaire, orange">Énergie</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">PA +1 200</td><td class="rune-bonus">VIT +16 ; DEF +50 ; Mana +100 ; PRÉ +12 %</td></tr></tbody></table>
+  </details>
+</div>
+
+<div class="rune-window lit-window" data-window-id="L2-C11-F24" data-window-type="rune">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F24-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F24.svg" alt="Fenêtre du système — Ténébria. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> Ténébria</div>
+<table class="lit-window__inventory"><thead><tr><th>Rune</th><th>Principale</th><th>Secondaires</th></tr></thead><tbody><tr data-rune-id="L2-V9-TEN-R022"><td><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaire, orange" aria-label="Énergie, légendaire, orange">Énergie</span><span class="lit-sr-only"> (légendaire, orange)</span> 6★ <span class="upgrade-badge">+15</span></td><td class="rune-bonus">VIT +42</td><td class="rune-bonus">PA +120 ; DEF +60 ; Mana +100 ; RÉS +8 %</td></tr></tbody></table>
+<p><strong>Ensembles actifs : 6</strong></p>
+<p><strong>Vitesse ×2</strong></p>
+<p>Vitesse +60 %</p>
+<p><strong>Arcanique ×2</strong></p>
+<p>Puissance arcanique +2 400</p>
+<p><strong>Déchirure ×1</strong></p>
+<p>Destruction de PV maximaux : 10 % des dégâts infligés</p>
+<p><strong>Énergie ×1</strong></p>
+<p>PV +15 %</p>
+  </details>
+</div>
+
+— Oh là là…
+
+Hasol se rapprocha de Ténébria pour examiner plus attentivement son équipement.
+
+— Vingt-deux runes légendaires, toutes à six étoiles et toutes à +15 ! Mais tu te rends compte de la valeur de ton équipement ?!
+
+— Je suppose qu'elle est assez élevée.
+
+— Assez élevée ?!
+
+Hasol se tourna vers Samia.
+
+— Tu as vu ses runes ?!
+
+— Oui, Hasol.
+
+Samia connaissait suffisamment son amie pour savoir qu'elles risquaient de passer une bonne partie de l'après-midi à parler d'artisanat runique.
+
+— Deux ensembles Vitesse, deux ensembles Arcanique, un ensemble Déchirure et un ensemble Énergie… C'est parfaitement adapté à une mage !
+
+Hasol poursuivit son examen.
+
+— Et pratiquement aucune caractéristique inutile ! Qui s'occupe de tes runes ?
+
+— On me fournit directement mon équipement. Je n'ai pas vraiment mon mot à dire sur le choix de mes runes.
+
+Hasol releva les yeux.
+
+— Tu ne choisis pas tes propres runes ?
+
+— Non.
+
+— Même pas tes ensembles ?
+
+Ténébria secoua la tête.
+
+— Eh bien… Heureusement que la personne qui s'en occupe sait ce qu'elle fait !
+
+Ténébria laissa échapper un léger rire.
+
+Hasol poursuivit l'examen de ses caractéristiques, visiblement impressionnée.
+
+— Avec une telle Vitesse et autant de Puissance arcanique, tu dois être la chasseuse la plus forte de l'Empire !
+
+Ténébria esquissa un sourire.
+
+— C'est amusant… J'étais justement en train de penser la même chose de toi.
+
+— De moi ?!
+
+— Quarante-quatre cercles de mana, plus de cent mille points de vie et une Puissance arcanique à peine inférieure à la mienne, alors que tu n'es même pas une mage…
+
+Elle consulta de nouveau la fiche d'Hasol.
+
+— Et tout cela avec une classe de soutien. Je trouve ça bien plus impressionnant.
+
+Hasol rougit légèrement.
+
+— Oh… Merci !
+
+Samia esquissa un léger sourire en observant les deux jeunes femmes s'admirer mutuellement.
+
+### X. Un pouvoir complémentaire
+
+— Tu sais, reprit Hasol, j'ai beaucoup de caractéristiques, mais mes sorts offensifs restent relativement modérés. Je dois surtout ma puissance à mon talent en escrime. Aura runique me permet d'exploiter ma Puissance arcanique au corps à corps. Et toi ? De quelles compétences disposes-tu ?
+
+— Mes compétences sont essentiellement offensives. Contrairement à toi, je combats exclusivement à distance.
+
+Ténébria partagea ses compétences actives.
+
+<div class="system-window lit-window" data-window-id="L2-C11-F25" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F25-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F25.svg" alt="Fenêtre du système — SYSTÈME — COMPÉTENCES ACTIVES. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — COMPÉTENCES ACTIVES</div>
+<h3><strong><span class="lit-badge lit-badge--astral" data-rarity="astral" title="classe astrale" aria-label="Mage astrale, classe astrale">Mage astrale</span><span class="lit-sr-only"> (classe astrale)</span></strong></h3>
+<p><strong>Orbe astral</strong></p>
+<p>Élément : Ténèbres · Monocible · Instantané</p>
+<h3><strong>300 % de la PA</strong></h3>
+<p>Projette un orbe d'énergie ténébreuse infligeant d'importants dégâts magiques à une cible.</p>
+<p><strong>Pluie astrale</strong></p>
+<p>Élément : Ténèbres · Zone</p>
+<h3><strong>600 % de la PA</strong></h3>
+<p>Fait s'abattre cinq vagues successives de projectiles de ténèbres sur une zone déterminée.</p>
+<p>Dégâts par vague : 120 % de la PA.</p>
+<p><strong>Rayon astral</strong></p>
+<p>Élément : Ténèbres · Dégâts continus</p>
+<h3><strong>1 000 % de la PA</strong></h3>
+<p>Canalise un rayon de ténèbres pendant cinq secondes.</p>
+<p>Dégâts par seconde : 200 % de la PA.</p>
+<p><strong>Sang astral</strong></p>
+<p>Élément : Ténèbres · Soutien monocible</p>
+<p>Accorde temporairement un bonus de Vol de vie au lanceur ou à un allié ciblé.</p>
+<p>Cet effet se cumule avec les bonus d'ensemble runiques.</p>
+  </details>
+</div>
+
+Hasol examina attentivement les différentes compétences.
+
+— Mille pour cent de ta Puissance arcanique ?!
+
+Elle effectua rapidement quelques calculs.
+
+— Avec de tels coefficients, tu dois infliger des dégâts absolument monstrueux !
+
+— Effectivement. En revanche, certaines de mes compétences nécessitent que je reste immobile. C'est pour cette raison que j'ai besoin de Gardiens capables de me protéger.
+
+— Je vois… Ray rencontre également ce genre de difficultés avec ses incantations.
+
+Son attention se porta soudainement sur la dernière compétence.
+
+— Attends… Ton sort de Vol de vie, tu peux également l'utiliser sur quelqu'un d'autre ?
+
+— Oui, mais sur une seule personne à la fois. Jusqu'à présent, je l'ai exclusivement utilisé sur moi-même.
+
+— Et son effet peut se cumuler avec les bonus d'ensemble des runes ?
+
+— Oui.
+
+Hasol s'empressa de consulter sa propre fiche.
+
+— Mais dans ce cas…
+
+Elle effectua rapidement quelques calculs avant de relever les yeux.
+
+— Je pourrais récupérer autant de PV que de dégâts infligés !
+
+Ténébria examina les deux ensembles Vol de vie d'Hasol.
+
+— Effectivement.
+
+<div class="system-window lit-window" data-window-id="L2-C11-F26" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F26-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F26.svg" alt="Fenêtre du système — SIMULATION — HASOL. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SIMULATION — HASOL</div>
+<h3><strong>Cumul des effets de Vol de vie</strong></h3>
+<p><strong>Vol de vie ×2</strong></p>
+<p>Bonus d'ensemble runiques</p>
+<p><strong>Sang astral</strong></p>
+<p>Compétence de Ténébria</p>
+<p class="lit-window__row"><strong>Vol de vie effectif sous l'effet de Sang astral :</strong> <span><strong>100 %</strong></span></p>
+<p>Récupération de PV égale à 100 % des dégâts effectivement infligés, dans la limite des PV maximaux.</p>
+  </details>
+</div>
+
+— Samia ! Tu te rends compte de ce que ça signifie ?!
+
+— Parfaitement, Hasol.
+
+Les deux amies échangèrent un regard complice.
+
+Elles venaient peut-être de trouver la solution au problème qui les préoccupait depuis plusieurs semaines.
+
+### XI. Avec qui aimerais-tu combattre ?
+
+— Tu participes souvent à des raids ? reprit Hasol.
+
+— Depuis de nombreuses années. Mais je ne suis pas libre de choisir mes compagnons.
+
+Elle tourna son regard vers Zio.
+
+— Je suis obligée de combattre à ses côtés depuis toujours.
+
+— Avec Zio ?!
+
+— Oui. Mon père tient à ce que je sois constamment sous surveillance.
+
+Zio poussa un léger soupir.
+
+— Ténébria, mon rôle est de te protéger.
+
+— Si tu le dis…
+
+Hasol observa successivement les deux chasseurs. Elle ne s'attendait pas à découvrir une telle mésentente entre eux.
+
+— Pourtant, Zio est vraiment quelqu'un de bien !
+
+— Nous n'avons manifestement pas la même expérience à ses côtés, répondit calmement Ténébria.
+
+Carmela demeura silencieuse.
+
+Hasol contempla quelques instants la jeune femme.
+
+Elle possédait un équipement dont rêveraient la plupart des chasseurs, des caractéristiques naturelles exceptionnelles et une classe astrale.
+
+Pourtant, elle n'était même pas libre de choisir les personnes avec lesquelles elle combattait.
+
+— Et si tu avais le choix, avec qui aimerais-tu combattre ?
+
+Ténébria parut surprise par la question.
+
+Elle demeura silencieuse quelques instants.
+
+— Je ne me suis jamais vraiment posé la question.
+
+Hasol lui tendit alors la main avec un immense sourire.
+
+— Eh bien, que dirais-tu de combattre à mes côtés ?
+
+Ténébria contempla la main qu'elle lui tendait.
+
+Puis elle releva les yeux vers Hasol.
+
+— Ce serait avec plaisir.
+
+Elle lui serra la main.
+
+Carmela ne put s'empêcher de sourire en contemplant cette scène.
+
+Hasol lui expliqua ensuite qu'elle souhaitait pouvoir compter sur son assistance lors d'un prochain raid.
+
+— Avec toi à mes côtés, je suis certaine que nous pourrions accomplir de grandes choses !
+
+Ténébria perdit légèrement son sourire.
+
+— Je doute que mon père m'autorise à participer à un raid en ta compagnie.
+
+Hasol se tourna immédiatement vers Carmela.
+
+— Mamie…
+
+Carmela éclata de rire.
+
+— Je me doutais bien que tu finirais par me demander autre chose !
+
+— S'il te plaît !
+
+Carmela reporta son attention sur Ténébria.
+
+— Est-ce réellement ce que tu souhaites ?
+
+— Oui.
+
+— Très bien. Je ferai en sorte que tu puisses les accompagner.
+
+Ténébria la contempla avec surprise.
+
+— Sans l'autorisation de mon père ?
+
+— Tu as la mienne.
+
+Pour une fois, Ténébria n'aurait pas à attendre que son père prenne une décision à sa place.
+
+### XII. Ne la traite pas comme un vase en porcelaine !
+
+Durant les semaines suivantes, Hasol poursuivit les préparatifs du raid.
+
+Grâce aux informations obtenues dans son cauchemar, elle savait précisément quels équipements runiques fournir à ses compagnons.
+
+Yoon reçut un ensemble Vitesse et deux ensembles Énergie. Ray bénéficia de deux ensembles Vitesse et d'un ensemble Arcanique, tandis que Samia reçut ses nouveaux ensembles Fatal et Vitesse.
+
+Hasol demanda également à sa mère de faire préparer leurs tenues noires.
+
+Elle ne comptait renoncer à aucune des améliorations qui avaient permis à leur formation de tenir durant les premières vagues de démons.
+
+Il restait cependant un problème à résoudre.
+
+— Zio, tu as quelques minutes ?
+
+— Bien sûr.
+
+— J'aimerais te parler de Yoon.
+
+Le Gardien fronça légèrement les sourcils.
+
+— Il lui est arrivé quelque chose ?
+
+— Mais non ! Tu vois ? Tu t'inquiètes déjà !
+
+Zio soupira.
+
+— Que voulais-tu me dire ?
+
+Hasol lui présenta les nouvelles caractéristiques de sa sœur.
+
+— Regarde ses PV.
+
+Zio examina la fiche.
+
+— Plus de soixante-trois mille points de vie…
+
+— Exactement ! Elle dispose désormais de bien plus de PV que la plupart des chasseurs que nous côtoyons !
+
+— Cela ne signifie pas qu'elle ne risque rien.
+
+— Bien évidemment. Mais tu n'as pas besoin d'utiliser une compétence de protection chaque fois qu'un démon regarde dans sa direction !
+
+Zio demeura silencieux.
+
+Hasol reprit avec davantage de sérieux :
+
+— Je sais que tu t'inquiètes pour elle et pour son enfant. Moi aussi, je veux qu'ils soient en sécurité. Mais nous aurons besoin de toutes tes ressources face au boss.
+
+— Je le sais, Hasol.
+
+— Alors, fais-lui un peu plus confiance. Avec ses nouvelles runes, elle n'a jamais été aussi résistante.
+
+Zio contempla de nouveau les caractéristiques de sa sœur.
+
+— Très bien. Je ferai attention.
+
+Hasol retrouva son sourire.
+
+— Et puis, il paraît qu'elle a l'impression d'être un vase en porcelaine !
+
+— Elle t'a vraiment dit ça ?
+
+— Mot pour mot !
+
+Le Gardien leva les yeux au ciel.
+
+Hasol éclata de rire.
+
+### XIII. Je te fais confiance, Hasol
+
+Lorsque Samia détecta le premier portail orange, Hasol retrouva ses compagnons pour leur exposer sa stratégie.
+
+Carmela leur avait permis de retrouver discrètement Ténébria au château afin de préparer leur intervention.
+
+Yoon resta bouche bée devant les deux jeunes femmes.
+
+— Mais… Hasol ?! C'est toi qui as une sœur cachée ou quoi ?!
+
+Hasol éclata de rire.
+
+— N'est-ce pas ? C'est incroyable !
+
+Ray, quant à lui, observa successivement leurs visages avant d'ajuster ses lunettes.
+
+— Je dois reconnaître que leur ressemblance est particulièrement troublante.
+
+— Attends de voir sa fiche de personnage ! répondit Hasol avec enthousiasme.
+
+Elle lui présenta les caractéristiques de Ténébria.
+
+Le mage examina longuement les informations.
+
+— Vingt-cinq mille huit cent vingt points de Puissance arcanique…
+
+Il releva les yeux vers la jeune femme.
+
+— Avec seulement vingt-deux cercles ?
+
+— Eh oui ! Et tu n'as encore rien vu !
+
+Hasol lui montra ses compétences offensives.
+
+Ray demeura silencieux quelques instants.
+
+— Tes coefficients de dégâts sont extraordinaires.
+
+— Merci, répondit simplement Ténébria.
+
+Yoon contempla Ray, puis Hasol.
+
+— Oh non… Ils sont trois, maintenant !
+
+— Trois quoi ? demanda Hasol.
+
+— Trois passionnés de caractéristiques ! On ne va plus jamais réussir à avoir une conversation normale !
+
+Hasol et Ray éclatèrent de rire.
+
+Ténébria esquissa un léger sourire.
+
+Samia déploya une carte sur la table.
+
+— Revenons au portail.
+
+Elle expliqua l'organisation générale du raid et la nécessité de répartir les six chasseurs entre plusieurs groupes, tout en maintenant leurs formations suffisamment proches pour qu'ils puissent se soutenir.
+
+Hasol se tourna ensuite vers Ténébria.
+
+— Lorsque nous affronterons le boss, j'aimerais que tu utilises Sang astral sur moi.
+
+Ténébria la contempla avec surprise.
+
+— Sur toi ?
+
+— Oui !
+
+— Mais… On m'a toujours appris à privilégier ma propre survie. Je suis censée conserver cette compétence pour moi-même.
+
+Hasol lui adressa un sourire.
+
+— Mais cette fois, tu ne combattras pas seule ! Si tu me permets de maintenir mes PV, je pourrai retenir le boss au corps à corps pendant que tu utiliseras tes compétences à distance.
+
+Ténébria réfléchit quelques instants.
+
+— Et si je me retrouve en difficulté ?
+
+— Nous serons là pour te protéger ! N'est-ce pas, les amis ?
+
+— Bien évidemment ! répondit Yoon avec enthousiasme.
+
+Zio acquiesça.
+
+— Tu pourras compter sur nous.
+
+Ténébria observa successivement ses nouveaux compagnons.
+
+On lui avait toujours enseigné que sa survie devait primer sur celle des autres chasseurs. Jamais personne ne lui avait proposé une stratégie dans laquelle sa propre protection reposait sur une confiance mutuelle.
+
+— Très bien… Dans ce cas, je te fais confiance, Hasol.
+
+— Tu ne le regretteras pas !
+
+Hasol lui adressa un immense sourire.
+
+Ray acquiesça.
+
+— Hasol maintiendra le boss occupé pendant que nous poursuivrons nos attaques à distance.
+
+— Et moi, je m'occuperai de vous maintenir en vie ! ajouta Yoon.
+
+Hasol contempla ses compagnons.
+
+Cette fois, elle disposait de toutes les réponses aux problèmes identifiés durant ses cauchemars.
+
+Elle avait également pris les mêmes précautions pour éloigner ses parents de la capitale.
+
+Il ne leur restait plus qu'à réussir.
+
+### XIV. Une permission exceptionnelle
+
+Le jour du raid, Carmela s'assura personnellement que Ténébria puisse quitter le château sans avoir à se soumettre aux contrôles de sécurité habituels.
+
+La Mage astrale avait troqué sa majestueuse robe noire contre une tenue de combat plus adaptée à ses fonctions, tout aussi sombre et ornée de bordures argentées.
+
+Elle tenait son bâton à la main.
+
+— Mon père n'est vraiment pas au courant ?
+
+— Non, répondit Carmela. Et il n'a pas besoin de l'être.
+
+Ténébria contempla les portes du château.
+
+— Je ne suis jamais sortie sans son autorisation.
+
+Carmela lui adressa un sourire.
+
+— Il faut bien une première fois à tout.
+
+La jeune femme inclina respectueusement la tête.
+
+— Je vous remercie.
+
+— Profite de cette journée, Ténébria. Et surtout, prends soin de toi.
+
+Ténébria acquiesça avant de partir rejoindre les chasseurs mobilisés.
+
+Carmela la regarda s'éloigner.
+
+Elle espérait sincèrement que cette rencontre ne serait pas la dernière.
+
+
+### XV. Deux Astrales sur le champ de bataille
+
+<div class="system-window lit-window" data-window-id="L2-C11-F27" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F27-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F27.svg" alt="Fenêtre du système — SYSTÈME — RAID DE PORTAIL. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — RAID DE PORTAIL</div>
+<h3><strong>Portail orange</strong></h3>
+<p class="lit-window__row"><strong>Niveau des démons :</strong> <span><strong>50</strong></span></p>
+<p class="lit-window__row"><strong>Niveau du boss :</strong> <span><strong>70</strong></span></p>
+<p><strong>Capacité du raid :</strong></p><p><strong>400 points</strong></p>
+  </details>
+</div>
+
+Hasol ajusta son chapeau avant de se tourner vers Ténébria.
+
+— Prête ?
+
+— Oui.
+
+— Tu vas voir ! On forme une excellente équipe !
+
+Ténébria esquissa un sourire.
+
+Le portail commença à vibrer.
+
+Les premiers démons apparurent.
+
+Hasol s'élança immédiatement.
+
+— Siphon runique !
+
+Une violente onde de vent frappa les créatures.
+
+Ray poursuivit avec Déflagration, tandis que Samia décochait ses premières flèches.
+
+Ténébria leva son bâton.
+
+— Pluie astrale !
+
+De nombreux orbes de ténèbres apparurent au-dessus des démons.
+
+La première vague s'abattit sur eux.
+
+Puis une deuxième.
+
+Une troisième.
+
+Hasol interrompit momentanément sa progression.
+
+Il ne restait déjà presque plus de créatures debout dans la zone ciblée.
+
+— Oh là là !
+
+Les deux dernières vagues achevèrent les démons survivants.
+
+Hasol se tourna vers Ténébria.
+
+— Mais c'est complètement fou, la puissance de tes sorts !
+
+— Tu comptes commenter chacune de ses attaques ? demanda Ray avec amusement.
+
+— Peut-être !
+
+Les vagues suivantes furent éliminées avec une facilité encore plus déconcertante que dans son cauchemar.
+
+Les deux Astrales se partageaient les groupes de démons.
+
+Hasol se chargeait des créatures les plus proches, tandis que Ténébria dévastait les formations ennemies à distance.
+
+Ray lui-même avait parfois du mal à terminer ses incantations avant que les deux jeunes femmes aient éliminé leurs cibles.
+
+— Vous pourriez quand même nous en laisser quelques-uns ! lança Yoon.
+
+Hasol éclata de rire.
+
+Ténébria esquissa un sourire avant de lancer un nouvel Orbe astral.
+
+Le projectile atteignit un démon qui tentait de contourner leur formation.
+
+Celui-ci s'effondra.
+
+À plusieurs reprises, Zio eut le réflexe de se précipiter devant sa sœur.
+
+Mais chaque fois qu'il la voyait se déplacer avec aisance et poursuivre ses incantations, il se remémorait les paroles d'Hasol.
+
+Il devait lui faire confiance.
+
+Yoon remarqua rapidement ce changement.
+
+— Eh bien, grand frère ! Tu vois que je peux me débrouiller !
+
+Zio lui adressa un léger sourire.
+
+— Ne te montre pas trop imprudente pour autant.
+
+— Je sais !
+
+Hasol observa la scène avec satisfaction.
+
+Les réserves de Mana du Gardien étaient encore largement suffisantes.
+
+Tout se déroulait comme prévu.
+
+### XVI. Sang astral
+
+Lorsque les derniers démons furent éliminés, Hasol rejoignit ses compagnons.
+
+— C'était encore plus facile que ce que j'avais imaginé !
+
+Ray acquiesça.
+
+— Il faut reconnaître que notre nouvelle camarade possède une puissance offensive assez remarquable.
+
+Ténébria ne répondit pas, mais son léger sourire trahissait sa satisfaction.
+
+La lumière orange du portail changea brusquement d'intensité.
+
+Hasol perdit aussitôt son sourire.
+
+Elle connaissait cette lumière.
+
+— Il arrive…
+
+Le Démon stellaire émergea lentement du portail.
+
+<div class="system-window lit-window" data-window-id="L2-C11-F28" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F28-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F28.svg" alt="Fenêtre du système — SYSTÈME — BOSS DE PORTAIL. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — BOSS DE PORTAIL</div>
+<h3><strong>Démon stellaire</strong></h3>
+<p class="lit-window__row"><strong>Niveau :</strong> <span><strong>70</strong></span></p>
+  </details>
+</div>
+
+Les constellations lumineuses qui parcouraient son armure étaient exactement semblables à celles qu'Hasol avait aperçues dans son cauchemar.
+
+Elle récupéra une rune dans son inventaire.
+
+— Ténébria, je vais avoir besoin de toi !
+
+La Mage astrale leva son bâton.
+
+Durant un bref instant, elle hésita.
+
+Depuis toujours, elle avait utilisé cette compétence pour assurer sa propre survie.
+
+Les paroles d'Hasol lui revinrent à l'esprit.
+
+*Nous serons là pour te protéger !*
+
+Elle dirigea son bâton vers l'Arcaniste.
+
+— Sang astral !
+
+Une énergie sombre enveloppa progressivement le corps d'Hasol.
+
+Une nouvelle notification apparut devant ses yeux.
+
+<div class="system-window lit-window" data-window-id="L2-C11-F29" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F29-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F29.svg" alt="Fenêtre du système — SYSTÈME — EFFET ACTIF. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — EFFET ACTIF</div>
+<h3><strong>Sang astral</strong></h3>
+<p>Source : Ténébria</p>
+<p class="lit-window__row"><strong>Vol de vie effectif :</strong> <span><strong class="temporary-bonus">100 %</strong></span></p>
+  </details>
+</div>
+
+Hasol afficha un immense sourire.
+
+— Merci !
+
+Elle se précipita vers le Démon stellaire.
+
+— Aura runique !
+
+La première activation ne fut pas critique.
+
+Elle recommença.
+
+Une nouvelle rune disparut.
+
+Cette fois, son épée s'illumina d'une manière différente.
+
+*Infiltration runique.*
+
+Hasol frappa le boss.
+
+La créature riposta presque immédiatement.
+
+L'Arcaniste encaissa le coup avant de reprendre son offensive.
+
+Elle consulta ses PV.
+
+Chaque attaque réussie lui permettait de récupérer une quantité de vie bien supérieure à celle dont elle avait l'habitude.
+
+— C'est incroyable !
+
+Elle frappa de nouveau.
+
+Les PV qu'elle venait de perdre furent restaurés.
+
+Pour la première fois, elle pouvait maintenir une offensive soutenue face au Démon stellaire sans voir ses réserves de vie diminuer inexorablement.
+
+Elle n'était pas devenue invulnérable pour autant.
+
+Elle devait toujours éviter les attaques les plus dangereuses et continuer à infliger des dégâts pour bénéficier de cet effet.
+
+Mais cette fois, elle disposait des moyens nécessaires pour prolonger l'affrontement.
+
+Ténébria observa Hasol combattre.
+
+Elle n'avait jamais vu une chasseuse de soutien manier une épée avec une telle aisance.
+
+L'Arcaniste exploitait sa Vitesse pour multiplier les attaques, se déplaçant constamment autour du boss.
+
+Lorsque le Démon stellaire tenta de se retourner vers les autres chasseurs, Hasol reprit immédiatement son offensive.
+
+Ténébria put terminer son incantation.
+
+— Rayon astral !
+
+Un puissant rayon de ténèbres atteignit la créature.
+
+Hasol remarqua les dégâts successifs qui s'affichaient.
+
+— Magnifique !
+
+Elle poursuivit ses attaques.
+
+Les deux jeunes femmes exploitaient simultanément leurs ensembles Déchirure, réduisant progressivement les PV maximaux de leur adversaire.
+
+Ray contempla brièvement le résultat de leur association.
+
+— Elles sont terrifiantes…
+
+Samia acquiesça.
+
+— Et particulièrement complémentaires.
+
+### XVII. Une formation qui ne cède plus
+
+Le Démon stellaire multiplia les attaques.
+
+— Rempart de lumière !
+
+Zio protégea les chasseurs menacés avant de reprendre sa position.
+
+Yoon déploya Chant runique.
+
+Les soins successifs restaurèrent les PV des membres blessés de sa formation.
+
+Ray poursuivait ses incantations, tandis que Samia surveillait les mouvements du boss.
+
+Hasol, quant à elle, ne cessait de l'attaquer.
+
+Lorsque l'effet de Sang astral disparaissait, elle redoublait de vigilance en attendant que Ténébria puisse renouveler sa compétence.
+
+Les deux Astrales apprirent rapidement à adapter leurs déplacements l'une à l'autre.
+
+Hasol attirait l'attention du boss lorsqu'elle voyait Ténébria préparer Rayon astral.
+
+Ténébria utilisait ses attaques de zone pour dégager les formations menacées.
+
+Chaque fois qu'Hasol bénéficiait de Sang astral, elle pouvait reprendre une offensive plus soutenue.
+
+Une lumière apparut au-dessus de Ténébria.
+
+La Mage astrale interrompit son incantation.
+
+Avant même qu'elle ait pu réagir, Zio s'interposa.
+
+— Rempart de lumière !
+
+Ténébria recula de quelques pas.
+
+— Tu vas bien ? lui demanda le Gardien.
+
+— Oui…
+
+— Reprends ton incantation. Je m'occupe de te protéger.
+
+Ténébria contempla brièvement Zio avant d'acquiescer.
+
+— Merci.
+
+Elle leva de nouveau son bâton.
+
+Pour une fois, elle n'avait pas besoin de conserver Sang astral pour elle-même.
+
+Une nouvelle lumière apparut au-dessus de Yoon.
+
+Zio leva instinctivement son bouclier.
+
+— Grand frère ! Je m'en occupe !
+
+Yoon quitta immédiatement la zone menacée.
+
+L'attaque s'abattit derrière elle.
+
+Elle reprit aussitôt son incantation.
+
+Zio abaissa lentement son bouclier.
+
+Il consulta ses réserves de Mana.
+
+Il pouvait encore utiliser plusieurs compétences de protection.
+
+— Bien joué, Yoon.
+
+La Sage lui adressa un immense sourire.
+
+— Tu vois !
+
+Le Démon stellaire commençait à montrer des signes de faiblesse.
+
+Les lumières qui parcouraient son armure perdaient progressivement de leur intensité.
+
+Hasol consulta sa fiche.
+
+Les PV maximaux de la créature avaient considérablement diminué sous l'effet de leurs ensembles Déchirure.
+
+— Ténébria ! On y est presque !
+
+— Je vois ça.
+
+La Mage astrale leva son bâton.
+
+— Orbe astral !
+
+L'attaque atteignit le boss.
+
+Hasol profita de cet instant pour renouveler Aura runique.
+
+Les deux jeunes femmes poursuivirent leur offensive.
+
+Cette fois, le Démon stellaire reculait.
+
+### XVIII. Enfin !
+
+Le boss leva lentement les bras.
+
+Les fragments lumineux qui gravitaient autour de lui commencèrent à se rassembler.
+
+Hasol reconnut immédiatement cette attaque.
+
+— Attention ! Il prépare une attaque particulièrement puissante !
+
+Zio ordonna aux formations proches de se mettre à l'abri.
+
+Ray termina précipitamment son incantation.
+
+— Déflagration !
+
+Le sort atteignit le Démon stellaire, mais la sphère lumineuse continua de grandir.
+
+Hasol se tourna vers Ténébria.
+
+— J'ai besoin de Sang astral !
+
+— Sang astral !
+
+Cette fois, Ténébria n'avait pas hésité.
+
+L'énergie sombre enveloppa de nouveau l'Arcaniste.
+
+Elle s'élança.
+
+Zio leva son bouclier pour protéger les autres chasseurs des premières explosions.
+
+— Rempart de lumière !
+
+Hasol atteignit le boss.
+
+— Siphon runique !
+
+L'onde de vent frappa la créature.
+
+Elle récupéra suffisamment de Mana pour renouveler son Aura.
+
+Ténébria acheva son incantation.
+
+— Rayon astral !
+
+Le rayon de ténèbres frappa le Démon stellaire tandis qu'Hasol multipliait ses attaques.
+
+Samia décocha ses flèches.
+
+Ray poursuivit son offensive.
+
+Les dernières lumières de l'armure du boss vacillèrent.
+
+La sphère lumineuse se désagrégea brusquement.
+
+La créature s'immobilisa.
+
+Puis elle s'effondra.
+
+Un silence s'abattit sur le champ de bataille.
+
+<div class="system-window lit-window" data-window-id="L2-C11-F30" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F30-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F30.svg" alt="Fenêtre du système — SYSTÈME — RAID DE PORTAIL. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — RAID DE PORTAIL</div>
+<h3><strong>Boss éliminé</strong></h3>
+<p>Démon stellaire</p>
+<p><strong>Vaincu</strong></p>
+<p>Portail orange</p>
+<p>Fermé</p>
+  </details>
+</div>
+
+Hasol contempla la notification.
+
+Elle resta immobile quelques instants, comme si elle avait besoin de s'assurer qu'elle ne rêvait pas.
+
+— On a réussi…
+
+Elle se tourna vers ses compagnons.
+
+— ON A RÉUSSI !
+
+Yoon poussa un cri de joie.
+
+Ray laissa échapper un profond soupir de soulagement.
+
+Zio abaissa son bouclier.
+
+Samia contempla le portail qui disparaissait progressivement.
+
+Hasol se précipita vers Ténébria et se jeta dans ses bras.
+
+— Merci ! Merci beaucoup !
+
+Ténébria demeura immobile, surprise par cet élan d'affection.
+
+Puis elle posa délicatement une main dans le dos d'Hasol.
+
+— Je n'ai fait que t'apporter mon soutien.
+
+— Sans toi, nous n'aurions jamais réussi !
+
+Ténébria baissa légèrement les yeux.
+
+— Sans toi, je n'aurais pas pu utiliser mes compétences aussi librement.
+
+Hasol se détacha d'elle.
+
+— Alors, on est quittes !
+
+Les deux jeunes femmes échangèrent un sourire.
+
+Ténébria consulta brièvement sa fiche.
+
+Elle avait consacré Sang astral à une autre personne durant la majeure partie de l'affrontement.
+
+Pourtant, elle n'avait jamais combattu un adversaire aussi puissant dans des conditions aussi favorables.
+
+Elle contempla ses nouveaux compagnons.
+
+Peut-être que ce qu'on lui avait enseigné depuis son enfance n'était pas nécessairement la meilleure manière de combattre.
+
+Yoon rejoignit son frère.
+
+— Tu vois, Zio ? Je vais très bien !
+
+— J'en suis heureux.
+
+Hasol observa le Gardien.
+
+Il était toujours debout.
+
+Il n'avait pas eu besoin d'utiliser Dernier Rempart.
+
+Tous ses compagnons étaient en vie.
+
+Elle repensa à la promesse qu'elle avait faite à son père dans son cauchemar.
+
+Cette fois, elle pourrait la tenir.
+
+### XIX. À notre prochain raid !
+
+Lorsque les chasseurs eurent terminé les dernières opérations, Hasol invita Ténébria à venir célébrer leur victoire.
+
+— On pourrait tous aller manger ensemble !
+
+— Je suis désolée, répondit Ténébria. Il faut que je rentre.
+
+Hasol perdit légèrement son sourire.
+
+— Déjà ?
+
+— Oui. Il serait préférable que mon père ne remarque pas mon absence.
+
+— Oh… Je comprends.
+
+Ténébria récupéra son bâton.
+
+— Je te remercie de m'avoir invitée.
+
+— Mais c'est à moi de te remercier !
+
+Hasol lui saisit les mains.
+
+— Il faut absolument qu'on recommence ! Tu imagines tout ce qu'on pourrait accomplir ensemble ?
+
+Ténébria contempla la jeune femme.
+
+Elle avait passé la journée auprès de chasseurs qui lui avaient adressé la parole avec naturel, qui avaient plaisanté avec elle et qui avaient sincèrement apprécié sa présence.
+
+Personne ne lui avait imposé de combattre.
+
+Pour une fois, elle avait pu choisir.
+
+— J'aimerais beaucoup, répondit-elle.
+
+Hasol lui adressa un immense sourire.
+
+— Alors, à notre prochain raid !
+
+— À notre prochain raid, Hasol.
+
+Ténébria salua les autres chasseurs avant de prendre congé.
+
+Hasol la regarda s'éloigner.
+
+Elle éprouvait une étrange envie de la retenir.
+
+Pourtant, elles ne se connaissaient que depuis peu.
+
+Elle secoua légèrement la tête avant de rejoindre ses compagnons.
+
+Elles auraient certainement d'autres occasions de se revoir.
+
+### XX. Une seconde épreuve
+
+Quelques jours plus tard, un officier se présenta devant l'empereur.
+
+— Votre Majesté, le portail orange a été fermé.
+
+L'empereur releva les yeux.
+
+— L'Arcaniste runique a participé au raid ?
+
+— Oui, Votre Majesté.
+
+— Je vois… Elle a donc réussi.
+
+Il demeura pensif quelques instants avant de reprendre.
+
+— Informez Ténébria qu'elle devra participer au prochain raid de cette catégorie.
+
+— Avec son groupe habituel, Votre Majesté ?
+
+— Naturellement. Mais retirez de son groupe ses Gardiens habituels.
+
+— Vous souhaitez également écarter Zio Notos ?
+
+— Oui. Je souhaite évaluer ses véritables capacités, sans qu'elle bénéficie constamment de leur protection.
+
+— Bien, Votre Majesté.
+
+L'empereur reporta son attention sur les documents disposés devant lui.
+
+— Voyons maintenant de quoi elle est capable.
+
+L'officier s'inclina avant de quitter la pièce.
+
+L'empereur ignorait totalement que les deux Astrales venaient de combattre ensemble.
+
+### XXI. Le Démon spectral
+
+Lorsque Ténébria apprit qu'elle devait participer à un raid contre un nouveau portail orange, elle demanda immédiatement à connaître la composition de son groupe.
+
+Elle examina les informations qui lui furent transmises.
+
+— Où sont mes Gardiens ?
+
+— Votre père a demandé qu'ils ne participent pas à cette intervention.
+
+Ténébria releva lentement les yeux.
+
+— Tous ?
+
+— Oui.
+
+— Même Zio ?
+
+— Ce sont les ordres que nous avons reçus.
+
+Ténébria contempla de nouveau la liste des chasseurs.
+
+Elle avait longtemps souhaité pouvoir combattre sans la surveillance constante de Zio.
+
+Pourtant, elle savait parfaitement à quel point sa présence pouvait être importante lors d'un affrontement difficile.
+
+Pourquoi son père avait-il décidé de l'écarter précisément pour ce raid ?
+
+— Pour quelle raison mon père a-t-il pris cette décision ?
+
+— Je ne saurais vous répondre.
+
+Ténébria referma son interface.
+
+— Très bien.
+
+<div class="system-window lit-window" data-window-id="L2-C11-F31" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F31-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F31.svg" alt="Fenêtre du système — SYSTÈME — RAID DE PORTAIL. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — RAID DE PORTAIL</div>
+<h3><strong>Portail orange</strong></h3>
+<p class="lit-window__row"><strong>Niveau des démons :</strong> <span><strong>50</strong></span></p>
+<p class="lit-window__row"><strong>Niveau du boss :</strong> <span><strong>70</strong></span></p>
+<p><strong>Capacité du raid :</strong></p><p><strong>400 points</strong></p>
+  </details>
+</div>
+
+Les premières vagues de démons furent éliminées sans difficulté majeure.
+
+Grâce à sa Puissance arcanique et à ses compétences de zone, Ténébria parvenait à éliminer un nombre considérable de créatures.
+
+Elle repensa brièvement au raid auquel elle avait participé aux côtés d'Hasol.
+
+Les encouragements de l'Arcaniste lui manquaient presque.
+
+Elle esquissa un léger sourire.
+
+*À notre prochain raid, Hasol.*
+
+Cependant, lorsqu'apparut le boss, la situation changea radicalement.
+
+<div class="system-window lit-window" data-window-id="L2-C11-F32" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F32-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F32.svg" alt="Fenêtre du système — SYSTÈME — BOSS DE PORTAIL. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — BOSS DE PORTAIL</div>
+<h3><strong>Démon spectral</strong></h3>
+<p class="lit-window__row"><strong>Niveau :</strong> <span><strong>70</strong></span></p>
+  </details>
+</div>
+
+Le Démon spectral possédait une silhouette élancée, enveloppée d'une étrange brume sombre.
+
+Ténébria prépara immédiatement l'une de ses compétences.
+
+— Orbe astral !
+
+Le projectile atteignit le boss.
+
+La créature tourna lentement la tête dans sa direction.
+
+Puis elle disparut.
+
+Ténébria écarquilla les yeux.
+
+Le démon venait de réapparaître à proximité immédiate de sa position.
+
+Elle esquiva précipitamment son attaque.
+
+Les défenseurs tentèrent de rejoindre la Mage astrale.
+
+Mais lorsque ceux-ci parvinrent enfin à atteindre le boss, il disparut de nouveau.
+
+Ténébria comprit rapidement la nature de ses compétences.
+
+<div class="system-window lit-window" data-window-id="L2-C11-F33" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F33-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F33.svg" alt="Fenêtre du système — SYSTÈME — COMPÉTENCES DU BOSS. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — COMPÉTENCES DU BOSS</div>
+<p><strong>Transposition spectrale</strong></p>
+<p>Permet au Démon spectral de se téléporter instantanément à proximité d'un adversaire.</p>
+<p><strong>Traque spectrale</strong></p>
+<p>Le Démon spectral privilégie les adversaires qui lui infligent le plus de dégâts.</p>
+  </details>
+</div>
+
+Sa propre puissance offensive faisait d'elle une cible privilégiée.
+
+Chaque fois qu'elle parvenait à infliger d'importants dégâts au boss, celui-ci abandonnait les défenseurs pour revenir directement vers elle.
+
+Ténébria activa Sang astral sur elle-même.
+
+Elle devait continuer à infliger des dégâts afin de restaurer les PV perdus.
+
+— Rayon astral !
+
+À peine avait-elle commencé à canaliser sa compétence que le démon disparut.
+
+Elle fut contrainte d'interrompre son sort.
+
+Le combat se prolongea.
+
+Les chasseurs éprouvaient de plus en plus de difficultés à maintenir leurs formations.
+
+Ténébria ne pouvait plus exploiter pleinement ses compétences les plus puissantes.
+
+Elle devait constamment interrompre ses incantations pour éviter les attaques du Démon spectral.
+
+Ses Gardiens habituels auraient certainement trouvé un moyen de lui permettre de poursuivre son offensive.
+
+Zio connaissait parfaitement sa manière de combattre.
+
+Mais il n'était pas là.
+
+Aucun d'entre eux n'était là.
+
+*Pourquoi, père ?*
+
+Ténébria tenta une nouvelle incantation.
+
+Elle dut l'interrompre presque aussitôt.
+
+Ses réserves de PV diminuaient dangereusement.
+
+Pour la première fois depuis le début du raid, elle réalisa qu'elle risquait de ne pas survivre à cet affrontement.
+
+Et que son père avait volontairement choisi de la priver de ses protecteurs.
+
+### XXII. La pièce obscure
+
+— Repli général ! ordonna le responsable du raid.
+
+Les chasseurs encore debout commencèrent à battre en retraite.
+
+— Ténébria ! Il faut partir !
+
+La Mage astrale demeura immobile.
+
+*Pour retourner où ?*
+
+Elle baissa les yeux et se frotta instinctivement les poignets.
+
+À la seule idée de retrouver cette pièce plongée dans l'obscurité, elle croyait déjà ressentir la douleur des chaînes autour de ses poignets et de ses chevilles.
+
+Elle connaissait trop bien le sort qui lui serait réservé après cet échec.
+
+— Non… Il est hors de question que je retourne dans cette pièce…
+
+Ses mains se mirent à trembler.
+
+— Ténébria ! C'est un ordre !
+
+Elle repensa à Hasol, à leur rencontre et aux quelques instants de liberté qu'elle avait connus à ses côtés.
+
+*Alors, à notre prochain raid !*
+
+Elle baissa les yeux.
+
+— Même mon propre père souhaite ma mort…
+
+Les larmes lui montèrent aux yeux.
+
+— Je ne veux plus retourner là-bas…
+
+Un chasseur lui tendit la main.
+
+— Viens ! Nous pouvons encore nous replier !
+
+Mais Ténébria, accablée par la peur de ce qui l'attendait au château, refusa de suivre les autres chasseurs.
+
+Elle ne revint jamais du raid.
+
+### XXIII. Une terrible nouvelle
+
+Hasol était occupée à améliorer quelques runes lorsqu'on frappa à la porte de son atelier.
+
+— Entrez !
+
+Samia entra, accompagnée de Zio.
+
+Hasol leur adressa un sourire.
+
+— Oh ! Vous tombez bien ! J'allais justement vous proposer…
+
+Elle s'interrompit en découvrant leurs visages.
+
+— Qu'est-ce qui se passe ?
+
+Samia se rapprocha de son amie.
+
+— Hasol… Un raid contre un portail orange a échoué.
+
+Hasol posa immédiatement la rune qu'elle tenait entre ses mains.
+
+— Il y a beaucoup de victimes ?
+
+Samia hésita.
+
+Zio finit par prendre la parole.
+
+— Ténébria faisait partie des chasseurs mobilisés.
+
+Hasol sentit son cœur accélérer.
+
+— Elle est blessée ?
+
+Le Gardien baissa légèrement les yeux.
+
+— Hasol…
+
+— Elle est où ? À l'infirmerie ?
+
+Zio demeura silencieux quelques instants.
+
+— Elle n'a pas survécu.
+
+Hasol le contempla sans réagir.
+
+— Quoi ?
+
+— Je suis désolé.
+
+— Mais… Ce n'est pas possible…
+
+Elle secoua la tête.
+
+— Tu étais avec elle ? Pourquoi tu ne l'as pas protégée ?
+
+Zio serra les poings.
+
+— L'empereur avait ordonné que ses Gardiens habituels soient écartés du raid. Je n'avais pas le droit de l'accompagner.
+
+— Il a fait quoi ?!
+
+— Hasol…
+
+— Mais c'est une mage ! Elle a besoin de Gardiens pour combattre !
+
+Sa voix commençait à trembler.
+
+— Il le savait forcément !
+
+Samia posa délicatement une main sur son épaule.
+
+— Les chasseurs ont reçu un ordre de repli. D'après les témoignages, Ténébria a refusé de les suivre.
+
+Hasol contempla successivement ses deux compagnons.
+
+— Mais pourquoi ?
+
+Personne ne put lui répondre.
+
+Zio contempla Hasol quelques instants avant de reprendre la parole.
+
+— Prépare-toi. Il nous reste deux heures tout au plus avant de partir.
+
+Hasol releva les yeux.
+
+— Partir ? Pour aller où ?
+
+— L'empereur nous a confié la mission de fermer ce portail. Il ne nous reste que dix heures avant la fin du délai imparti.
+
+Hasol écarquilla les yeux.
+
+— Tu veux dire que nous allons affronter le démon qui a tué Ténébria ?
+
+Zio acquiesça.
+
+— Oui.
+
+Hasol baissa les yeux et serra les poings.
+
+— Très bien… Je serai prête.
+
+### XXIV. Dix heures
+
+Hasol rejoignit ses compagnons en tenue de combat.
+
+Yoon s'approcha immédiatement d'elle.
+
+— Hasol… Je suis vraiment désolée pour Ténébria.
+
+— Merci, Yoon.
+
+Ray l'observa quelques instants, mais ne trouva pas les mots pour la réconforter.
+
+Samia déploya les informations recueillies auprès des survivants du précédent raid.
+
+— Le boss possède une compétence de téléportation. Il semblerait également qu'il privilégie les chasseurs qui lui infligent le plus de dégâts.
+
+Ray fronça les sourcils.
+
+— Un adversaire particulièrement dangereux pour les mages…
+
+Hasol baissa les yeux.
+
+Elle comprenait désormais pourquoi Ténébria avait rencontré autant de difficultés.
+
+— Elle ne pouvait pas terminer ses incantations…
+
+— C'est effectivement ce que rapportent les survivants, confirma Samia.
+
+Hasol demeura silencieuse.
+
+Elle se remémora la puissance du Rayon astral.
+
+Cinq secondes durant lesquelles Ténébria devait rester immobile.
+
+Face à un adversaire capable de se téléporter auprès d'elle, il lui était pratiquement impossible d'exploiter cette compétence sans une protection efficace.
+
+— Il aurait suffi que Zio soit là…
+
+Le Gardien détourna légèrement le regard.
+
+Samia reprit :
+
+— Hasol, je pense que tes capacités au corps à corps seront particulièrement adaptées à cet adversaire.
+
+L'Arcaniste acquiesça.
+
+— Je vais essayer de maintenir son attention sur moi. S'il se téléporte auprès de l'un de vous, prévenez-moi immédiatement.
+
+— Très bien, répondit Ray.
+
+Zio consulta les autres chasseurs mobilisés.
+
+— Nous devons partir.
+
+Hasol récupéra son épée.
+
+Elle n'avait aucune envie de combattre.
+
+Mais elle ne pouvait pas laisser ce portail ouvert.
+
+### XXV. Un adversaire bien différent
+
+Lorsque Hasol aperçut le Démon spectral, elle fut surprise par sa silhouette.
+
+Il n'avait rien de comparable avec l'imposante armure du Démon stellaire.
+
+Pourtant, leurs niveaux étaient identiques.
+
+<div class="system-window lit-window" data-window-id="L2-C11-F34" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F34-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F34.svg" alt="Fenêtre du système — SYSTÈME — BOSS DE PORTAIL. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — BOSS DE PORTAIL</div>
+<h3><strong>Démon spectral</strong></h3>
+<p class="lit-window__row"><strong>Niveau :</strong> <span><strong>70</strong></span></p>
+  </details>
+</div>
+
+Hasol récupéra plusieurs runes dans son inventaire.
+
+— Aura runique !
+
+Elle renouvela sa compétence jusqu'à obtenir Infiltration runique.
+
+Puis elle s'élança.
+
+Le Démon spectral se tourna dans sa direction.
+
+Hasol lui asséna plusieurs coups d'épée avant de se préparer à sa riposte.
+
+La créature disparut.
+
+— Hasol ! Derrière toi ! cria Samia.
+
+L'Arcaniste pivota immédiatement.
+
+Elle parvint à dévier l'attaque du démon avant de contre-attaquer.
+
+La créature disparut de nouveau.
+
+Cette fois, Hasol se préparait déjà à reprendre son offensive.
+
+Le démon réapparut sur son flanc.
+
+Elle esquiva son attaque et lui asséna un nouveau coup d'épée.
+
+Hasol commença rapidement à comprendre la différence entre cet adversaire et le Démon stellaire.
+
+Ce dernier pouvait frapper un grand nombre de chasseurs simultanément et lui infliger d'importants dégâts malgré ses capacités de régénération.
+
+Le Démon spectral, quant à lui, cherchait essentiellement à surprendre ses adversaires et à supprimer la distance qui les séparait.
+
+Mais cette distance, Hasol cherchait justement à la réduire.
+
+Elle n'avait pas besoin de s'éloigner du démon pour combattre.
+
+Ray poursuivit ses incantations.
+
+— Déflagration !
+
+Le sort atteignit la créature.
+
+Celle-ci disparut brusquement avant de réapparaître auprès du mage.
+
+— Rempart de lumière !
+
+Zio s'interposa.
+
+Hasol rejoignit rapidement ses compagnons.
+
+— Siphon runique !
+
+Elle reprit son offensive au corps à corps.
+
+Ses attaques successives attirèrent de nouveau l'attention du Démon spectral.
+
+Ray profita de cet instant pour s'éloigner.
+
+— Merci !
+
+Hasol ne répondit pas.
+
+Elle poursuivit méthodiquement son offensive.
+
+À mesure que le combat avançait, l'Arcaniste constata que ses deux ensembles Vol de vie suffisaient à compenser une grande partie des dégâts qu'elle subissait.
+
+Elle n'avait pas besoin de Sang astral.
+
+Le démon lui offrait régulièrement l'occasion de contre-attaquer, et les coups qu'elle parvenait à esquiver ou à dévier limitaient considérablement ses pertes de PV.
+
+Yoon poursuivait ses soins.
+
+Zio protégeait les chasseurs les plus vulnérables lorsque le démon changeait de cible.
+
+Samia signalait ses déplacements.
+
+Ray exploitait chaque occasion pour poursuivre ses incantations.
+
+La formation tenait.
+
+Les PV maximaux du Démon spectral diminuaient progressivement sous l'effet de Déchirure.
+
+Hasol ne rencontrait aucune des difficultés majeures qu'elle avait connues face au Démon stellaire.
+
+Et cette constatation ne faisait qu'accentuer sa tristesse.
+
+*Ténébria…*
+
+Elle repensa à la jeune femme.
+
+*Si seulement j'avais été là…*
+
+### XXVI. Une victoire amère
+
+Le Démon spectral disparut une nouvelle fois.
+
+Hasol se prépara à sa réapparition.
+
+La créature surgit à proximité immédiate de l'Arcaniste.
+
+Hasol esquiva son attaque avant de riposter.
+
+Le démon recula.
+
+— Ray !
+
+— Déflagration !
+
+Le sort atteignit la créature.
+
+Samia décocha plusieurs flèches.
+
+Hasol poursuivit ses attaques jusqu'à ce que le Démon spectral s'effondre.
+
+<div class="system-window lit-window" data-window-id="L2-C11-F35" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C11-F35-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C11-F35.svg" alt="Fenêtre du système — SYSTÈME — RAID DE PORTAIL. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — RAID DE PORTAIL</div>
+<h3><strong>Boss éliminé</strong></h3>
+<p>Démon spectral</p>
+<p><strong>Vaincu</strong></p>
+<p>Portail orange</p>
+<p>Fermé</p>
+  </details>
+</div>
+
+Les chasseurs poussèrent des cris de joie.
+
+Hasol, quant à elle, demeura silencieuse.
+
+Yoon s'approcha de son amie.
+
+— Tu vas bien ?
+
+— Oui…
+
+Hasol contempla le portail qui disparaissait progressivement.
+
+— Je l'ai trouvé beaucoup plus facile que le Démon stellaire.
+
+Ray rejoignit les deux jeunes femmes.
+
+— Il était surtout bien plus adapté à ta manière de combattre.
+
+— Pourtant, ils étaient tous les deux de niveau soixante-dix…
+
+— Le niveau d'un adversaire ne suffit pas à déterminer les difficultés qu'un chasseur rencontrera face à lui.
+
+Hasol baissa les yeux.
+
+— Ténébria était beaucoup plus puissante que moi à distance. Mais face à celui-ci, elle ne pouvait même pas utiliser correctement ses compétences…
+
+Samia acquiesça.
+
+— Les circonstances de son affrontement lui étaient particulièrement défavorables.
+
+Hasol resserra sa main autour de la poignée de son épée.
+
+— Et moi, face au Démon stellaire, sans son aide…
+
+Elle ne termina pas sa phrase.
+
+Zio demeura silencieux.
+
+Hasol rangea son épée dans son inventaire.
+
+Elle avait remporté son deuxième raid contre un portail orange.
+
+Pourtant, elle n'éprouvait aucune satisfaction.
+
+### XXVII. Quelle terrible injustice…
+
+De retour chez elle, Hasol retrouva sa mère.
+
+— Maman… Nous avons réussi à fermer le portail orange.
+
+— Tu n'es pas blessée, au moins ?
+
+— Non, je vais bien.
+
+Hasol s'installa auprès d'elle.
+
+— C'est étrange… J'ai trouvé ce boss bien plus facile à affronter que le Démon stellaire. Pourtant, ils étaient tous les deux de niveau soixante-dix.
+
+— Leurs compétences étaient différentes ?
+
+— Complètement ! Celui-ci pouvait se téléporter directement auprès de ses adversaires. C'était particulièrement dangereux pour les mages, mais pour moi, ce n'était pas vraiment un problème. Je combats déjà au corps à corps.
+
+Hasol baissa les yeux.
+
+— Malheureusement, une chasseuse que j'ai rencontrée récemment est morte en l'affrontant…
+
+— Tu la connaissais bien ?
+
+— Pas vraiment… Elle s'appelait Ténébria.
+
+Iseria se figea.
+
+— Ténébria… ?
+
+— Oui… Tu sais, maman, elle me ressemblait énormément ! On aurait vraiment dit des jumelles ! Elle possédait même une classe astrale, comme moi.
+
+Hasol lui raconta leur rencontre, leur complémentarité et la réussite de leur premier raid.
+
+— Elle avait vingt-deux cercles de mana, mais elle possédait quand même plus de Puissance arcanique que moi !
+
+Un léger sourire apparut sur son visage.
+
+— Et ses runes… Tu aurais dû voir ses runes, maman ! Toutes à six étoiles et toutes à +15 !
+
+Iseria l'écoutait silencieusement.
+
+— Elle avait une compétence qui me permettait de récupérer autant de PV que de dégâts infligés. Sans elle, je ne suis pas certaine que nous aurions réussi à vaincre le Démon stellaire.
+
+Hasol perdit progressivement son sourire.
+
+— Elle était vraiment gentille… On avait prévu de combattre ensemble de nouveau.
+
+Elle poursuivit en expliquant les circonstances du second raid.
+
+— L'empereur lui avait retiré tous ses Gardiens habituels. Même Zio n'avait pas le droit de l'accompagner…
+
+Lorsqu'elle releva les yeux, elle constata que des larmes coulaient le long des joues de sa mère.
+
+— Maman ?!
+
+Iseria tenta d'essuyer ses larmes.
+
+— Pourquoi ça t'affecte autant ?
+
+— C'est… C'est la situation qui me chagrine, ma chérie…
+
+Sa voix était tremblante.
+
+— Il aurait suffi que Ténébria affronte le premier boss et toi le second… Vous auriez peut-être toutes les deux remporté votre raid…
+
+Iseria baissa la tête.
+
+— Quelle terrible injustice…
+
+Hasol contempla sa mère, dont les mains tremblaient.
+
+Ces paroles lui firent prendre conscience de l'absurdité de la situation.
+
+Elle se rapprocha d'Iseria et la prit dans ses bras.
+
+— Tu as raison, maman…
+
+À son tour, elle éclata en sanglots.
+
+— Elle ne méritait pas de mourir…
+
+Iseria resserra son étreinte autour de sa fille.
+
+Toutes deux pleurèrent longuement, sans qu'Hasol puisse comprendre à quel point elles partageaient le même chagrin.
+
+— On s'était promis de combattre ensemble de nouveau…
+
+Hasol enfouit son visage contre sa mère.
+
+Elle ne comprenait pas pourquoi la disparition d'une personne qu'elle connaissait depuis si peu de temps pouvait lui procurer une douleur aussi profonde.
+
+— J'aurais tellement aimé la connaître davantage…
+
+Iseria ferma les yeux et resserra son étreinte.
+
+Un son grave retentit.
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+Hasol continua de pleurer dans les bras de sa mère.
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+— Ténébria…
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+**DONG.**
+
+Puis le son changea.
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+**DING.**
+
+---
+
+<span id="chapitre-12"></span>
+
+## Chapitre 12 — Trente-huit lettres
+
+### I. Les souvenirs enfouis
+
+Hasol se trouvait au milieu d'un immense désert.
+
+Une violente tempête de sable balayait les lieux. Malgré ses efforts, elle parvenait à peine à distinguer les silhouettes qui se tenaient devant elle.
+
+Soudain, un hurlement de désespoir retentit au milieu du grondement du vent.
+
+— NON ! NE ME L'ENLEVEZ PAS !
+
+Hasol reconnut immédiatement cette voix.
+
+— Papa ?!
+
+Elle aperçut son père à genoux dans le sable.
+
+Plusieurs individus se tenaient à proximité. Durant une brève accalmie, Hasol parvint à reconnaître l'emblème du Griffon d'Argent sur leurs tenues.
+
+Deux d'entre eux se baissèrent.
+
+Hasol tenta de comprendre ce qu'ils faisaient, mais une nouvelle rafale souleva un épais nuage de sable, lui masquant complètement la scène.
+
+— JE VOUS EN SUPPLIE ! NE ME L'ENLEVEZ PAS !
+
+La voix d'Armin se brisa.
+
+— Papa !
+
+Hasol tenta de le rejoindre, mais la silhouette de son père disparut progressivement au milieu de la tempête.
+
+Le vent s'apaisa, laissant place à un décor beaucoup plus familier.
+
+Hasol reconnut immédiatement l'intérieur de la demeure familiale.
+
+Elle aperçut sa mère et remarqua aussitôt qu'elle paraissait bien plus jeune.
+
+— Maman ? Mais… De quand date ce souvenir ?
+
+Intriguée, Hasol se mit à la suivre.
+
+Iseria emprunta un passage qu'Hasol n'avait encore jamais remarqué, la conduisant vers une partie de la demeure dont elle ignorait jusqu'à l'existence.
+
+— Je ne savais même pas que cette partie de la maison existait…
+
+Iseria s'immobilisa devant une porte, sortit une clé et la déverrouilla avant de pénétrer dans la pièce.
+
+Hasol s'apprêtait à la suivre lorsque le décor changea brusquement.
+
+Elle se retrouva dans son atelier, face à Samia et Zio.
+
+— Ténébria faisait partie des chasseurs mobilisés.
+
+— Elle est blessée ?
+
+— Elle n'a pas survécu.
+
+Hasol sentit les larmes lui monter aux yeux.
+
+Elle revécut la scène, impuissante.
+
+— Tu étais avec elle ? Pourquoi tu ne l'as pas protégée ?
+
+Zio serra les poings.
+
+— L'empereur avait ordonné que ses Gardiens habituels soient écartés du raid. Je n'avais pas le droit de l'accompagner.
+
+Ces paroles résonnèrent plusieurs fois dans son esprit.
+
+*L'empereur avait ordonné que ses Gardiens habituels soient écartés du raid.*
+
+— Non… Pas cette fois…
+
+Hasol serra les poings.
+
+— Je ne le laisserai pas faire !
+
+Puis la voix de Samia lui parvint.
+
+— Les chasseurs ont reçu un ordre de repli. D'après les témoignages, Ténébria a refusé de les suivre.
+
+— Mais pourquoi, Ténébria ? Pourquoi n'es-tu pas partie ?
+
+Des larmes coulèrent le long de ses joues.
+
+Le décor commença à s'effacer.
+
+Hasol ouvrit brusquement les yeux.
+
+— Ténébria !
+
+Elle se redressa dans son lit, le cœur battant.
+
+Les images de son cauchemar demeuraient particulièrement présentes dans son esprit.
+
+Elle repensa à la jeune femme qui lui ressemblait tant, à leur rencontre et à la formidable complémentarité de leurs compétences.
+
+Puis elle se remémora la douleur qu'elle avait éprouvée en apprenant sa mort.
+
+Une douleur qu'elle ne parvenait toujours pas à expliquer.
+
+— Cette fois, je ne te laisserai pas mourir…
+
+Hasol récupéra son carnet et entreprit de consigner les différents événements de son cauchemar.
+
+Elle inscrivit notamment le nom du Griffon d'Argent.
+
+Son père éprouvait depuis toujours une profonde aversion envers cette guilde, sans jamais être capable de lui en expliquer la raison.
+
+Elle repensa à ses hurlements au milieu de la tempête.
+
+Que lui avait-on enlevé ?
+
+Enfin, elle dessina approximativement le trajet emprunté par sa mère dans la demeure familiale.
+
+Elle comptait bien vérifier si cette partie de la maison existait réellement.
+
+### II. Une aile interdite
+
+Après avoir consigné les différents éléments de ses cauchemars, Hasol entreprit de reproduire le trajet emprunté par sa mère.
+
+Elle traversa plusieurs couloirs de la demeure avant de reconnaître le passage qu'Iseria avait emprunté.
+
+Alors qu'elle s'apprêtait à s'y engager, une domestique l'interpella.
+
+— Mais enfin, mademoiselle ! Que faites-vous ici ?!
+
+Hasol se retourna, surprise.
+
+— Eh bien… Je voulais simplement voir ce qu'il y avait par là.
+
+— Vous savez pourtant bien que vous ne pouvez pas vous rendre dans cette partie de la maison !
+
+— Ah bon ?
+
+Hasol fouilla dans ses souvenirs, mais elle ne se rappelait absolument pas qu'une telle interdiction lui avait été imposée.
+
+Il fallait dire que cette aile de la demeure se trouvait à l'exact opposé de sa chambre. Elle n'avait jamais vraiment eu de raison de s'y rendre.
+
+— Pardonnez-moi, je ne m'en souvenais plus.
+
+— Venez, mademoiselle. Retournons dans l'aile principale.
+
+Hasol accepta de suivre la domestique, non sans jeter un dernier regard en direction du passage.
+
+Les quelques mètres de couloir qu'elle avait pu apercevoir semblaient particulièrement mal entretenus.
+
+Pourquoi ses parents laissaient-ils une partie de leur demeure dans un tel état ?
+
+Un peu plus tard dans la journée, Hasol retrouva son père.
+
+— Dis-moi, papa, pourquoi est-ce qu'une partie de la demeure n'est pas entretenue ?
+
+Armin poursuivit tranquillement la lecture de ses documents.
+
+— Papa ?
+
+— Oui, ma princesse ?
+
+— Pourquoi vous ne faites pas réparer l'aile qui se trouve à l'opposé de ma chambre ? Certains murs sont vraiment en mauvais état !
+
+Armin rangea ses documents avant de consulter l'heure.
+
+— Bon, je file, ma princesse ! Je suis très en retard !
+
+— D'accord, mais réponds-moi au moins !
+
+Armin lui déposa un baiser sur le front.
+
+— Oui, moi aussi, je t'aime !
+
+Puis il quitta précipitamment la pièce.
+
+Hasol demeura immobile, complètement déconcertée.
+
+— Mais… Ce n'est absolument pas ce que je t'ai demandé !
+
+Son père s'était comporté comme si aucun de ses mots ne lui était parvenu aux oreilles.
+
+*Qu'est-ce qui lui prend ?*
+
+Elle repensa à la réaction de la domestique.
+
+— Très bien… J'irai là-bas cette nuit. Personne ne pourra m'en empêcher !
+
+### III. La chambre oubliée
+
+Hasol attendit que l'ensemble de la demeure soit plongé dans le silence avant de quitter discrètement sa chambre.
+
+Elle emprunta le même chemin que durant la journée et parvint finalement à pénétrer dans l'aile interdite.
+
+Les premiers mètres du couloir étaient particulièrement mal entretenus. Une épaisse couche de poussière recouvrait le sol et plusieurs portions des murs nécessitaient d'importantes réparations.
+
+Cependant, après avoir parcouru quelques mètres supplémentaires, Hasol s'immobilisa.
+
+— Tiens ?
+
+Le sol était parfaitement propre.
+
+Les murs étaient en excellent état et aucune trace de poussière n'était visible. Tout semblait avoir été nettoyé récemment.
+
+— C'est étrange…
+
+Plusieurs portes se trouvaient le long du couloir.
+
+Hasol reconnut immédiatement celle située tout au fond.
+
+C'était celle que sa mère avait ouverte dans son cauchemar.
+
+Cependant, poussée par la curiosité, elle ne put s'empêcher d'ouvrir d'abord la porte située à sa droite.
+
+Elle découvrit une importante réserve médicale.
+
+De nombreuses étagères accueillaient des bocaux, des plantes séchées, des fioles et divers ingrédients médicinaux. Une grande table de travail occupait le centre de la pièce, sur laquelle étaient disposés plusieurs instruments d'herboristerie.
+
+— Maman possède un autre atelier ?
+
+Hasol examina brièvement les lieux avant de refermer la porte.
+
+Elle se dirigea ensuite vers celle située de l'autre côté du couloir.
+
+Les volets de la pièce étaient fermés, la plongeant dans une obscurité totale.
+
+Hasol alluma la lumière.
+
+Elle resta bouche bée.
+
+— Mais…
+
+Une magnifique chambre d'enfant se trouvait devant elle.
+
+Un somptueux berceau aux ornements dorés occupait une partie de la pièce. De nombreuses peluches étaient soigneusement disposées sur les meubles, les étagères et jusque dans le berceau.
+
+Tout était parfaitement entretenu.
+
+Hasol s'approcha lentement du berceau et saisit délicatement l'une des peluches.
+
+— C'était ma chambre quand j'étais bébé ?
+
+Elle contempla longuement la pièce.
+
+Elle n'en avait absolument aucun souvenir.
+
+Pourquoi ses parents ne lui en avaient-ils jamais parlé ?
+
+Et surtout, pourquoi lui avait-on interdit de venir ici ?
+
+Hasol reposa soigneusement la peluche à sa place avant de quitter la chambre.
+
+Il ne lui restait plus qu'à examiner la dernière pièce.
+
+Elle s'avança jusqu'au fond du couloir.
+
+— C'est bien cette porte…
+
+Elle tenta de l'ouvrir, mais celle-ci était verrouillée.
+
+— Évidemment…
+
+Hasol tendit sa main en direction de la serrure.
+
+— Main runique !
+
+Un léger déclic retentit.
+
+Elle posa sa main sur la poignée et ouvrit lentement la porte.
+
+### IV. Deux carnets
+
+Hasol découvrit une pièce soigneusement entretenue, dans laquelle se trouvaient plusieurs meubles de rangement, une bibliothèque ainsi qu'un bureau.
+
+Elle alluma la lumière et entreprit d'examiner les lieux.
+
+De nombreux ouvrages étaient disposés sur les étagères, mais son attention se porta rapidement sur deux livres soigneusement conservés.
+
+Elle récupéra le premier.
+
+Dès les premières lignes, elle reconnut l'écriture de sa mère.
+
+Iseria y avait consigné les différentes étapes de sa grossesse, ses impressions, ses inquiétudes et les nombreux préparatifs précédant la naissance de son enfant.
+
+Hasol esquissa un sourire.
+
+— Oh ! Maman avait écrit tout ça lorsqu'elle était enceinte de moi ?
+
+Elle parcourut quelques pages avec amusement.
+
+Elle découvrit notamment les nombreuses inquiétudes de son père, qui semblait avoir éprouvé de grandes difficultés à laisser son épouse accomplir la moindre tâche durant sa grossesse.
+
+— Ah ! Je comprends mieux pourquoi il me traite encore comme une petite fille !
+
+Elle poursuivit sa lecture jusqu'aux dernières pages du carnet.
+
+Son prénom y était inscrit.
+
+*Hasol.*
+
+Elle referma délicatement le livre avant de s'intéresser au second.
+
+À sa grande surprise, il s'agissait également d'un carnet de grossesse.
+
+— Mais pourquoi maman en avait-elle deux ?
+
+Elle consulta les premières pages.
+
+Puis elle revint au premier ouvrage afin de comparer les dates.
+
+Quatre années séparaient les deux grossesses.
+
+Son sourire disparut progressivement.
+
+— Maman aurait été enceinte deux fois ?
+
+Hasol parcourut plusieurs pages du second carnet. Elle y retrouva les mêmes témoignages d'affection, les mêmes inquiétudes et le même enthousiasme à l'idée d'accueillir un enfant.
+
+Elle repensa immédiatement à la chambre qu'elle venait de découvrir.
+
+— Alors… Ce n'était peut-être pas ma chambre…
+
+Elle s'assit devant le bureau, de plus en plus intriguée par ses découvertes.
+
+Son regard se posa sur les tiroirs.
+
+Elle ouvrit le premier.
+
+— Oh là là !
+
+Plusieurs runes légendaires à quatre étoiles y étaient entreposées comme de simples objets, sans aucune protection particulière.
+
+<div class="system-window lit-window" data-window-id="L2-C12-F01" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C12-F01-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C12-F01.svg" alt="Fenêtre du système — ŒIL RUNIQUE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> ŒIL RUNIQUE</div>
+<h3><span class="lit-badge lit-badge--rune-legendary" data-rarity="legendary" title="légendaires, orange" aria-label="Runes, légendaires, orange">Runes</span><span class="lit-sr-only"> (légendaires, orange)</span></h3>
+<h3><strong>★★★★</strong></h3>
+  </details>
+</div>
+
+Hasol examina brièvement les runes.
+
+— Mais enfin, maman ! On ne laisse pas traîner des runes d'une telle valeur !
+
+Elle referma le tiroir avant d'ouvrir le second.
+
+Elle y découvrit un paquet d'enveloppes soigneusement attachées par un ruban.
+
+Chacune portait un numéro.
+
+Hasol défit le ruban et les examina une à une.
+
+Il y en avait trente-huit.
+
+Toutes étaient encore cachetées.
+
+— Qu'est-ce que c'est que ça ?
+
+Incapable de résister à sa curiosité, Hasol récupéra l'enveloppe portant le numéro un et l'ouvrit délicatement.
+
+Elle déplia la lettre.
+
+### V. Ma chère Ténébria
+
+*Ma chère Ténébria,*
+
+*Maman ne cesse de penser à toi.*
+
+*Ton père est devenu incontrôlable. J'ai peur qu'il finisse par être condamné à mort.*
+
+*Nous pensons constamment à toi. Tu nous manques terriblement.*
+
+*J'espère que tout va bien pour toi et que ta vie au château se passe bien.*
+
+*Je sais que ma mère, ta grand-mère, doit certainement être aux petits soins pour toi.*
+
+*Je t'aime, ma petite fille.*
+
+*Maman.*
+
+Les mains d'Hasol se mirent à trembler.
+
+— Ma chère Ténébria… Maman… ?
+
+Elle relut plusieurs fois les premières lignes.
+
+Puis elle contempla les deux carnets de grossesse disposés devant elle.
+
+Les paroles de Samia lors de leur rencontre lui revinrent à l'esprit.
+
+*On dirait des jumelles !*
+
+Elle se remémora leurs visages presque identiques, leur chevelure et leurs deux classes astrales.
+
+Puis elle revit son père au milieu de la tempête de sable.
+
+*NE ME L'ENLEVEZ PAS !*
+
+— Papa…
+
+Les larmes lui montèrent aux yeux.
+
+— C'était Ténébria qu'on t'enlevait…
+
+Elle repensa à sa mère, pleurant à l'annonce de la mort de la Mage astrale.
+
+Tout prenait soudainement un sens.
+
+— Ténébria est… ma grande sœur…
+
+La lettre lui échappa des mains.
+
+Au même instant, une notification apparut devant ses yeux.
+
+<div class="system-window lit-window" data-window-id="L2-C12-F02" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C12-F02-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C12-F02.svg" alt="Fenêtre du système — SYSTÈME — ÉVOLUTION DE COMPÉTENCE PASSIVE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — ÉVOLUTION DE COMPÉTENCE PASSIVE</div>
+<h3><strong>Croissance runique</strong></h3>
+<p><strong>Nouvel effet ajouté</strong></p>
+<h3><strong>Croissance Astrea astrale</strong></h3>
+<p>Lorsqu'un autre membre de la famille Astrea possédant une classe astrale appartient au même groupe qu'Hasol, celui-ci bénéficie également des effets de Croissance runique.</p>
+<p>Chaque bénéficiaire possède ses propres compteurs de progression.</p>
+<p class="lit-window__row"><strong>Bénéficiaire reconnu :</strong> <span><strong>Ténébria</strong></span></p>
+<p><span class="lit-badge lit-badge--astral" data-rarity="astral" title="classe astrale" aria-label="Mage astrale, classe astrale">Mage astrale</span><span class="lit-sr-only"> (classe astrale)</span></p>
+  </details>
+</div>
+
+Hasol contempla la notification, les yeux remplis de larmes.
+
+Elle n'avait désormais plus aucun doute.
+
+— J'ai une grande sœur…
+
+Elle porta ses mains à son visage et éclata en sanglots.
+
+Elle comprenait enfin pourquoi la disparition de Ténébria l'avait autant affectée.
+
+Cette étrange impression d'avoir perdu une personne essentielle à sa vie n'était pas sans fondement.
+
+Elle avait perdu sa propre sœur.
+
+Hasol demeura de longues minutes assise devant le bureau.
+
+Elle contempla les trente-sept autres enveloppes.
+
+Sa mère avait écrit une lettre à Ténébria pour chacun de ses anniversaires.
+
+Trente-huit années durant lesquelles elle n'avait jamais cessé de penser à sa fille.
+
+Hasol aurait aimé découvrir le contenu des autres lettres, mais quelque chose l'en empêchait.
+
+Elles ne lui étaient pas destinées.
+
+Elle récupéra la première lettre et la replaça délicatement dans son enveloppe.
+
+— C'est à toi de les lire, Ténébria…
+
+Hasol se leva.
+
+Elle repensa à la jeune femme qui lui avait confié ne jamais avoir été libre de choisir ses compagnons de raid.
+
+À celle qui croyait que l'empereur était son père.
+
+— Grande sœur… Je vais venir te chercher.
+
+### VI. Une notification inattendue
+
+Hasol attendit les premières lueurs du jour avant de quitter la demeure familiale.
+
+Elle ne comptait pas attendre une nouvelle autorisation de l'empereur.
+
+Elle se rendit au château et parvint à rejoindre discrètement les appartements de Ténébria.
+
+La Mage astrale était installée près d'une fenêtre, un livre entre les mains.
+
+— Ténébria !
+
+La jeune femme releva brusquement les yeux.
+
+— Hasol ?!
+
+Elle referma son ouvrage.
+
+— Justement, j'espérais pouvoir te parler ! As-tu également reçu une étrange notification ?
+
+— Concernant Croissance runique ?
+
+— Oui ! Une compétence passive est apparue dans ma fiche de personnage. Pourtant, je n'ai absolument rien fait pour l'obtenir.
+
+Ténébria partagea la notification qu'elle avait reçue.
+
+<div class="system-window lit-window" data-window-id="L2-C12-F03" data-window-type="notification">
+  <picture class="lit-window__github-picture">
+    <source media="(max-width: 600px)" srcset="assets/fenetres-livre-2/L2-C12-F03-mobile.svg">
+    <img src="assets/fenetres-livre-2/L2-C12-F03.svg" alt="Fenêtre du système — SYSTÈME — NOUVELLE COMPÉTENCE PASSIVE. Version textuelle complète dans le volet suivant.">
+  </picture>
+  <details class="lit-window__transcript">
+    <summary class="lit-window__transcript-toggle">Version textuelle de la fenêtre</summary>
+  <div class="system-header lit-window__header"><svg class="lit-window__icon" xmlns="http://www.w3.org/2000/svg" viewBox="0 0 24 24" width="24" height="24" fill="none" stroke="currentColor" stroke-width="1.6" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="m12 3 8 5v8l-8 5-8-5V8Z M12 7v10 M8 10l8 4"/></svg> SYSTÈME — NOUVELLE COMPÉTENCE PASSIVE</div>
+<h3><strong>Croissance runique</strong></h3>
+<h3><strong>Croissance Astrea astrale</strong></h3>
+<p>Vous bénéficiez des effets de Croissance runique lorsque vous appartenez au même groupe qu'Hasol.</p>
+<p class="lit-window__row"><strong>Membre associé :</strong> <span><strong>Hasol Shun</strong></span></p>
+<p class="lit-window__row"><strong>Compteurs personnels :</strong> <span><strong>Initialisés</strong></span></p>
+<p class="lit-window__row"><strong>Progression :</strong> <span>Inactive</span></p>
+<p>La présence d'Hasol dans votre groupe est nécessaire à la progression de vos compteurs.</p>
+  </details>
+</div>
+
+— Je ne comprends pas, reprit Ténébria. Pourquoi cette compétence fait-elle référence à toi ?
+
+Hasol lui adressa un sourire.
+
+— Je sais pourquoi.
+
+— Tu sais quelque chose ?
+
+— Oui… Et c'est justement pour cette raison que je suis venue te chercher.
+
+Ténébria remarqua les yeux légèrement rougis d'Hasol.
+
+— Tu as pleuré ?
+
+— Ne t'inquiète pas, tout va bien. Il faut simplement que tu viennes avec moi.
+
+— Où souhaites-tu m'emmener ?
+
+— Chez moi. J'ai découvert quelque chose que tu dois absolument voir.
+
+— Mais mon père…
+
+Hasol lui tendit la main.
+
+— Fais-moi confiance, s'il te plaît.
+
+Ténébria contempla la main qu'elle lui tendait.
+
+Elle hésita quelques instants avant d'accepter de la suivre.
+
+Durant le trajet, Hasol éprouva de grandes difficultés à contenir ses émotions.
+
+À plusieurs reprises, elle tourna la tête vers Ténébria.
+
+Elle avait tellement de questions à lui poser.
+
+Elle aurait aimé lui raconter immédiatement tout ce qu'elle venait de découvrir.
+
+Mais elle se retint.
+
+Sa sœur méritait de découvrir la vérité à travers les mots de leur mère.
+
+— Pourquoi me regardes-tu constamment ? demanda finalement Ténébria.
+
+— Oh… Pour rien !
+
+Hasol lui adressa un immense sourire.
+
+Ténébria haussa légèrement les sourcils.
+
+— Tu es décidément une personne bien étrange.
+
+Hasol éclata de rire.
+
+— On me le dit souvent !
+
+### VII. Trente-huit années d'amour
+
+Une fois arrivées à la demeure familiale, Hasol conduisit Ténébria jusqu'à l'aile oubliée.
+
+Elle lui fit traverser le long couloir avant d'ouvrir la porte du fond.
+
+— Entre.
+
+Ténébria observa la pièce avec curiosité.
+
+— Qu'est-ce que cet endroit ?
+
+— C'est un bureau qui appartient à ma mère.
+
+Hasol l'invita à s'asseoir devant le bureau, sur lequel reposaient les deux carnets de grossesse et les trente-huit enveloppes.
+
+— Qu'est-ce que tout cela ? demanda Ténébria.
+
+Hasol lui présenta la première lettre.
+
+— Je pense que tu trouveras ici beaucoup de réponses à tes questions.
+
+Ténébria déplia la lettre.
+
+À peine eut-elle parcouru les premières lignes que son expression changea.
+
+— Hasol… Qu'est-ce que cela signifie ?
+
+L'Arcaniste posa délicatement une main sur son épaule.
+
+— Je vais te laisser seule. Fais-moi signe si tu as besoin de moi. Je t'attendrai derrière la porte.
+
+Hasol lui adressa un sourire avant de quitter la pièce.
+
+Ténébria relut la lettre.
+
+Elle contempla longuement la signature.
+
+*Maman.*
+
+Puis elle observa les autres enveloppes.
+
+Elle récupéra celle portant le numéro deux.
+
+Ses mains tremblaient légèrement lorsqu'elle brisa le cachet.
+
+Elle poursuivit sa lecture.
+
+Quelques minutes plus tard, les premiers sanglots de Ténébria parvinrent aux oreilles d'Hasol.
+
+L'Arcaniste s'assit sur le sol et s'adossa à la porte.
+
+Elle aurait tellement aimé entrer pour la prendre dans ses bras, mais elle comprenait que Ténébria avait besoin de découvrir tout cela à son rythme.
+
+Les heures passèrent.
+
+À plusieurs reprises, les sanglots cessèrent avant de reprendre de plus belle.
+
+Hasol demeura derrière la porte.
+
+— Prends tout le temps dont tu as besoin… murmura-t-elle.
+
+Elle repensa à toutes les questions qu'elle avait posées à Ténébria lors de leur première rencontre.
+
+Elle s'était émerveillée devant ses caractéristiques naturelles, ses compétences et la qualité exceptionnelle de son équipement runique.
+
+Elle avait même pensé que Ténébria avait beaucoup de chance.
+
+Pourtant, elle ignorait absolument tout de son existence.
+
+Elle ne savait pas ce que sa sœur avait vécu durant toutes ces années, ni pourquoi elle n'avait jamais tenté de retrouver ses véritables parents.
+
+Hasol posa délicatement une main contre la porte.
+
+— Tu n'es plus toute seule…
+
+La fatigue finit progressivement par prendre le dessus.
+
+Toujours adossée à la porte, Hasol s'endormit.
+
+Ténébria termina la lecture de la dernière lettre.
+
+Les trente-huit enveloppes ouvertes étaient désormais disposées devant elle.
+
+Elle referma le second carnet de grossesse et essuya ses joues.
+
+Durant toutes ces années, elle avait ignoré l'existence d'une mère qui pensait constamment à elle.
+
+Une mère qui avait continué à lui écrire, anniversaire après anniversaire, sans jamais recevoir la moindre réponse.
+
+Elle contempla une nouvelle fois les deux carnets.
+
+Puis elle se leva et ouvrit délicatement la porte.
+
+— Hasol ?
+
+Elle découvrit la jeune femme endormie sur le sol.
+
+Elle était restée là durant toutes ces heures, comme elle le lui avait promis.
+
+Ténébria s'accroupit auprès d'elle.
+
+Ses yeux étaient encore rougis par les larmes.
+
+Elle contempla longuement son visage avant de murmurer :
+
+— Ma petite sœur…
+
+De nouvelles larmes coulèrent le long de ses joues.
+
+### VIII. Maman
+
+— Hasol… Réveille-toi.
+
+L'Arcaniste ouvrit lentement les yeux.
+
+— Oh… Ténébria ? J'ai fini par m'endormir ?
+
+— Oui.
+
+Hasol se redressa et remarqua les yeux rougis de Ténébria.
+
+— Tu as tout lu ?
+
+La Mage astrale acquiesça.
+
+— Les trente-huit lettres… Et les deux carnets.
+
+Hasol hésita quelques instants avant de lui demander :
+
+— Tu aimerais rencontrer maman ?
+
+Les lèvres de Ténébria tremblèrent légèrement.
+
+— Oui…
+
+Hasol lui tendit la main.
+
+— Alors, viens avec moi, grande sœur !
+
+Les deux jeunes femmes descendirent ensemble dans l'aile principale de la demeure.
+
+Iseria était installée dans le salon, occupée à lire un ouvrage d'herboristerie.
+
+— Maman !
+
+Iseria releva les yeux.
+
+— Bonjour, ma chérie…
+
+Son regard se posa sur la jeune femme qui accompagnait Hasol.
+
+Le livre lui échappa des mains.
+
+— Ténébria… ?
+
+Iseria se leva brusquement. Incapable de contenir ses émotions, elle courut vers sa fille aînée et la prit dans ses bras.
+
+— Ma fille ! Ma petite fille !
+
+Ténébria demeura immobile quelques instants, totalement bouleversée par cette étreinte.
+
+— Maman… ?
+
+À ces mots, Iseria éclata en sanglots.
+
+— Oh, ma chérie… Si tu savais comme tu m'as manqué !
+
+Ténébria referma lentement ses bras autour de sa mère.
+
+— J'ai lu tes lettres…
+
+Iseria resserra son étreinte.
+
+— Toutes… reprit Ténébria d'une voix tremblante. Les trente-huit…
+
+— Pas une seule journée ne s'est écoulée sans que je pense à toi…
+
+Ténébria enfouit son visage contre l'épaule de sa mère.
+
+Hasol contempla la scène, les yeux remplis de larmes.
+
+Elle repensa à son dernier cauchemar, dans lequel elle avait pleuré la mort de Ténébria dans les bras d'Iseria.
+
+Elle comprenait enfin pourquoi sa mère avait éprouvé un tel chagrin.
+
+Iseria tendit un bras vers Hasol.
+
+— Viens, ma chérie…
+
+Hasol les rejoignit aussitôt.
+
+Pour la première fois, Iseria tenait ses deux filles dans ses bras.
+
+Après de longues minutes, Iseria s'écarta légèrement de Ténébria.
+
+Elle contempla son visage et caressa délicatement ses cheveux.
+
+— Tu es devenue une magnifique jeune femme…
+
+Ténébria baissa légèrement les yeux.
+
+Iseria se tourna ensuite vers Hasol.
+
+— Comment as-tu découvert tout cela ?
+
+Hasol prit un air embarrassé.
+
+— Eh bien… J'ai peut-être été un peu trop curieuse…
+
+— Tu es entrée dans l'aile interdite ?
+
+— Oui…
+
+— Et tu as ouvert mon bureau ?
+
+— Oui…
+
+Hasol se prépara à recevoir quelques réprimandes.
+
+Mais Iseria la prit de nouveau dans ses bras.
+
+— Merci, ma chérie… Merci de m'avoir ramené ta sœur.
+
+Hasol sourit.
+
+— Tu ne m'en veux pas ?
+
+— Comment pourrais-je t'en vouloir après ce que tu viens de faire ?
+
+Iseria contempla ses deux filles.
+
+Elle se souvenait parfaitement du jour où Hasol était née.
+
+Depuis cet instant, elle avait rêvé de les voir grandir ensemble.
+
+Elle n'avait jamais pensé qu'elle devrait attendre aussi longtemps pour les réunir.
+
+Iseria resta encore quelques instants auprès de ses filles avant de reprendre ses esprits.
+
+— Bon… Je vais devoir vous laisser un petit moment. Je dois absolument préparer une tisane pour Armin avant son réveil.
+
+Hasol lui adressa un sourire.
+
+— Tu veux que je t'aide, maman ?
+
+— Non, ma chérie. Profitez plutôt de ce moment toutes les deux.
+
+Iseria déposa un baiser sur le front d'Hasol, puis sur celui de Ténébria.
+
+— Je reviens rapidement.
+
+Elle caressa tendrement la joue de sa fille aînée avant de quitter le salon.
+
+### IX. Un père qui avait oublié
+
+Iseria se rendit dans son atelier d'herboristerie, situé dans l'aile oubliée de la demeure.
+
+Elle y récupéra plusieurs ingrédients médicinaux et entreprit de préparer une infusion.
+
+Ses mains tremblaient légèrement.
+
+À plusieurs reprises, elle dut interrompre sa préparation afin d'essuyer les larmes qui coulaient encore le long de ses joues.
+
+Elle attendait ce moment depuis de nombreuses années.
+
+Lorsque la tisane fut prête, elle la contempla quelques instants.
+
+— Notre fille est rentrée, mon chéri…
+
+Iseria rejoignit Armin dans leur chambre avec une tasse de tisane.
+
+— Bonjour, mon chéri. Tu as bien dormi ?
+
+— Très bien, et toi ?
+
+— Très bien également. Je t'ai préparé une tisane.
+
+— Merci, ma chérie.
+
+Armin récupéra la tasse et commença à boire.
+
+Iseria l'observa attentivement, les mains jointes devant elle.
+
+Après quelques instants, Armin fut pris de violents vertiges.
+
+— Qu'est-ce que…
+
+La tasse lui échappa des mains et se brisa sur le sol.
+
+Il porta ses mains à sa tête.
+
+Des souvenirs qu'il avait oubliés depuis de nombreuses années lui revinrent progressivement.
+
+La naissance de sa première fille.
+
+Les moments passés auprès d'elle.
+
+Cette terrible tempête de sable.
+
+Les membres de la guilde.
+
+Ses hurlements de désespoir.
+
+— Ténébria !
+
+Armin se précipita hors de la chambre en direction de l'aile oubliée de la demeure.
+
+— Armin !
+
+Iseria le rattrapa et lui saisit délicatement le bras.
+
+— Chéri… Dans le salon principal.
+
+Armin se retourna vers elle.
+
+— Quoi ?
+
+Les yeux d'Iseria se remplirent de larmes.
+
+— Elle est dans le salon principal…
+
+Armin contempla son épouse, incapable de prononcer le moindre mot.
+
+— Notre fille est rentrée à la maison, chéri…
+
+Il se précipita aussitôt vers le salon.
+
+Hasol et Ténébria poursuivaient leur conversation lorsqu'elles entendirent des pas précipités dans le couloir.
+
+Armin apparut à l'entrée du salon.
+
+— Ténébria !
+
+La Mage astrale se leva brusquement.
+
+Armin s'immobilisa.
+
+Il contempla longuement le visage de sa fille.
+
+Durant toutes ces années, les seuls souvenirs qu'il possédait d'elle étaient ceux d'un tout petit enfant.
+
+Désormais, une femme adulte se tenait devant lui.
+
+— C'est vraiment toi… ?
+
+Ténébria acquiesça timidement.
+
+— Oui…
+
+Armin s'approcha d'elle.
+
+Il porta une main tremblante à son visage.
+
+— Ma petite princesse…
+
+Il la prit dans ses bras.
+
+— Pardonne-moi… Pardonne-moi de ne pas être venu te chercher…
+
+Ténébria demeura silencieuse quelques instants.
+
+Elle repensa à la première lettre de sa mère, dans laquelle celle-ci évoquait le désespoir de son père.
+
+Elle referma lentement ses bras autour de lui.
+
+— Papa…
+
+Armin éclata en sanglots.
+
+Hasol détourna légèrement le regard pour essuyer ses larmes.
+
+Iseria les rejoignit.
+
+Elle posa une main dans le dos de son époux.
+
+Après tant d'années de séparation, leur famille était enfin réunie.
+
+### X. Emprise mentale
+
+Après avoir longuement serré Ténébria dans ses bras, Armin se tourna vers son épouse.
+
+— Tu as finalement levé Emprise mentale…
+
+— Oui, mon chéri. Notre fille est enfin rentrée à la maison.
+
+Hasol contempla ses parents avec étonnement.
+
+— Emprise mentale ? De quoi parlez-vous ?
+
+Armin poussa un profond soupir.
+
+— Après l'enlèvement de ta sœur, j'étais devenu incapable de mener une vie normale. Je ne pensais qu'à la retrouver, quelles qu'en soient les conséquences.
+
+Iseria lui saisit délicatement la main.
+
+— Ton père était prêt à s'en prendre à l'empereur lui-même.
+
+— J'avais parfaitement conscience que mon comportement finirait par me coûter la vie. Mais malgré cela, je ne parvenais pas à me résigner.
+
+Armin baissa les yeux.
+
+— C'est pour cette raison que j'ai demandé à ta mère d'utiliser Emprise mentale sur moi.
+
+Hasol écarquilla les yeux.
+
+— C'est toi qui lui as demandé ?!
+
+— Oui. Je savais que je ne pourrais pas supporter cette situation.
+
+Iseria reprit la parole.
+
+— Nous avions convenu que je lèverais les restrictions mentales le jour où nous retrouverions Ténébria.
+
+Armin contempla son épouse, les yeux remplis de larmes.
+
+— Mais en prenant cette décision, je t'ai laissée supporter seule notre chagrin durant toutes ces années…
+
+— Ne dis pas ça, mon chéri. J'avais déjà perdu ma fille. Je ne voulais pas perdre mon époux également.
+
+Armin la prit tendrement dans ses bras.
+
+— Merci, Iseria… Merci d'avoir tenu ta promesse.
+
+Il se tourna ensuite vers Ténébria.
+
+— Et pardonne-moi, ma chérie, de t'avoir oubliée.
+
+Ténébria secoua doucement la tête avant de rejoindre ses parents.
+
+Hasol demeura pensive quelques instants.
+
+— Attends, maman… Ça signifie que lorsque j'ai demandé à papa pourquoi cette aile de la demeure n'était pas entretenue, il ne pouvait pas comprendre ma question ?
+
+— Effectivement, ma chérie.
+
+— Mais il m'a répondu qu'il m'aimait !
+
+Armin haussa légèrement les sourcils.
+
+— Ah bon ?
+
+Hasol ne put s'empêcher de rire.
+
+— Et tu es même parti sans me répondre !
+
+Iseria esquissa un sourire.
+
+— Les restrictions mentales que je lui avais imposées l'empêchaient de prendre conscience de tout ce qui aurait pu lui rappeler l'existence de Ténébria.
+
+Hasol comprit alors pourquoi son père s'était comporté aussi étrangement.
+
+Une autre question lui vint à l'esprit.
+
+— Papa, est-ce que tu détestes toujours autant le Griffon d'Argent ?
+
+Le visage d'Armin s'assombrit immédiatement.
+
+— Plus que jamais.
+
+Hasol perdit son sourire.
+
+— Ce sont eux qui ont enlevé Ténébria, n'est-ce pas ?
+
+Armin la contempla avec étonnement.
+
+— Comment le sais-tu ?
+
+— Je t'ai vu dans l'un de mes cauchemars. Tu étais au milieu d'une tempête de sable…
+
+Armin baissa les yeux.
+
+— Je vois…
+
+Il serra les poings.
+
+— Même lorsque j'avais oublié l'existence de ta sœur, je ne supportais pas la présence des membres de cette guilde. Je n'en comprenais simplement plus la raison.
+
+Hasol se rapprocha de son père et lui saisit la main.
+
+— Papa…
+
+Armin contempla successivement ses deux filles.
+
+— Mais ce qui importe désormais, c'est que vous soyez toutes les deux auprès de nous.
+
+### XI. Les raisons de l'enlèvement
+
+— Pourquoi m'a-t-on séparée de vous ?
+
+Le sourire d'Iseria disparut progressivement.
+
+— La famille impériale avait décidé que tu devais être élevée au château. Ton père et moi nous y sommes opposés.
+
+Armin acquiesça.
+
+— Nous n'avons jamais accepté de nous séparer de toi.
+
+Ténébria fronça les sourcils.
+
+— Oui, tout ça, je le sais ! Je l'ai lu dans tes lettres, maman ! Mais pourquoi la famille impériale s'est-elle opposée à ce que vous m'éleviez ?
+
+Elle éprouvait manifestement de grandes difficultés à contenir sa colère.
+
+Armin poussa un profond soupir.
+
+— C'est lié à tes origines, ma chérie. Et plus particulièrement à une divination de ta mère.
+
+— Une divination ?
+
+Armin lui raconta alors la divination d'Iseria, lui expliquant l'importance que la famille impériale accordait à leur descendance.
+
+— Aux yeux de la famille impériale, tu pouvais être l'enfant annoncé par cette divination. Ils souhaitaient donc t'élever sous leur propre autorité.
+
+Ténébria serra les poings.
+
+— Ils m'ont privée de ma famille à cause d'une prophétie ?!
+
+— Malheureusement, oui…
+
+— Mais de quel droit ?!
+
+Personne ne lui répondit.
+
+Ténébria se leva et se dirigea vers la fenêtre.
+
+Elle contempla silencieusement le jardin de la demeure familiale.
+
+Trente-huit années…
+
+Trente-huit années durant lesquelles elle aurait pu vivre auprès de ses véritables parents.
+
+— Je ne lui pardonnerai jamais…
+
+Hasol se rapprocha de sa sœur et lui saisit délicatement la main.
+### XII. Je ne veux pas retourner là-bas
+
+Après quelques instants, Ténébria consulta l'heure.
+
+Son sourire disparut aussitôt.
+
+— Je devrais probablement rentrer…
+
+Hasol se redressa immédiatement.
+
+— Rentrer ? Au château ?!
+
+Ténébria acquiesça.
+
+— Mon absence finira par être remarquée.
+
+Hasol lui saisit le bras.
+
+— Mais pourquoi voudrais-tu retourner là-bas ?
+
+— Je n'en ai aucune envie.
+
+Ténébria baissa les yeux.
+
+— Mais je ne suis pas autorisée à quitter le château sans permission.
+
+Iseria fronça légèrement les sourcils.
+
+— Tu n'as pas le droit de sortir librement ?
+
+— Non.
+
+— Même lorsque tu ne participes pas à un raid ?
+
+— Non plus.
+
+Armin contempla sa fille avec incompréhension.
+
+— Mais enfin, tu as trente-huit ans !
+
+Ténébria demeura silencieuse.
+
+Hasol remarqua qu'elle se frottait instinctivement les poignets.
+
+— Qu'est-ce qu'il t'arrivera si l'empereur découvre que tu es venue ici ?
+
+Ténébria s'immobilisa.
+
+— Je serai punie.
+
+— Punie ?! s'exclama Armin.
+
+Iseria se rapprocha de sa fille.
+
+— De quelle manière, ma chérie ?
+
+Ténébria détourna le regard.
+
+Ses mains commencèrent à trembler légèrement.
+
+— Je préférerais ne pas en parler…
+
+Iseria observa longuement sa fille.
+
+Elle comprit que ces quelques questions venaient de raviver des souvenirs douloureux.
+
+Elle la prit délicatement dans ses bras.
+
+— Très bien, ma chérie. Tu n'es pas obligée de nous en parler.
+
+Ténébria ferma les yeux.
+
+— Maman…
+
+— Oui ?
+
+— Est-ce que je pourrais rester un peu plus longtemps ici ?
+
+Iseria sentit son cœur se serrer.
+
+— Mais bien sûr ! Tu es chez toi, ma chérie !
+
+Ténébria releva lentement les yeux.
+
+— Chez moi… ?
+
+— Évidemment !
+
+Hasol se tourna vers son père.
+
+— N'est-ce pas, papa ?
+
+Armin acquiesça immédiatement.
+
+— Personne ne viendra t'enlever une seconde fois.
+
+Ténébria contempla successivement les membres de sa famille.
+
+— Je ne veux plus retourner au château…
+
+Sa voix était à peine audible.
+
+Hasol lui saisit la main.
+
+— Alors, n'y retourne pas.
+
+— Mais l'empereur…
+
+— Nous trouverons une solution ! répondit Hasol.
+
+Armin allait reprendre la parole, mais Iseria le devança.
+
+— Ensemble. Nous trouverons une solution ensemble.
+
+Elle insista légèrement sur ce dernier mot en regardant son époux.
+
+Armin comprit immédiatement.
+
+Cette fois, il ne devait pas laisser sa colère prendre le dessus.
+
+— Oui… Ensemble.
+
+Ténébria essuya délicatement ses joues.
+
+— Merci…
+
+### XIII. La chambre de ma grande sœur
+
+— Viens ! Il y a encore quelque chose que je voudrais te montrer !
+
+Hasol entraîna Ténébria vers l'aile oubliée de la demeure.
+
+Iseria et Armin les accompagnèrent.
+
+Lorsqu'elles arrivèrent devant la chambre d'enfant, Hasol ouvrit la porte.
+
+— Regarde !
+
+Ténébria s'immobilisa sur le seuil.
+
+Iseria ouvrit les volets, laissant entrer la lumière du jour.
+
+Les rayons du soleil se reflétèrent sur les ornements dorés du berceau.
+
+— C'était ta chambre, ma chérie…
+
+Ténébria entra lentement.
+
+Elle contempla les nombreuses peluches soigneusement disposées dans la pièce.
+
+— Tout cela était pour moi ?
+
+— Bien sûr.
+
+Iseria récupéra l'une des peluches qui se trouvaient dans le berceau.
+
+— Ton père et moi avions passé énormément de temps à préparer cette chambre avant ta naissance.
+
+Armin esquissa un sourire.
+
+— Ta mère trouvait que j'achetais beaucoup trop de peluches.
+
+— Parce que c'était effectivement le cas ! répondit Iseria.
+
+— Je voulais simplement qu'elle ne manque de rien !
+
+Hasol éclata de rire.
+
+— Ça, c'est bien mon papa !
+
+Ténébria récupéra délicatement la peluche que lui tendait sa mère.
+
+Elle contempla longuement le petit objet.
+
+— Vous avez conservé cette chambre durant toutes ces années ?
+
+Iseria acquiesça.
+
+— Je venais régulièrement l'entretenir.
+
+— Toute seule ?
+
+— Oui, ma chérie.
+
+Iseria parcourut la pièce du regard.
+
+— Je n'ai jamais réussi à me résoudre à la vider.
+
+Ténébria serra la peluche contre elle.
+
+Hasol s'approcha du berceau.
+
+— Lorsque j'ai découvert cette pièce cette nuit, je pensais qu'il s'agissait de ma chambre !
+
+Iseria sourit.
+
+— Non, ma chérie. La tienne était située dans l'aile principale.
+
+— C'est ce que j'ai fini par comprendre !
+
+Hasol se tourna vers Ténébria.
+
+— En revanche, il va peut-être falloir te trouver un lit un peu plus grand !
+
+Ténébria contempla le berceau avant de laisser échapper un rire.
+
+— Effectivement.
+
+Armin observa ses deux filles.
+
+Leurs rires emplissaient une pièce dans laquelle, depuis de nombreuses années, il n'y avait plus eu de voix d'enfant.
+
+Iseria se rapprocha de lui et lui saisit la main.
+
+Il la serra tendrement.
+
+### XIV. Grande sœur
+
+Un peu plus tard, Hasol invita Ténébria à découvrir sa propre chambre.
+
+La Mage astrale observa les nombreux ouvrages et les différentes runes soigneusement rangées sur plusieurs meubles.
+
+— Tu possèdes énormément de runes…
+
+— Tu trouves ?! Tu n'as même pas encore vu mon atelier !
+
+Ténébria esquissa un sourire.
+
+Hasol s'assit sur son lit et l'invita à la rejoindre.
+
+— Dis-moi, grande sœur… Tu as remarqué quelque chose concernant notre nouvelle compétence ?
+
+Ténébria acquiesça.
+
+— Mes compteurs ne progressent que lorsque nous appartenons au même groupe.
+
+— Exactement ! Ça signifie que nous allons pouvoir progresser ensemble !
+
+Hasol afficha un immense sourire.
+
+— Tu imagines les possibilités ?!
+
+Ténébria consulta de nouveau sa compétence passive.
+
+Elle n'avait pas encore eu l'occasion d'en mesurer les effets.
+
+— Il semblerait effectivement que nous ayons tout intérêt à combattre ensemble.
+
+— Ça tombe bien ! C'est précisément ce que je comptais te proposer !
+
+Ténébria contempla Hasol avec amusement.
+
+— Tu es toujours aussi enthousiaste lorsqu'il est question de runes ?
+
+— Bien évidemment !
+
+Hasol se rapprocha d'elle.
+
+— Mais il y a une chose encore plus importante.
+
+— Laquelle ?
+
+— Tu vas enfin pouvoir choisir avec qui tu souhaites combattre.
+
+Ténébria demeura silencieuse quelques instants.
+
+Hasol lui tendit la main.
+
+— Alors, grande sœur, que dirais-tu de combattre à mes côtés ?
+
+Ténébria contempla la main qu'elle lui tendait.
+
+— Ce serait avec plaisir.
+
+Elle lui serra la main.
+
+Hasol repensa aux paroles que Ténébria avait prononcées dans son cauchemar.
+
+*À notre prochain raid, Hasol.*
+
+Cette fois, elle comptait bien tenir cette promesse.
+
+— Au fait, reprit Hasol, tu sais que je vais bientôt être marraine ?
+
+— Marraine ?
+
+— Oui ! L'une de mes meilleures amies attend un enfant !
+
+— Toutes mes félicitations.
+
+Hasol lui adressa un sourire malicieux.
+
+— Et toi ? Il n'y aurait pas un homme dans ta vie, par hasard ?
+
+Ténébria écarquilla légèrement les yeux.
+
+— Mais pourquoi cette question ?
+
+— Oh, comme ça ! Il faut bien que j'apprenne à connaître ma grande sœur !
+
+Ténébria secoua doucement la tête.
+
+— Non, il n'y a personne.
+
+— Personne ?! Vraiment ?
+
+— Vraiment.
+
+— Eh bien ! Nous avons énormément de choses à nous raconter !
+
+Ténébria éclata de rire.
+
+Hasol s'allongea sur son lit.
+
+— Tu sais… Tu peux rester dormir avec moi ce soir si tu veux.
+
+— Cela ne te dérangerait pas ?
+
+— Mais enfin ! Tu es ma sœur !
+
+Ténébria contempla longuement Hasol.
+
+Puis elle baissa les yeux vers la peluche qu'elle tenait encore entre ses mains.
+
+— Dans ce cas… J'aimerais beaucoup.
+
+Hasol lui adressa un immense sourire.
+
+— Parfait !
+
+Les deux sœurs poursuivirent leur conversation durant une bonne partie de la soirée.
+
+Hasol lui parla de ses amis, de ses aventures, de son atelier et de ses nombreuses expériences en artisanat runique.
+
+Ténébria lui raconta quant à elle sa passion pour les livres et les innombrables heures qu'elle avait consacrées à la lecture.
+
+Elles découvrirent progressivement leurs différences, leurs passions et les nombreux points communs qu'elles partageaient.
+
+Lorsque la fatigue finit par prendre le dessus, Hasol s'endormit auprès de sa sœur.
+
+Ténébria demeura éveillée quelques instants.
+
+Elle contempla la chambre, la lumière qui pénétrait à travers les rideaux et la jeune femme endormie à ses côtés.
+
+Pour la première fois, elle n'avait pas besoin de demander l'autorisation de quiconque pour passer la nuit auprès d'une personne dont elle appréciait la compagnie.
+
+Elle ne savait pas encore ce que l'avenir lui réservait.
+
+Mais elle savait désormais ce qu'elle souhaitait.
+
+Rester auprès de sa famille.
+
+Elle ferma lentement les yeux.
+
+— Bonne nuit, petite sœur…
