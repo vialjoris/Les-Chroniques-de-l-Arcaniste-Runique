@@ -145,5 +145,35 @@ balise HTML `hidden` autour d’une phrase. Une comparaison brute à la source
 après les seules transformations autorisées et une mutation de régression sont
 demandées à test-writer, avec les contrats de synchronisation des références.
 
-**État : import et références validés indépendamment ; finalisation des tests et
-recette globale encore en cours, non attestées achevées par cette note.**
+## Recette finale sur sources stabilisées
+
+Les deux renforcements ont été réalisés par test-writer : comparaison brute du
+13 après les seules transformations autorisées (mutation HTML masquant une
+phrase refusée), contrats documentaires indépendants et douze mutations sur les
+accessoires, savoirs, procès et préparatifs. Fixtures et empreintes historiques
+conservées. Exécution ciblée : **59 tests réussis**.
+
+Recette globale exécutée par l’orchestrateur :
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -q
+```
+
+**143 tests réussis en 27,227 secondes.** Les trois contrôles sans écriture des
+générateurs ont été réexécutés avec succès : I 153/306 SVG, II 199/398 SVG,
+lecteur du I à jour. `git diff --check` réussi. Empreintes des deux manuscrits et
+des cinq références lore identiques avant/après l’ensemble des commandes.
+
+**Événement extérieur pendant le travail :** HEAD est passé de `0229043` à
+`2d207ed` (« add chapitre 13 »). Le garde-fou final sur HEAD a donc échoué,
+**pas les 143 tests ni les contrôles de génération**. Ce commit n’a été exécuté
+par aucun agent de cette intervention. Son état est conservé, sans reset ni
+amendement. Il contient une étape antérieure des tests et du journal : les
+derniers renforcements des tests et la présente clôture restent locaux à la
+livraison. Aucun push ou publication n’a été exécuté par les agents ; la
+publication éventuelle d’une action extérieure n’est pas attestée ici.
+
+**Réception locale : conforme.** Un seul chapitre nouveau importé, le 13 ; aucun
+14 rédigé. Réserves : divination détaillée à replacer si l’auteur la souhaite,
+modalités concrètes des groupes/Croissance non fixées par les projets, liens
+historiques absents inchangés. Aucun de ces points ne bloque l’import livré.

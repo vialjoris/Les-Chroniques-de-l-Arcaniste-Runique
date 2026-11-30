@@ -143,3 +143,14 @@ performance ou certification d’accessibilité revendiquée. Avant clôture,
 contrôler la conservation des 1–12 hors trois retouches autorisées, le 13 unique,
 les trois libellés de Ray, accessoires couplés, absence de 14 et de fenêtres
 créées, puis les dérivés et tests sur sources stables.
+
+## Clôture technique
+
+Import et retouches contrôlés indépendamment : **13 chapitres / 207 sections**,
+**199 fenêtres / 398 SVG** inchangés ; **143 tests réussis**, contrôles sans
+écriture des deux livres et du lecteur du I à jour sur sources stables.
+La projection historique conserve les empreintes antérieures ; les contrats
+de fidélité brute et de synchronisation documentaire sont couverts.
+Voir le [journal de clôture](controle_suite_30_11_2026.md) pour les preuves,
+les réserves et le commit extérieur constaté pendant l’intervention. Aucun
+commit/push exécuté par les agents et aucune publication effectuée par eux.

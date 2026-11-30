@@ -1,5 +1,46 @@
 # Tests de la refonte de lecture
 
+## Suite du 30 novembre — chapitre 13 et continuité documentaire
+
+`test_import_chapitre13.py` compare le **corps brut entier** à la finale validée
+5656–7010 de `docs/conversation/30_11_2026_2.txt` : seules les trois appellations
+de Ray deviennent Mage/mage et les dix-neuf titres changent de présentation.
+Le dernier LF est conservé ; aucun HTML, commentaire ou suffixe n'est normalisé.
+Une mutation enveloppant une phrase dans `<span hidden>` est refusée, même si
+l'extraction textuelle conserve les mêmes mots. Dix-huit sections, fin exacte,
+absence de retour, de chapitre 14, de nouvelle fenêtre et secrets réservés sont
+contrôlés. La comparaison textuelle complémentaire ne remplace pas ce contrat brut.
+
+`import_chapitre13_support.py` inverse uniquement le sommaire/chapitre 13 et
+les trois phrases de rire autorisées du 12. Tous les octets antérieurs retrouvent
+le SHA-256 **ed58cc39…**, relevé dans le tar préimport
+`/tmp/opencode/import-suite-30-11/avant.tar`, jamais depuis le résultat.
+Le tar n'est pas requis à l'exécution permanente. Les empreintes et fixtures
+historiques sont inchangées ; DEC-239 et la recette 8–12 s'appliquent à cette
+projection. L'ajout narratif illicite de la mutation historique reste placé
+avant la frontière du nouveau chapitre, pas dans son corps projeté séparément.
+Les contrats courants exigent treize chapitres et 207 sections ; les interdictions
+du 13 et effectifs des rubriques ci-dessous décrivent leurs lots historiques.
+
+`test_continuite_chapitre13.py` contrôle indépendamment les premières sections
+actives des quatre référentiels : accessoires ACC001 retiré/conservé et ACC002
+porté, liens avec les états d'Hasol, absence de statistiques et d'emplacement
+runique inventés ; Yoon connaît les cauchemars des deux sœurs sans explication
+de Vision ni transfert déduit à Steve/Ray/Zio ; procès en attente au 13 et verdict
+réservé au futur 14 ; préparatifs sans gains, raid nouveau ni groupe admissible
+créé avec Ray et deux Astrales. Assertions sur lignes/sections bornées et marqueurs
+sémantiques, pas empreinte intégrale des documents. Les mutations en mémoire
+doivent échouer sans toucher au manuscrit, aux références ou aux dérivés.
+
+Exécution ciblée après stabilisation des sources :
+
+```sh
+PYTHONPATH=tests python3 -m unittest test_import_chapitre13 test_continuite_chapitre13 test_import_20261130 test_import_livre_ii -v
+```
+
+La recette globale reste à exécuter par l'orchestrateur ; ces contrats ne
+constituent ni une validation visuelle ni une autorisation de publication.
+
 ## Harmonisation Griffon d'Argent — DEC-239
 
 `test_import_20261130.py` conserve les preuves historiques et ajoute quatre

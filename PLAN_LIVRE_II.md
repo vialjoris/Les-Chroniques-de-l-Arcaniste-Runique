@@ -2,10 +2,10 @@
 
 ## Suite prioritaire — chapitre 13 validé, DEC-240–245
 
-**État documentaire ; import et recette à attester séparément.** Dernière version
+**Import local et recette achevés : 143 tests réussis sur sources stables.** Dernière version
 `docs/conversation/30_11_2026_2.txt:5656–7010`, **18 sections**, « La liberté
 retrouvée », validation auteur **7025**. Import local autorisé, pas rédaction
-du 14, commit/push ou publication. Cible attendue : 13 chapitres / 207 sections /
+du 14, commit/push ou publication. État contrôlé : 13 chapitres / 207 sections /
 199 fenêtres / 398 SVG. [Manifeste](docs/reception_suite_30_11_2026.md).
 
 - **13, vie 10 sans retour :** départ Hasol 34 / Ténébria 38, installation après
@@ -14,7 +14,7 @@ du 14, commit/push ou publication. Cible attendue : 13 chapitres / 207 sections 
   scène des deux princesses. Anneau Ray retiré/conservé, anneau Orven porté ;
   projets de raids seulement. Naissance de la fille de Yoon et Steve, cauchemar,
   avertissement, sauvetage, fleurs, confidence des deux sœurs ; témoins contre Zio.
-- **DEC-245 local :** Ray Mage de feu Commun, trois libellés du 13 à corriger ;
+- **DEC-245 local appliquée :** Ray Mage de feu Commun, trois libellés du 13 corrigés ;
   trois rires concernés de Ténébria au 12 deviennent sourire/amusement pour
   préserver le premier éclat au 13. Pas autre révision.
 - **14 futur, aucun texte complet :** auteur 2523/2610 : coupable, sanction en

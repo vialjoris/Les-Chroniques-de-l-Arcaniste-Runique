@@ -41,6 +41,11 @@ def assert_chapter13(case, source, expected):
     parts = chapters(source)
     case.assertEqual(list(parts), list(range(1, 14)))
     body = parts[13]
+    raw_expected = expected.replace(f"# **{TITLE}**\n", f"## {TITLE}\n", 1)
+    raw_expected, count = re.subn(r"^## \*\*([IVX]+\.[^\n]+)\*\*$",
+                                  r"### \1", raw_expected, flags=re.M)
+    case.assertEqual(count, 18, "Seuls les dix-neuf titres changent de présentation")
+    case.assertEqual(body, raw_expected, "Corps brut distinct de la finale validée")
     case.assertEqual(normalized(body), normalized(expected))
     case.assertEqual(re.findall(r"^### ([IVX]+)\.", body, re.M),
                      "I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII".split())
@@ -106,6 +111,8 @@ class ImportChapitre13Tests(unittest.TestCase):
             "chapitre dupliqué": chapter + "\n" + chapter,
             "annexe 14": chapter + "\n## Chapitre 14 — Non autorisé\n",
             "commentaire": chapter + "\n<!-- note de conversation -->\n",
+            "phrase masquée": chapter.replace("Elle avait sauvé sa filleule.",
+                                              "<span hidden>Elle avait sauvé sa filleule.</span>", 1),
             "Vision révélée": chapter.replace("De mystérieux cauchemars", "La Rune de Vision", 1),
             "classe Iseria": chapter + "\nIseria est Prophète.\n",
         }

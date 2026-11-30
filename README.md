@@ -8,8 +8,8 @@ Projet de roman de fantasy LitRPG en **trilogie**. Les livres I et II sont prév
 
 ## Documents de référence
 
-**Suite locale du 30 novembre :** chapitre 13 « La liberté retrouvée » validé,
-import autorisé, **recette à attester séparément**. Cible attendue : 13 chapitres /
+**Suite locale du 30 novembre :** chapitre 13 « La liberté retrouvée » validé
+et intégré, **143 tests réussis sur sources stables**. État contrôlé : 13 chapitres /
 207 sections / 199 fenêtres / 398 SVG ; le bilan 12/189 ci-dessous reste celui
 du lot précédent. Aucun 14 complet transmis ni rédaction nouvelle, commit/push
 ou publication autorisés. [Réception et manifeste](docs/reception_suite_30_11_2026.md),

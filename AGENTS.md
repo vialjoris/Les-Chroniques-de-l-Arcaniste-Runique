@@ -4,9 +4,9 @@
 intégralement (7 046 lignes). Un seul nouveau chapitre : **13 « La liberté
 retrouvée », 5656–7010, 18 sections, validé 7025**. Import local autorisé par la
 nouvelle demande ; pas rédaction du 14, commit/push ou publication. Vie 10,
-départ Hasol 34 / Ténébria 38 ; aucun retour. **État documentaire, import et
-recette à attester séparément** : cible 13 chapitres / 207 sections / 199 fenêtres
-/ 398 SVG attendue, pas contrôlée par cette note. Manifeste :
+départ Hasol 34 / Ténébria 38 ; aucun retour. **Import local et recette achevés :
+13 chapitres / 207 sections / 199 fenêtres / 398 SVG ; 143 tests réussis**,
+dérivés des deux livres et lecteur du I à jour sur sources stables. Manifeste :
 `docs/reception_suite_30_11_2026.md` ; clôture indépendante :
 `docs/controle_suite_30_11_2026.md`. Sauvegarde fournie :
 `/tmp/opencode/import-suite-30-11/avant.tar`. Les interdictions du 13 et bilans
@@ -17,7 +17,9 @@ Ray reste **Mage de feu Commun**, remplacer les trois « Stratège runique » du
 13 (source 6224, 6282, 6484). Réponse **« Retoucher le chapitre 12 »** : trois
 rires concernés de Ténébria au 12 deviennent sourire/amusement ; conserver le
 premier éclat de rire et sa confidence du soir au 13. Aucun autre changement de
-prose, archives intactes ; application non attestée par cette note.
+prose, archives intactes ; application contrôlée indépendamment et journalisée
+dans la note de clôture. Aucun commit/push exécuté par les agents ; un commit
+extérieur `2d207ed` est survenu pendant le travail, sans annulation de cet état.
 
 **Continuité de la suite :** Ténébria adulte autonome, Ray déjà connu au raid,
 romance non officialisée ; Zio torturé et procès en attente au 13. Fille de Yoon
