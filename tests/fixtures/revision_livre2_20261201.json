@@ -1,0 +1,283 @@
+{
+  "provenance": {
+    "snapshot": "/tmp/opencode/application-propositions-livre2-2026-12-01/avant.tar",
+    "source_member": "livre_2_le_vertige_des_vies_oubliees.md",
+    "document_member": "docs/revision_editoriale_livre_2_2026_12_01.md",
+    "approved_document_sha256": "83362c6f4697ad26d9af2bee1181b12a95a740f0300a2fffc2cdeae5418f6191",
+    "positions": "caractères Unicode, origine zéro ; empreintes des octets UTF-8"
+  },
+  "proposal_ids": [
+    "A01",
+    "A02",
+    "A03",
+    "A04",
+    "A05",
+    "A06",
+    "A07",
+    "A08",
+    "A09",
+    "A10",
+    "A11",
+    "B02",
+    "B01",
+    "B03",
+    "B04",
+    "B05",
+    "B06",
+    "B06",
+    "B07",
+    "C01",
+    "C02",
+    "C03",
+    "C09",
+    "C04",
+    "C05",
+    "C06",
+    "C07",
+    "C08",
+    "D02",
+    "D03",
+    "D01",
+    "D05",
+    "D04",
+    "D06",
+    "D07",
+    "D08",
+    "D09",
+    "D10"
+  ],
+  "stage": {
+    "before_sha256": "b2bd15581116d37ae12d0d658f5422d7a17e8e0ca639c8d1e363953d3e10e01d",
+    "after_sha256": "565db7341027917b28012c1cccd25576042b5fcfc91339a9efe0ce5a01f39d7e",
+    "edits": [
+      {
+        "before_start": 6773,
+        "after_start": 6773,
+        "before": "Au moins, j'aurai toujours eux.",
+        "after": "Au moins, ils seront toujours là."
+      },
+      {
+        "before_start": 15869,
+        "after_start": 15871,
+        "before": "Elle favorisa un instant son imagination.",
+        "after": "Un instant, elle imagina les possibilités de ce pouvoir."
+      },
+      {
+        "before_start": 28118,
+        "after_start": 28135,
+        "before": "— La compétence est déjà disponible, mais votre niveau actuel ne vous permet pas encore de manier personnellement une telle arme.\n\n— Je sais.\n\n— Nous allons donc adapter votre formation afin de faciliter votre progression jusqu'au niveau dix.",
+        "after": "— Nous allons donc adapter votre formation afin de faciliter votre progression jusqu'au niveau dix."
+      },
+      {
+        "before_start": 52548,
+        "after_start": 52422,
+        "before": "— Nous souhaitons toujours découvrir les possibilités d'Aura runique lorsqu'Hasol manie elle-même une arme imprégnée.\n\n— Et nous pourrons le faire lorsqu'elle atteindra le niveau dix, répondit Elric. L'imprégnation est déjà possible, mais pas cet usage personnel. Toutefois, se précipiter sans considérer ses autres compétences serait une erreur.",
+        "after": "— Nous souhaitons toujours découvrir les possibilités d'Aura runique lorsqu'Hasol manie elle-même une arme imprégnée.\n\n— Nous gardons cet objectif, répondit Elric. Mais se précipiter sans considérer ses autres compétences serait une erreur."
+      },
+      {
+        "before_start": 136780,
+        "after_start": 136548,
+        "before": "Les enseignants étudièrent ensuite **Flèche du Néant**. Samia banda son arc ; une énergie de Ténèbres enveloppa la flèche avant son tir. L'attaque active exigeait bien l'arc. Ses dégâts, son coût et les autres paramètres ne furent pas chiffrés pendant cette présentation.",
+        "after": "Les enseignants étudièrent ensuite **Flèche du Néant**. Samia banda son arc ; une énergie de Ténèbres enveloppa la flèche avant son tir. L'arc était indispensable à cette attaque active."
+      },
+      {
+        "before_start": 138254,
+        "after_start": 137937,
+        "before": "La rencontre officielle entre Hasol et Yoon fut organisée peu après leur Révélation.",
+        "after": "La rencontre officielle entre Hasol et Yoon fut organisée peu après la Révélation de Yoon."
+      },
+      {
+        "before_start": 157457,
+        "after_start": 157146,
+        "before": "Le monstre était puissant.\n\nSes attaques obligeaient régulièrement Elric à reculer.\n\nPlusieurs fois, Hasol dut interrompre son offensive pour éviter de s'exposer.\n\nMais progressivement, ils trouvèrent un rythme.\n\nElric absorbait ou détournait les attaques les plus dangereuses.\n\nHasol exploitait les ouvertures.\n\nYoon soutenait le groupe et utilisait ses sorts lorsqu'elle disposait d'une position suffisamment sûre.",
+        "after": "La puissance du monstre se mesurait aux reculs d'Elric. Plusieurs fois, Hasol dut interrompre son offensive pour éviter de s'exposer.\n\nPeu à peu, elle trouva sa place dans ce rythme : Elric absorbait ou détournait les attaques les plus dangereuses ; elle exploitait les ouvertures. Yoon soutenait le groupe et utilisait ses sorts lorsque sa position le lui permettait sans danger."
+      },
+      {
+        "before_start": 175868,
+        "after_start": 175521,
+        "before": "Hasol soupira.\n\n— Je m'en doutais…\n\nLe mentor sourit.",
+        "after": "Hasol retint un sourire.\n\n— Vous n'alliez tout de même pas nous laisser partir sans vos recommandations.\n\nLe mentor sourit."
+      },
+      {
+        "before_start": 224016,
+        "after_start": 223739,
+        "before": "Malgré le nombre considérable de démons qu'Hasol éliminait personnellement, sa classe astrale nécessitait qualitativement davantage d'expérience, à niveau égal, que les classes de rareté inférieure. Aucune table ne lui permettait d'en déduire un écart exact.",
+        "after": "Malgré le nombre considérable de démons qu'Hasol éliminait personnellement, sa classe astrale exigeait, à niveau égal, davantage d'expérience que les classes de rareté inférieure. Elle ne pouvait pas chiffrer cet écart."
+      },
+      {
+        "before_start": 266920,
+        "after_start": 266604,
+        "before": "Elle finit par s'endormir contre sa mère.\n\nIseria déposa délicatement un coussin sous sa tête et la recouvrit d'une couverture.\n\nElle observa sa fille pendant plusieurs minutes.\n\nSon sourire avait disparu.",
+        "after": "Hasol finit par s'endormir contre sa mère.\n\nIseria déposa délicatement un coussin sous sa tête et la recouvrit d'une couverture. Pendant plusieurs minutes, elle resta à observer sa fille. Son sourire avait disparu."
+      },
+      {
+        "before_start": 293685,
+        "after_start": 293378,
+        "before": "Elle réfléchit quelques instants.\n\nPuis elle releva les yeux vers lui.\n\n— Si tu es d'accord… Soyons fiancés, dans un premier temps.\n\nRay resta bouche bée.\n\n— Fiancés ?\n\n— Oui. On n'est pas obligés de se marier demain, non plus !\n\n— Non, évidemment !\n\n— On pourrait prendre notre temps. Continuer à faire ce qu'on aime ensemble et voir où tout cela nous mène.",
+        "after": "Elle réfléchit quelques instants. Elle n'avait pas trouvé toutes ses réponses. Mais elle avait envie de découvrir la suite avec lui, pas de lui demander de l'attendre à l'écart de sa vie.\n\nElle releva les yeux vers lui.\n\n— Si tu es d'accord… Soyons fiancés, dans un premier temps.\n\nRay resta bouche bée.\n\n— Fiancés ?\n\n— Oui. Ça ne veut pas dire que je n'ai plus de questions. Mais je voudrais qu'on prenne ce temps ensemble. On n'est pas obligés de se marier demain, non plus !\n\n— Non, évidemment !\n\n— On pourrait continuer à faire ce qu'on aime ensemble et voir où tout cela nous mène."
+      },
+      {
+        "before_start": 323568,
+        "after_start": 323489,
+        "before": "— Samia est restée derrière pour nous laisser le temps de fuir…\n\nIl baissa les yeux.\n\n— Elle m'avait promis de m'apprendre à tirer à l'arc.\n\nIl baissa les yeux.\n\n— J'ai perdu le mien.",
+        "after": "— Samia est restée derrière pour nous laisser le temps de fuir…\n\nIl baissa les yeux.\n\n— Elle m'avait promis de m'apprendre à tirer à l'arc. J'ai perdu le mien."
+      },
+      {
+        "before_start": 329882,
+        "after_start": 329779,
+        "before": "Zio sourit avant de s'approcher de Ray.\n\n— Comment vas-tu ?\n\n— Très bien… Et toi ?\n\n— Pas de quoi me plaindre.\n\nRay demeura silencieux quelques instants.\n\nComment Hasol avait-elle pu savoir que Zio participerait à cette expédition ?",
+        "after": "Zio sourit avant de s'approcher de Ray.\n\n— Comment vas-tu ?\n\n— Très bien… Et toi ?\n\n— Pas de quoi me plaindre.\n\nRay demeura silencieux. Hasol avait annoncé la venue de Zio sans même lui avoir parlé. Et le voici, appelé par le directeur, comme il venait de l'expliquer à Yoon.\n\nComment avait-elle pu le savoir ?"
+      },
+      {
+        "before_start": 389435,
+        "after_start": 389410,
+        "before": "— Il semblerait que tu avais raison.",
+        "after": "— Tu avais raison, semble-t-il."
+      },
+      {
+        "before_start": 390457,
+        "after_start": 390427,
+        "before": "Hasol tenta de sourire.\n\nElle resta auprès de lui une bonne partie de la journée.\n\nMais son état ne s'améliora pas.\n\nEn fin d'après-midi, Orven finit par s'endormir.",
+        "after": "Hasol tenta de sourire.\n\nElle resta auprès de lui une bonne partie de la journée. Les heures passaient sans que son état s'améliore.\n\nEn fin d'après-midi, Orven finit par s'endormir."
+      },
+      {
+        "before_start": 391960,
+        "after_start": 391947,
+        "before": "— Il toussait ?\n\n— Oui… Pourquoi ?\n\n— Mais pourquoi ne m'en as-tu pas parlé ? Une simple infusion aurait suffi à le soigner !",
+        "after": "— Il toussait ?\n\n— Oui… Pourquoi ?\n\n— Mais pourquoi ne m'en as-tu pas parlé ? Une simple infusion, donnée à temps, aurait suffi à le soigner !"
+      },
+      {
+        "before_start": 408939,
+        "after_start": 408943,
+        "before": "*Pourquoi l'empereur s'intéresserait-il à l'atelier de maître Orven ?*",
+        "after": "*Un ordre impérial… Pourquoi s'intéresser à l'atelier de maître Orven ?*"
+      },
+      {
+        "before_start": 411623,
+        "after_start": 411629,
+        "before": "— Un impôt impayé. Il a dû cesser de travailler quelque temps à cause de ses problèmes de santé. Mais ce que je ne comprends pas, c'est que la saisie a été ordonnée par l'empereur lui-même !",
+        "after": "— Un impôt impayé. Il a dû cesser de travailler quelque temps à cause de ses problèmes de santé. Mais l'avis porte la mention « Par ordre impérial ». Pourquoi l'empereur s'intéresserait-il à son atelier ?"
+      },
+      {
+        "before_start": 425171,
+        "after_start": 425191,
+        "before": "Hasol récupéra le mouchoir.\n\nElle aurait tellement aimé lui expliquer.\n\nMais que pouvait-elle bien lui dire ?\n\nQue son père était apparu dans l'un de ses cauchemars ?\n\nQu'elle aurait peut-être pu empêcher sa mort ?\n\nHasol passa doucement ses bras autour de son amie.\n\n— Je suis vraiment désolée, Samia…\n\nSamia posa sa tête contre son épaule.\n\nLes deux jeunes femmes restèrent ainsi de longues minutes.",
+        "after": "Hasol récupéra le mouchoir. Elle aurait tellement aimé lui expliquer son cauchemar, et cette pensée qui la rongeait : elle aurait peut-être pu empêcher la mort de Zéphyr.\n\nMais que pouvait-elle bien lui dire ?\n\nElle passa doucement ses bras autour de son amie.\n\n— Je suis vraiment désolée, Samia…\n\nSamia posa sa tête contre son épaule.\n\nLes deux jeunes femmes restèrent ainsi de longues minutes."
+      },
+      {
+        "before_start": 435547,
+        "after_start": 435561,
+        "before": "Elle se remémora la conversation entre son père et Elric.\n\n*Les monts de Valdren !*\n\nHeureusement que monsieur Arowell était apparu dans son cauchemar. Sans cette conversation, elle n'aurait jamais su dans quelles montagnes son père allait perdre la vie.",
+        "after": "Elle se remémora la conversation entre son père et Elric.\n\n*Les monts de Valdren !*\n\nSans monsieur Arowell, elle n'aurait pas su dans quel massif son père comptait se rendre."
+      },
+      {
+        "before_start": 622633,
+        "after_start": 622567,
+        "before": "Yoon resta bouche bée.\n\n— Quarante-quatre cercles ?! Plus de cent mille points de vie ?! Mais quand est-ce que tu vas t'arrêter ?\n\n— Pourquoi devrais-je m'arrêter ? répondit Hasol en riant.\n\nRay examina attentivement sa fiche.\n\n— Vingt-deux mille quatre cent trente points de Puissance arcanique… Et huit cent onze de Vitesse !\n\n— Pas mal, hein ?\n\nYoon secoua la tête.\n\n— Et dire que le Système considère toujours que tu as une classe de soutien…\n\nHasol éclata de rire.",
+        "after": "Yoon relut la fiche.\n\n— Quarante-quatre cercles… Plus de cent mille points de vie. Tu comptes t'arrêter un jour ?\n\n— Je n'en vois pas la raison, répondit Hasol en riant.\n\nRay se pencha à son tour sur les caractéristiques.\n\n— Vingt-deux mille quatre cent trente points de Puissance arcanique… Et huit cent onze de Vitesse !\n\n— Pas mal, hein ?\n\nYoon secoua la tête.\n\n— C'est le mot « soutien » que je vais finir par ne plus comprendre.\n\nHasol éclata de rire."
+      },
+      {
+        "before_start": 707001,
+        "after_start": 706922,
+        "before": "Zio consulta ses réserves de Mana.\n\nIl avait épuisé ses dernières ressources en protégeant les chasseurs blessés, mais surtout sa sœur. À plusieurs reprises, il avait utilisé ses compétences de protection alors qu'elle n'était pas directement menacée.\n\nSa tendance à vouloir la protéger de manière excessive avait fini par lui coûter le Mana nécessaire à l'activation de son ultime compétence.\n\nIl serra les dents.\n\n— Si seulement j'avais été plus raisonnable…",
+        "after": "Zio consulta ses réserves de Mana.\n\nIl revit les chasseurs blessés sous la lumière du démon, puis Yoon, hors de portée d'une attaque devant laquelle il avait pourtant dressé son rempart.\n\nIl serra les dents.\n\n— J'aurais dû t'écouter, Ray…"
+      },
+      {
+        "before_start": 722532,
+        "after_start": 722231,
+        "before": "L'Arcaniste croisa les bras.\n\n— Il commence sérieusement à m'énerver, celui-là ! Je vais voir mamie ! Cette fois, il va m'entendre !\n\nHasol récupéra précipitamment ses affaires avant de quitter la pièce.",
+        "after": "L'Arcaniste croisa les bras.\n\n— Elle souhaite nous rencontrer et il le lui interdit… Je vais voir mamie. Je ne veux pas en rester là.\n\nHasol récupéra ses affaires et quitta la pièce."
+      },
+      {
+        "before_start": 765959,
+        "after_start": 765637,
+        "before": "— Oh là là…\n\nHasol se rapprocha de Ténébria pour examiner plus attentivement son équipement.\n\n— Vingt-deux runes légendaires, toutes à six étoiles et toutes à +15 ! Mais tu te rends compte de la valeur de ton équipement ?!\n\n— Je suppose qu'elle est assez élevée.\n\n— Assez élevée ?!\n\nHasol se tourna vers Samia.\n\n— Tu as vu ses runes ?!\n\n— Oui, Hasol.\n\nSamia connaissait suffisamment son amie pour savoir qu'elles risquaient de passer une bonne partie de l'après-midi à parler d'artisanat runique.",
+        "after": "Hasol se rapprocha de Ténébria pour examiner son équipement.\n\n— Vingt-deux runes légendaires, toutes à six étoiles et toutes à +15… Je crois que je pourrais passer l'après-midi à les regarder.\n\n— Elles ont tant de valeur ?\n\n— Énormément.\n\nHasol se tourna vers Samia.\n\n— Je vais essayer de faire vite.\n\n— Je ne te crois pas, répondit Samia."
+      },
+      {
+        "before_start": 778714,
+        "after_start": 778235,
+        "before": "Yoon contempla Ray, puis Hasol.\n\n— Oh non… Ils sont trois, maintenant !\n\n— Trois quoi ? demanda Hasol.\n\n— Trois passionnés de caractéristiques ! On ne va plus jamais réussir à avoir une conversation normale !\n\nHasol et Ray éclatèrent de rire.\n\nTénébria esquissa un léger sourire.",
+        "after": "Yoon contempla Ray, puis Hasol.\n\n— Je vous préviens : si nous devons examiner une autre fiche, je m'assieds.\n\n— Nous avons presque fini, assura Hasol.\n\n— C'est ce que vous dites toujours.\n\nHasol et Ray éclatèrent de rire.\n\nTénébria esquissa un léger sourire."
+      },
+      {
+        "before_start": 817075,
+        "after_start": 816575,
+        "before": "— Je l'ai trouvé beaucoup plus facile que le Démon stellaire.\n\nRay rejoignit les deux jeunes femmes.\n\n— Il était surtout bien plus adapté à ta manière de combattre.\n\n— Pourtant, ils étaient tous les deux de niveau soixante-dix…\n\n— Le niveau d'un adversaire ne suffit pas à déterminer les difficultés qu'un chasseur rencontrera face à lui.\n\nHasol baissa les yeux.\n\n— Ténébria était beaucoup plus puissante que moi à distance. Mais face à celui-ci, elle ne pouvait même pas utiliser correctement ses compétences…\n\nSamia acquiesça.\n\n— Les circonstances de son affrontement lui étaient particulièrement défavorables.",
+        "after": "— Je l'ai trouvé beaucoup plus facile que le Démon stellaire.\n\nRay rejoignit les deux jeunes femmes.\n\n— Il venait à ta rencontre. Tu n'avais plus à le poursuivre.\n\n— Pourtant, ils étaient tous les deux de niveau soixante-dix…\n\nHasol baissa les yeux.\n\n— Ténébria était beaucoup plus puissante que moi à distance. Mais face à celui-ci, elle ne pouvait même pas utiliser correctement ses compétences…\n\nSamia acquiesça sans rien ajouter."
+      },
+      {
+        "before_start": 818244,
+        "after_start": 817565,
+        "before": "— C'est étrange… J'ai trouvé ce boss bien plus facile à affronter que le Démon stellaire. Pourtant, ils étaient tous les deux de niveau soixante-dix.\n\n— Leurs compétences étaient différentes ?\n\n— Complètement ! Celui-ci pouvait se téléporter directement auprès de ses adversaires. C'était particulièrement dangereux pour les mages, mais pour moi, ce n'était pas vraiment un problème. Je combats déjà au corps à corps.",
+        "after": "— Je pensais être soulagée en rentrant…\n\n— Qu'est-ce qui te tourmente, ma chérie ?\n\n— Ce démon venait droit sur nous. À l'épée, je pouvais lui répondre. Pour une mage, c'était autre chose…"
+      },
+      {
+        "before_start": 837060,
+        "after_start": 836152,
+        "before": "Elle comprenait enfin pourquoi la disparition de Ténébria l'avait autant affectée.\n\nCette étrange impression d'avoir perdu une personne essentielle à sa vie n'était pas sans fondement.\n\nElle avait perdu sa propre sœur.",
+        "after": "Elle repensa à leur promesse de combattre ensemble de nouveau, puis aux larmes de sa mère.\n\nÀ ce chagrin s'ajoutait désormais tout ce qu'elles n'avaient pas vécu ensemble.\n\nElle avait perdu sa propre sœur."
+      },
+      {
+        "before_start": 877052,
+        "after_start": 876131,
+        "before": "Elle en comprenait désormais la véritable raison.\n\nSans le savoir, elle avait été l'obstacle qui l'empêchait de vivre auprès de sa propre sœur.\n\nElle comprenait d'autant mieux sa frustration maintenant qu'elle avait elle-même retrouvé Hasol.\n\n— Finalement… Nous étions tous les deux prisonniers de ses décisions.",
+        "after": "Depuis qu'elle avait retrouvé Hasol, Ténébria savait ce que représentait pour Zio le temps qu'il n'avait pas pu passer auprès de Yoon.\n\n— Finalement… Nous étions tous les deux prisonniers de ses décisions."
+      },
+      {
+        "before_start": 930664,
+        "after_start": 929636,
+        "before": "Ténébria hésita quelques instants.\n\n— Dans ce cas, nous avons un accord.\n\nCarmela contempla sa petite-fille.\n\nElle aurait préféré que Ténébria n'accepte aucun nouvel engagement envers la famille impériale.\n\nCependant, elle savait à quel point cette dernière tenait à obtenir la libération du Gardien.\n\nPour la première fois, Ténébria venait de contraindre l'empereur à céder sans avoir eu besoin d'utiliser sa puissance.\n\nElle avait découvert l'une de ses plus grandes faiblesses.",
+        "after": "Ténébria hésita quelques instants. Zio serait libre ; elle conserverait les obligations de son titre. L'empereur lui permettait néanmoins de continuer à vivre auprès de ses parents.\n\n— Dans ce cas, nous avons un accord.\n\nCarmela contempla sa petite-fille.\n\nElle aurait préféré que Ténébria n'accepte aucun nouvel engagement envers la famille impériale.\n\nCependant, elle savait à quel point cette dernière tenait à obtenir la libération du Gardien.\n\nPour la première fois, Ténébria venait de contraindre l'empereur à céder sans avoir eu besoin d'utiliser sa puissance. Mais elle restait officiellement une princesse de l'Empire."
+      },
+      {
+        "before_start": 940853,
+        "after_start": 939972,
+        "before": "— Je commençais à me demander si tu m'avais oubliée.",
+        "after": "— Je commençais à me demander si tu m'avais oublié."
+      },
+      {
+        "before_start": 945319,
+        "after_start": 944437,
+        "before": "— Ma chérie, tu as trente-quatre ans et ta sœur en a trente-huit. Vous n'avez plus vraiment le temps de passer de longues années à flirter !\n\nTénébria rougit légèrement.\n\n— Je ne pensais pas avoir à subir une telle pression en venant vivre auprès de vous…\n\n— Oh, ne t'inquiète pas, ma chérie. Je plaisante ! Vous êtes parfaitement libres de prendre votre temps.\n\nIseria marqua une courte pause avant d'ajouter avec un sourire malicieux :\n\n— Mais pas trop quand même, la nature n'attend pas !",
+        "after": "— Ma chérie, tu as trente-quatre ans et ta sœur en a trente-huit. Je peux bien vous taquiner un peu !\n\nTénébria rougit légèrement.\n\n— Je ne pensais pas avoir à subir un tel interrogatoire en venant vivre auprès de vous…\n\n— Oh, ne t'inquiète pas, ma chérie. Je plaisante ! Vous êtes parfaitement libres de prendre votre temps.\n\nIseria marqua une courte pause avant d'ajouter avec un sourire malicieux :\n\n— Je ne vais tout de même pas m'interdire d'espérer !"
+      },
+      {
+        "before_start": 952956,
+        "after_start": 952039,
+        "before": "Ténébria comprit immédiatement le piège dans lequel elle s'était enfermée.",
+        "after": "Assumer les obligations de son titre. Elle avait accepté ces mots pour libérer Zio ; l'empereur les lui opposait maintenant pour lui imposer un époux."
+      },
+      {
+        "before_start": 970285,
+        "after_start": 969444,
+        "before": "Samia leur raconta difficilement les événements.\n\nMalgré son expérience, elle avait rencontré d'importantes difficultés durant l'expédition. Son style de combat à distance s'était révélé particulièrement peu adapté aux conditions de l'affrontement.\n\nElle avait assisté, impuissante, à la mort de ses compagnons.",
+        "after": "Samia baissa les yeux.\n\n— Même avec mon expérience, j'ai eu beaucoup de mal… Le combat à distance était si peu adapté à cet affrontement…\n\nElle resta un instant silencieuse.\n\n— J'ai vu mourir mes compagnons sans pouvoir les sauver."
+      },
+      {
+        "before_start": 973090,
+        "after_start": 972169,
+        "before": "Son amie avait failli mourir.\n\nElle avait perdu tous ses compagnons.\n\nElle souffrait depuis plusieurs semaines.\n\nEt Hasol n'en savait absolument rien.\n\nElle qui avait la chance de pouvoir encore profiter de ses deux parents, qui venait de retrouver une grande sœur aimante, avait complètement oublié la solitude de son amie.",
+        "after": "Samia avait failli mourir, perdu tous ses compagnons, souffert pendant des semaines sans qu'Hasol en sache rien. Hasol avait encore ses deux parents ; elle venait de retrouver sa sœur. Dans ce bonheur, elle avait oublié combien son amie était seule."
+      },
+      {
+        "before_start": 991268,
+        "after_start": 990272,
+        "before": "Elle se souvenait désormais de toutes les années qu'elle avait passées auprès de lui.\n\nPas seulement de celles de cette existence.\n\nDe toutes les autres également.\n\nElle se souvenait de chaque leçon.\n\nDe chaque conversation.",
+        "after": "Toutes les années passées auprès de maître Orven lui revenaient, dans cette existence comme dans les autres.\n\nChaque leçon.\n\nChaque conversation."
+      },
+      {
+        "before_start": 995299,
+        "after_start": 994224,
+        "before": "Elle comprenait désormais pourquoi elle avait toujours éprouvé une affection particulière pour lui.\n\nPourquoi leurs mouvements étaient si naturellement coordonnés au combat.\n\nPourquoi sa condamnation l'avait autant affectée.\n\nPourquoi elle avait été incapable de l'abandonner lorsqu'il avait perdu ses capacités physiques.\n\nPourquoi elle appréciait autant sa compagnie.",
+        "after": "Son affection pour lui, leur coordination au combat, le bonheur de sa compagnie prenaient désormais un autre sens. Elle comprenait aussi la douleur de sa condamnation et pourquoi elle n'avait pu l'abandonner lorsqu'il avait perdu ses capacités physiques."
+      },
+      {
+        "before_start": 1006563,
+        "after_start": 1005373,
+        "before": "Sans le savoir, les deux sœurs partageaient désormais les souvenirs de leurs existences passées.",
+        "after": "Sans savoir ce qu'il en était pour l'autre, chacune des deux sœurs avait retrouvé les souvenirs de ses propres existences passées."
+      }
+    ]
+  }
+}

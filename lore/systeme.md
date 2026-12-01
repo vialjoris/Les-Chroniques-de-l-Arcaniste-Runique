@@ -1,30 +1,124 @@
 # Système LitRPG — Règles runiques
 
+## Fin du livre II — règles et savoirs prioritaires, 1er décembre 2026
+
+**Import local 14–16 et raccords ciblés du 13 réalisés ; fidélité et continuité
+revues, 168 tests réussis.** Source `docs/conversation/30_11_2026_2.txt`, dernières
+versions **7585–8441 / 17975–19553 / 24561–26217** ;
+[journal sourcé](../docs/continuite_fin_livre_2_2026_12_01.md).
+Les développements plus bas sont historiques pour les champs remplacés ici.
+
+### Vision et Mémoire parfaite : porteurs, déclencheur, limites
+
+- **Correction auteur 7461, validée 7556 : Ténébria n’a pas Vision et ne reçoit
+  pas de cauchemars prémonitoires.** Elle écoute et aide Hasol ; Yoon apprend
+  les cauchemars d’Hasol seulement. Aucun transfert de ce savoir aux autres
+  personnages ni nouvelle loi de divination.
+- **16 X, 25441–25483 :** Ténébria finit son **vingt millième livre** ; Hasol,
+  en ville avec Yoon, voit **Rune de Vision → Mémoire parfaite**, passive de
+  restauration intégrale des souvenirs. Pas compteur partagé de lectures,
+  maximum de visions ou neuvième utilisation réintroduits.
+- **16 XVII, 26071–26153 :** Ténébria reçoit également **Mémoire parfaite** à
+  son réveil final à vingt ans au palais, se souvient de sa famille et de Ray.
+  **Mécanisme d’obtention pour elle À DÉFINIR** : ni Vision antérieure, ni
+  transmission par Hasol, Croissance, sang ou partage automatique des pensées
+  déduits. La conclusion attribue la mémoire aux deux, pas l’omniscience.
+- Hasol récupère le souvenir du I, mariage et grossesse, puis comprend les
+  retours ; sa mémoire ne révèle ni le bébé déclencheur ni les secrets de clans
+  jamais appris. Ténébria retrouve ses souvenirs, pas tous les secrets d’Hasol.
+  Le nom/mécanisme de Vision reste secret du lecteur avant cette conclusion.
+
+### Ultime retour, révélation politique et absence de nouveaux barèmes
+
+- Souvenir du bébé **jamais né**, ventre actuel vide, douleur abdominale de la
+  dernière nuit du I ; instabilité puis activation temporelle, **12 DONG +
+  12 DING**. Retour à **seize ans**, matin de la Révélation, début de vie 13 ;
+  notification de destruction de la Rune temporelle au réveil. Hasol ne comprend
+  pas le logo Notos ni les raisons de l’activation/destruction. Aucun transport
+  de runes, anneaux, équipement, statistiques ou grossesse adulte inventé.
+- **Battement de cœur avant les deux promesses finales**, selon validation
+  23696/23720 ; ordre final confirmé à 26201–26209. Le raccord de placement
+  n’est plus ouvert. Bébé activant initialement la rune parce qu’il se sent en
+  danger (20901) : **secret d’auteur, à révéler au III**, pas savoir d’Hasol.
+- **16 IV, 24905–25019 :** prophétie d’un enfant sauvant le monde, divination au
+  service exclusif de la couronne sous peine de mort, enlèvement par Griffon
+  d’Argent, pacte de silence/remise d’un futur enfant astral et conflit ancien
+  Shun/Astrea sont expliqués aux filles. Cela ne révèle ni la **classe réelle
+  d’Iseria**, réservée au III, ni origine/transmission de Vision, ni histoire
+  exhaustive des clans.
+- Duo expérimenté Hasol/Ténébria à **50 points**, légal selon DEC-246 ; donjons
+  effectivement racontés aux 15 IX/16 V. Croissance Astrea reste conditionnée
+  au **même groupe**, compteurs propres ; progression évoquée sans nombres,
+  gains de cercles ou rétroactivité inventés. Plafonds cinq membres/cinquante
+  points inchangés, pas Ray ajouté au duo.
+- Sang astral + deux ensembles Vol de vie d’Hasol : **100 % des dégâts
+  effectivement infligés** rendus en PV, sans invulnérabilité ni dépassement du
+  maximum. Le conseil de Zio envisage un adversaire empêchant de se soigner,
+  **pas une nouvelle compétence chiffrée accordée à un ennemi**.
+- Rééducation puis rétablissement physique de Zio, enseignement choisi
+  exclusivement (auteur 24543, 16 VI) ; traumatisme/alcool/refus de combat de
+  Samia persistant (auteur 24516, 16 II–III). Ni guérison systémique instantanée,
+  passif médical, évolution de classe ni remplacement runique n’en découlent.
+
+### Donjons et préparation du III — précisions auteur 24045–24199
+
+Les donjons sont **à lieu fixe, bien documentés et contrôlés par les guildes** ;
+réapparitions infinies **à intervalles**, délai numérique non fixé. Ce rappel
+remplace les réserves anciennes sur le principe même de réapparition, sans
+donner accès libre, propriété automatique ou privatisation déjà obtenue.
+
+Le mécanisme particulier du boss invoquant exige de **le garder en vie et de
+laisser son piège actif** ; sa mort interrompt les invocations. Leur XP vaut
+**×0,5** celle d’un monstre classique comparable ; élimination personnelle,
+conditions de niveau et groupe commun restent applicables aux compteurs.
+Ni crédit collectif automatique, quota anti-farm, ratio d’XP supplémentaire ou
+délai de réapparition inventés. Le rappel auteur « tant que l’on tue pas le
+boss » ne supprime pas la condition du piège déjà établie.
+
+Au III, un autre ouvrage sur les portails et les rouges se trouve dans la
+bibliothèque où Ténébria avait trouvé le livre ouvrant la brèche. Expérience des
+orange, peur des rouges et volonté de réparer de Ténébria motivent l’optimisation
+des cercles ; **pas acquisition actuelle d’une nouvelle compétence, prédiction
+universelle des portails ou nouvelle courbe de progression**. Les futurs
+Héritage runique, fermeture et découverte âme/rareté restent distincts.
+
+## Accès aux donjons — précision prioritaire DEC-246
+
+**CANON, arbitrage direct local :** le minimum de trois membres s’applique au
+**cadre académique**, pas aux chasseurs expérimentés. Hasol et Ténébria sont
+expérimentées et peuvent effectuer des donjons en duo, pour **50 points**.
+Maximum cinq membres et cinquante points inchangé ; conditions de Croissance
+inchangées. Aucun seuil d’âge, de niveau ou de diplôme n’est fixé pour qualifier
+l’expérience. Les anciens rappels d’un minimum universel sont remplacés sur ce
+seul champ ; cela ne raconte aucune nouvelle expédition ni aucun gain.
+
 ## Suite du 30 novembre — limites du chapitre 13, DEC-240–245
 
 Texte validé `docs/conversation/30_11_2026_2.txt:5656–7010` (validation 7025),
 import/recette à attester séparément. **Aucune nouvelle règle ni fenêtre chiffrée.**
 Ray reste Mage de feu Commun selon l’arbitrage local « Mage », pas changement
 en Stratège. Les projets de raids et la coopération des Astrales ne modifient
-ni les points, ni le minimum de trois en donjon, ni les conditions de Croissance.
+ni les points, ni le minimum académique de trois, ni les conditions de Croissance.
 Le vol de vie était déjà expérimenté au 11 : aucune nouvelle acquisition.
 
 **Précision QA de réalisation (source 6474–6488) :** projets de **raids**, aucun
 gain ni entrée en donjon. Croissance Astrea exige le **même groupe**, pas seulement
 le même raid. Deux Astrales = 50 points/2 membres ; ajouter Ray dépasse 50 et le
-minimum donjon de trois membres reste applicable. Modalités concrètes ouvertes,
+minimum de trois concerne le cadre académique (DEC-246), pas ce duo expérimenté ;
 aucun groupe permanent déduit. La promesse de runes aux seize ans de la filleule
 (6620–6626) est un dialogue, pas une condition système d’équipement.
 
-Yoon apprend les cauchemars des deux sœurs, pas le nom/mécanisme de Vision.
-Leur origine reste ignorée ; aucun transfert de ce savoir à Steve, Ray ou Zio
-n’est déduit de la confidence 6874–6934.
+Yoon apprend les cauchemars **d’Hasol seule**, pas le nom/mécanisme de Vision.
+Ténébria n’a pas Vision ; correction auteur 7461 validée 7556, remplaçant la
+formulation des deux sœurs dans la confidence initiale 6874–6934. Origine ignorée,
+aucun transfert de ce savoir à Steve, Ray ou Zio déduit.
 Un drame évité ne crée pas de loi universelle de prédiction ou de comptage.
 Aucun compteur Vision, pouvoir médical, souvenir conscient du I, gain chiffré
 pendant les ellipses ou statistique d’anneau déduit. Le remplacement des deux
 accessoires est suivi dans `runes.md`, pas comme un changement d’emplacement.
-Les détails de divination absents du 13 final restent à placer ; aucun ajout
-de classe d’Iseria au II. Voir la [réception](../docs/reception_suite_30_11_2026.md).
+Les détails de divination absents du 13 final sont désormais reçus au **16 IV** ;
+aucun ajout de classe d’Iseria au II. Voir la [réception](../docs/reception_suite_30_11_2026.md)
+pour l’état du lot du 13, et l’addendum prioritaire pour la nouvelle suite.
 
 ## Règles actives — réception du 30 novembre 2026 et arbitrages locaux
 
@@ -33,7 +127,7 @@ de classe d’Iseria au II. Voir la [réception](../docs/reception_suite_30_11_2
 ### Classes, équipes et états datés
 
 - **Arbitrage local : Samia reste Marcheuse du voile de rang Commun jusqu’au III**, cinq points. La phrase du 9 la faisant déjà Astrale est remplacée ; ni nouvelle Révélation ni nouveau pouvoir déduit de sa colère. Exécutrice astrale reste au III.
-- Ray demeure **Mage de feu Commun**, cinq points, notamment au 10 niveau 62/douze cercles. Yoon légendaire vaut vingt points ; Hasol Astrale vingt-cinq ; Zio Rare dix ; les cinq = **65 points de raid**, pas une équipe permanente admissible à cinquante. Deux groupes distincts coopèrent au 10 ; minimum de trois en donjon inchangé. Ténébria Astrale vaut vingt-cinq points : 25+25 n’autorise pas une entrée en duo.
+- Ray demeure **Mage de feu Commun**, cinq points, notamment au 10 niveau 62/douze cercles. Yoon légendaire vaut vingt points ; Hasol Astrale vingt-cinq ; Zio Rare dix ; les cinq = **65 points de raid**, pas une équipe permanente admissible à cinquante. Deux groupes distincts coopèrent au 10 ; minimum académique de trois préservé. Ténébria Astrale vaut vingt-cinq points : le duo expérimenté Hasol/Ténébria est admis à 50 points selon DEC-246, pas l’ajout de Ray.
 - Hasol au 10 : **niveau 64, 44 cercles/44 runes +15**, 40 pièces 6★, quatre 5★ ; **8 Vol de vie / 8 Arcanique / 8 Vitesse / 8 Fatal / 4 Déchirure / 4 Énergie / 4 Gardien**, treize activations. Cadeaux d’Armin conservés ; pas troisième activation Fatal. Fiches, raretés et transitions matérielles ont pour source `runes.md` et `personnages.md`, sans recopier les affixes ici. Cet état ne fixe pas l’équipement de fin du II ni un réveil antérieur.
 
 ### Déchirure — ensemble établi aux portails violets
@@ -71,7 +165,7 @@ Avec **Sang astral et les deux ensembles Vol de vie d’Hasol**, celle-ci récup
 
 ### Divination, mémoire et restrictions mentales : information et mécanismes distincts
 
-- **Divination — CANON politique, 5002/5068 :** service exclusif de la couronne ; refus ou dissimulation volontaire passible de mort. Ne pas confondre ce régime avec une révélation technique de Vision ou un savoir omniscient. XI corrigée du 12 aborde le motif impérial ; **l’explication détaillée est réservée au futur 13**, sans scène rédigée ici.
+- **Divination — CANON politique, 5002/5068 :** service exclusif de la couronne ; refus ou dissimulation volontaire passible de mort. Ne pas confondre ce régime avec une révélation technique de Vision ou un savoir omniscient. XI corrigée du 12 aborde le motif impérial ; **l’explication détaillée est finalement reçue au 16 IV**, pas au 13 final, sans classe réelle d’Iseria révélée.
 - **Exception onirique du I — 6507/6530, validation 6562, reprise 27311–27363 :** Hasol voit le don de deux Énergie à Yoon jeune, scène étrangère à sa trajectoire consciente. Cela remplace l’inaccessibilité absolue de tout fragment du I **pour ce rêve seulement** ; elle ne reconnaît pas sa première vie et ne récupère ni mariage, ni mémoire complète, ni compréhension des retours. Conclusion Vision → Mémoire parfaite inchangée.
 - **Au 11 — 31069–31123, version finale 36978 et suivantes :** le temps figé et la focalisation auditive sur Yoon appartiennent au cauchemar. Remplace la proposition de conversation privée avant le raid ; pas pouvoir conscient de geler le monde ou d’écouter tout secret. Tristesse/geste au ventre sans souvenir conjugal identifié. L’accès à la scène impériale ne donne pas une omniscience générale. Secret lecteur de Vision maintenu jusqu’à la conclusion ; aucun compteur d’usages restauré.
 - **Emprise mentale — 41092–41150 et 42101–42207 :** nom établi du pouvoir d’Iseria appliqué à Armin **à sa demande/avec son accord**, restrictions levées par elle aux retrouvailles du 12 comme convenu. Il ne prenait pas conscience des indices rappelant Ténébria ; sa rancœur envers le Griffon persistait sans cause consciente. Cette application ne fixe ni coût, portée, durée universelle, liste d’autres cibles ni pouvoir général de falsifier toute mémoire ou fenêtre ; classe réelle d’Iseria toujours réservée au III.
@@ -139,7 +233,7 @@ L'activation révèle l'ascendance Shun de Yoon, non une nouvelle classe ; Ray d
 
 16088–16220 : la Rune temporelle préserve la descendance Notos menacée ; le bébé de Zio et Hasol est le déclencheur initial, face à la fausse couche imminente après la mort de Zio. Son âme reste attachée à Hasol, accompagne les vies avec leurs souvenirs ; il naîtra comme leur fils dans la dernière vie. Hasol ne découvre sa présence continue que grand-mère, par la parole de son petit-fils à la fin du III. Aucun savoir anticipé, grossesse actuelle au II ou transport de corps inventé. La proposition de condition initiale puis retours émotionnels autonomes (16145–16149) **reste non arbitrée** ; ne pas déduire un mécanisme universel de toutes les réactivations.
 
-Vision devient **Mémoire parfaite** en fin du II : l'abandon du compteur n'annule pas les 20 000 livres par Ténébria et la chaîne DEC-197/198. L'apport 16088 enrichit le bouleversement par tous les drames, souvenir du bébé en dernier et battement de cœur. **Raccord de placement À DÉFINIR** avec réveil final à seize ans, notification de destruction incomprise et répliques déjà validées : pas suppression implicite de l'une de ces clôtures. Mémoire parfaite donne les souvenirs connus, pas des secrets jamais appris ; l'âme du fils et le sens du battement restent révélés au III. Le statut « enfant sans devenir fixé » des notices antérieures est historique sur ce point.
+Vision devient **Mémoire parfaite** pour Hasol en fin du II : l'abandon du compteur n'annule pas les 20 000 livres par Ténébria et la chaîne DEC-197/198. Le raccord est désormais reçu dans le 16 : drames, souvenir du bébé en dernier, activation puis réveil final à seize ans et notification de destruction incomprise ; **battement de cœur avant les deux promesses** (23696/23720, 26201–26209). Mémoire parfaite est aussi affichée chez Ténébria à vingt ans, sans Vision antérieure ni mécanisme d’obtention fixé. Mémoire parfaite donne les souvenirs connus, pas des secrets jamais appris ; l'âme du fils et le sens du battement restent révélés au III. Le statut « enfant sans devenir fixé » des notices antérieures est historique sur ce point.
 
 ## Secrets des runes et clans — futur documentaire, DEC-199
 
@@ -278,7 +372,7 @@ Premier sort offensif direct d’Hasol au **niveau 40** : actif **Vent** neutre,
 
 ### Donjons et portails — CANON, DEC-111
 
-Donjons fixes, réexplorables et réinitialisés après mort du boss ; délai exact **À DÉFINIR**, 24 h provisoire. Minimum trois membres, maximum cinq et 50 points conservés ; contrôle économique sans propriété automatique. Sorties de monstres anormales, pas une fonction ordinaire.
+Donjons fixes, réexplorables et réinitialisés après mort du boss ; délai exact **À DÉFINIR**, 24 h provisoire. Minimum trois membres dans le cadre académique seulement (DEC-246) ; maximum cinq membres et 50 points conservés. Le duo expérimenté Hasol/Ténébria est admis. Contrôle économique sans propriété automatique. Sorties de monstres anormales, pas une fonction ordinaire.
 
 Portails imprévisibles, sans réinitialisation ; ouverture **48 h après manifestation**, prévision spécialisée **~10 h avant manifestation**, localisation initialement approximative. Mort du boss = fermeture, sans effacement des démons déjà sortis. Conditions d’entrée avant ouverture et effectif maximal **À DÉFINIR** ; les points ne sont pas des effectifs.
 
@@ -635,14 +729,14 @@ Second effet caché : lors d'un renforcement variable déclenché par une améli
 - Vers vingt-cinq ans, Œil runique contribue à la réputation artisanale et à des moyens financiers colossaux, suffisants pour financer des améliorations personnelles jusqu'à +15. La capacité à payer ne garantit ni la réussite de chaque tentative ni un travail illimité ; temps, Mana et fatigue restent applicables.
 - Œil révèle les types prédéterminés et le **résultat final exact à +15 si Hasol effectue les améliorations et atteint ce palier** (DEC-097). Il ne garantit pas la réussite des tentatives et ne change pas les types de secondaires. Les runes effectivement améliorées doivent être suivies individuellement, sans créer un inventaire futur chiffré absent des sources.
 
-## 12. Équipes et accès aux donjons — CANON DEC-035
+## 12. Équipes et accès aux donjons — CANON DEC-035/246
 
 - Une équipe compte au maximum cinq membres et cinquante points de classe. Les deux plafonds s'appliquent simultanément ; une place libre ne suffit pas si le budget de points est épuisé.
-- L'accès aux donjons demande **au minimum trois membres**. Les chasses extérieures en solo et en duo ne sont pas interdites par cette règle.
-- Le duo Hasol/Yoon (20 + 10 = 30 points) ne remplit pas ce minimum. L'adhésion de Ray **commun**, cinq points (DEC-036), porte le groupe à trois membres, 35/50, accès rendu possible sous cette condition d'effectif. Ne pas en déduire qu'il n'existe aucune autre condition de donjon.
+- Dans le **cadre académique**, l'accès aux donjons demande **au minimum trois membres** (DEC-246). Cette exigence ne s’applique pas aux chasseurs expérimentés : Hasol et Ténébria peuvent y entrer en duo, pour 50 points. Les chasses extérieures en solo et en duo ne sont pas interdites par cette règle ; aucun régime général d’entrée solitaire en donjon n’est fixé ici.
+- Lors des débuts du livre I, le duo Hasol/Yoon (20 + 10 = 30 points) ne remplit pas le minimum académique. L'adhésion de Ray **commun**, cinq points (DEC-036), porte le groupe à trois membres, 35/50, accès rendu possible sous cette condition d'effectif. Ne pas en déduire qu'il n'existe aucune autre condition de donjon.
 - Au livre I, Zio rare rejoint le trio au chapitre 11, quand Yoon termine l'Académie (DEC-067) : quatre membres, 45/50 (20 + 10 + 5 + 10). Samia, Éclaireuse commune, ajoute cinq points au chapitre 12 : cinq membres et 50/50. Dates précises à définir ; Zio n'est pas membre officiel dès sa première supervision.
 - **Nouvelles vies — CANON, DEC-078/080 :** Samia ne rejoint plus l'équipe principale. Lorsque Hasol Astrale, Yoon Rare, Zio Rare et Ray Commun sont réunis : 25 + 10 + 10 + 5 = **50/50 points et 4/5 membres**. La place restante ne permet pas un ajout à cinq points. Cette composition de référence n'impose pas les mêmes rencontres ou recrutements à chaque réincarnation ; Samia n'est pas effacée du récit et l'équipe du livre I reste inchangée.
-- Nature, contrôle et exceptions de la restriction de donjon, statut d'un accompagnateur extérieur et conséquences d'une perte de membre en cours d'expédition restent **À DÉFINIR**. Ne pas inventer verrou magique, sanction, partage d'XP ou règle de butin.
+- Modalités de contrôle du minimum académique, critères précis d’expérience, statut d'un accompagnateur extérieur et conséquences d'une perte de membre en cours d'expédition restent **À DÉFINIR**. Ne pas inventer verrou magique, sanction, partage d'XP ou règle de butin.
 
 ## 13. Éclaireuse et apprentissages d’Hasol — CANON DEC-037, racontés au 13 validé, DEC-105/109
 

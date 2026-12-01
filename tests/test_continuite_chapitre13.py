@@ -40,17 +40,18 @@ def assert_documentary_contract(case, documents):
     case.assertRegex(runes, r"n'occupent pas des emplacements runiques")
     case.assertRegex(compact(runes), r"Aucun affixe, rareté, étoile, amélioration, recalcul de statistiques")
     yoon = row(people, "Yoon")
-    case.assertRegex(yoon, r"Apprend les cauchemars prémonitoires des deux sœurs")
+    case.assertRegex(yoon, r"Apprend les cauchemars prémonitoires d'Hasol seule")
     case.assertRegex(yoon, r"pas le nom/mécanisme de Vision")
-    case.assertRegex(system, r"Yoon apprend les cauchemars des deux sœurs, pas le nom/mécanisme de Vision")
-    case.assertRegex(system, r"aucun transfert de ce savoir à Steve, Ray ou Zio n'est déduit")
+    case.assertRegex(system, r"Yoon apprend les cauchemars d'Hasol seule, pas le nom/mécanisme de Vision")
+    case.assertIn("Ténébria n'a pas Vision", system)
+    case.assertRegex(system, r"aucun transfert de ce savoir à Steve, Ray ou Zio déduit")
     zio = row(people, "Zio")
     case.assertIn("procès en attente", zio)
     case.assertIn("pas rétabli ni condamné au 13", zio)
-    present, future = timeline.split("Futur 14", 1)
+    present, future = timeline.split("Préparation historique du 14", 1)
     case.assertIn("procès en attente", present)
     case.assertRegex(future, r"jugement coupable.*perpétuité")
-    case.assertIn("pas chapitre complet ni rédaction autorisée", future)
+    case.assertIn("dernière version complète désormais reçue et import autorisé", future)
     case.assertIn("préparatifs de raids", row(people, "Ray"))
     case.assertIn("sans gains chiffrés", people)
     case.assertIn("Aucun raid nouveau raconté ni groupe permanent créé", present)
@@ -75,11 +76,11 @@ class ContinuiteDocumentaireChapitre13Tests(unittest.TestCase):
             ("personnages", "porte l’anneau d’Orven `L2-V10-ACC002`", "stocke l’anneau d’Orven `L2-V10-ACC002`"),
             ("runes", "**Porté en remplacement**", "**Stocké en remplacement**"),
             ("runes", "n’occupent pas des emplacements runiques", "occupent des emplacements runiques"),
-            ("personnages", "cauchemars prémonitoires des deux sœurs", "cauchemars prémonitoires d’Hasol seule"),
+            ("personnages", "cauchemars prémonitoires **d’Hasol seule**", "cauchemars prémonitoires des deux sœurs"),
             ("systeme", "pas le nom/mécanisme de Vision", "et le nom/mécanisme de Vision"),
             ("systeme", "aucun transfert de ce savoir à Steve, Ray ou Zio", "un transfert de ce savoir à Steve, Ray ou Zio"),
             ("personnages", "procès en attente pendant les mois du 13", "procès terminé pendant les mois du 13"),
-            ("chronologie", "**Futur 14", "**Présent 13"),
+            ("chronologie", "**Préparation historique du 14", "**Présent 13"),
             ("personnages", "sans gains chiffrés", "avec gains chiffrés"),
             ("systeme", "aucun\ngain ni entrée en donjon", "gain et entrée en donjon"),
             ("systeme", "ajouter Ray dépasse 50", "ajouter Ray reste admissible à 50"),

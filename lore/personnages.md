@@ -1,5 +1,62 @@
 # Personnages — Continuité et historique par chapitre
 
+## Fin du livre II — continuité prioritaire du 1er décembre 2026
+
+**CANON reçu et GO local « ajoute les chapitres » :** les dernières versions des
+14–16 et les raccords ciblés du 13 sont intégrés ; **GO de fidélité et de
+continuité, 168 tests réussis**. Provenances détaillées :
+[`../docs/continuite_fin_livre_2_2026_12_01.md`](../docs/continuite_fin_livre_2_2026_12_01.md).
+Les notices plus bas restent historiques pour les champs remplacés : Zio ne meurt
+plus à 45 ans en vie 11 ; aucun compteur Vision ni classe réelle d’Iseria au II.
+
+### États racontés par vie, sans transporter les objets ni les statistiques
+
+| Chapitre / vie | Personnages, évolution et relations | Savoirs et limites |
+|---|---|---|
+| 13 / vie 10, raccords auteur 7052/7150 et 7461–7556 | Ténébria n’a jamais eu de compagnon ni été amoureuse ; contrôle des contacts sociaux et chaperon intimidant. À dix-huit ans, Carmela a empêché son mariage avec le vieux fils du duc de Solem. Le bonheur familial lui suffit ; rapprochement avec Ray libre, pas couple officialisé | **Hasol seule a des visions/cauchemars**. Ténébria écoute, conseille et aide ; Yoon apprend les cauchemars d’Hasol seulement. Aucun pouvoir de Vision pour Ténébria ni savoir automatique de Steve/Ray/Zio |
+| 14 / vie 10, 7585–8441 | Zio rencontre sa nièce en détention, paraît partiellement remis au procès ; Ténébria témoigne, soutenue par Ray. Culpabilité puis perpétuité malgré Carmela, qui évite l’exécution. Steve abandonne Yoon et leur fille ; affectation impériale forcée de Yoon dans une autre ville. Hasol garde sa filleule avec Iseria, reçoit Yoon en pleurs et pleure avec elle | Zio apprend l’avertissement salvateur d’Hasol, **pas ses cauchemars**, Yoon garde le secret. Affectation annoncée, pas déménagement accompli. Pas mort de Zio ni don effectif de runes à la filleule. **12 DONG + 10 DING** |
+| 15 / vie 11, I–VII | Réveil Hasol **34 ans**, Ténébria **38 ans**, lendemain du bouquet de Yoon : filleule déjà née/sauvée, Zio déjà torturé. Hasol confie le cauchemar à sa sœur. Ténébria menace de révéler origines et sévices ; Carmela accompagne la négociation. Abandon des poursuites, protection de la famille et libération de Zio de ses fonctions ; Ténébria garde titre et obligations. Zio libéré, rééducation douloureuse relancée par Hasol | Steve **n’abandonne pas** sa famille dans cette vie ; Hasol éprouve un malaise lié au rêve, pas à une faute actuelle. Carmela n’apprend pas ce dernier cauchemar pendant la négociation. Pas nouvelle torture évitée rétroactivement |
+| 15 / vie 11, VIII–XIII | Ténébria refuse désormais **tous les portails**, mais choisit les donjons avec Hasol. Duo régulier, Croissance Astrea et butins ; 100 % de Vol de vie sur Hasol avec Sang astral et deux ensembles. Hasol/Zio se rapprochent par rééducation, visites et promenades ; Ténébria reconnaît auprès d’Hasol que Ray lui manque | Incapacité de Zio dans cette période **non définitive**, selon l’auteur à 24543 ; ne pas transformer ses paroles découragées en diagnostic. Pas mariage ni souvenir conjugal conscient du I. Niveaux/cercles/équipement des ellipses non chiffrés |
+| 15 / vie 11, XIV–XXI | À l’approche des **quarante ans de Ténébria**, rumeurs avec Ray et pression de la noblesse. Empereur impose le duc **Raven Morte**, même âge, veuf depuis quelques semaines, père d’un garçon de **six ans**, pour la succession. Rencontre du père et du fils ; deuil sincère, enfant innocent. Menaces contre Ray, Carmela ne peut faire annuler le projet. Ray avoue son amour à Hasol ; Ténébria prépare son retour au palais, confie sa peluche à Hasol ; famille séparée dans les sanglots | Duc impérial, **pas prince étranger**. Pas cause du décès de la duchesse, nom du fils, mariage accompli ni méchanceté du duc inventés. Le drame terminal remplace mort de Zio/funérailles de l’ancien plan : **12 DONG + 11 DING** |
+| 16 / vie 12, I–III | Réveil avant la séparation, Ténébria encore chez les Shun ; point exact non chiffré. Villageois prévient de l’ivresse de Samia. Hasol/Ténébria apprennent qu’elle a fermé l’orange **à la place de Ténébria**, seule survivante de son équipe ; arc brisé, survie grâce à la dague de son père. Solitude, deuil paternel, isolement, alcool et refus de reprendre un arc ou de combattre | Hasol réalise avoir négligé Samia, la ramène chez les Shun et la visite ; **aucun rétablissement avant la fin du II**, aucune nouvelle classe ou rune reçue. Le changement d’arme durable reste futur du III, pas reprise de combat à la dague au II |
+| 16 / vie 12, IV–IX | Parents expliquent prophétie d’un enfant sauvant le monde, divination exclusive, enlèvement par Griffon d’Argent, pacte imposant silence et remise d’un futur enfant astral ; hostilité ancienne Shun/Astrea, histoire précise laissée ouverte. Duo en donjon et artisanat continuent. Zio **retrouve ses capacités physiques**, choisit exclusivement l’enseignement et conseille Hasol ; tendresse et scènes de famille, ni union ni grossesse actuelle | Les filles apprennent ces raisons politiques, pas la classe réelle d’Iseria ni les mécanismes de Vision. Refus des expéditions par Zio = choix de vocation, non handicap irréversible. Ténébria lit avec Ray, pas connaissance automatique de ses découvertes futures |
+| 16 / vie 12, X–XV | Ténébria achève son **vingt millième livre** à la bibliothèque ; à distance Hasol voit **Rune de Vision → Mémoire parfaite**. Souvenirs des douze existences : artisanat, bonheurs/drames, I, Zio, mariage, grossesse, deuil et douleur abdominale précédant le premier retour. Souvenir de l’enfant jamais né, ventre actuellement vide ; instabilité, activation temporelle et **12 DONG + 12 DING** | Hasol comprend ses vies et les fragments oniriques, mais **ignore que le bébé a activé la rune**. Mémoire n’apporte pas des réponses jamais apprises. Séisme des monts de Valdren et **jambe** amputée d’Elric conservés dans le rappel, pas tempête de sable ni bras |
+| 16 / début vie 13, XVI–XVIII | Hasol **seize ans**, matin de la Révélation, souvenirs conservés ; notification de destruction de la Rune temporelle. Au palais, Ténébria **vingt ans**, fenêtre **Mémoire parfaite**, retrouve parents, sœur, Ray, bonheur et souffrances ; veut les rejoindre plus tôt | **Mémoire parfaite pour les deux**, aucun mécanisme de transmission ni Vision antérieure pour Ténébria déduit. Chacune retrouve ses souvenirs, pas omniscience ni partage de tous les secrets. Logo Notos : questions sans réponse pour Hasol. Battement de cœur **avant** « Cette fois, tout ira bien. » puis « Cette fois-ci, je serai heureuse. » |
+
+**Suivi matériel :** `runes.md`, journal 14–16 : Hasol porte l’anneau d’Orven
+`L2-V11-ACC002` en vie 11 puis `L2-V12-ACC002` en vie 12 ; l’anneau de Ray
+`L2-V11-ACC001` puis `L2-V12-ACC001` reste retiré/conservé dans l’état antérieur
+connu. Identités documentaires distinctes par vie, pas nouveaux cadeaux racontés.
+Lots de butins/artisanat sans affixes inventés, pas de copie des 44/22 pièces
+adultes ni d’identité matérielle conservée au retour final. Aucun gain chiffré
+de niveau, d’XP, de cercle ou de ressource ajouté après ellipse.
+
+### Futurs III reçus dans la suite — pas événements du II
+
+- **Raven Morte (17844, 17861, 17961) :** Ténébria sauvera son épouse ; cause/date
+  du décès et modalités du sauvetage **À DÉFINIR**. Ni alliance acquise ni
+  transmission successorale juridiquement détaillée inventée.
+- **Bébé (20901/20920) :** il active initialement la rune en se sentant en danger ;
+  secret pour Hasol en fin du II. Au début du III, douleur plus forte que des
+  règles, Iseria propose à boire et évoque le stress de ce jour important ;
+  pas diagnostic ni connaissance du secret par Iseria déduits.
+- **Ténébria (23663/24117) :** se souvient de sa responsabilité dans l’ouverture,
+  hésite à l’avouer à Hasol et veut réparer son erreur. Ce savoir n’est pas livré
+  à Hasol par la fenêtre finale de Mémoire parfaite.
+- **Préparation des rouges (24045–24199) :** autre ouvrage sur les portails dans
+  la bibliothèque du livre ouvrant la brèche ; difficulté des orange motive
+  optimisation des cercles et donjon d’invocation infinie. Documentation et
+  contrôle des guildes préservés ; stratégie future, pas gains déjà obtenus.
+
+## Donjons des deux sœurs — arbitrage prioritaire DEC-246
+
+Hasol et Ténébria sont des chasseuses **expérimentées** : elles peuvent effectuer
+des donjons en duo, pour **50 points**. Le minimum de trois concerne le cadre
+académique, pas leur situation. Les anciennes réserves d’accès à deux sont levées
+sur ce seul champ. Aucun départ, gain, changement de niveau, de compétence,
+d’équipement ou de relation ajouté par cette précision ; inventaire inchangé
+dans `runes.md`. Les chapitres 14–16 reçus ne sont pas importés par cet arbitrage.
+
 ## Référence prioritaire — chapitre 13 du II reçu et validé, DEC-240–245
 
 **État documentaire, pas attestation d’import/recette.** Source
@@ -11,20 +68,20 @@ Les mentions « 13 futur/non importé » du lot 8–12 ci-dessous décrivent ce 
 | Personnage | État raconté au 13 validé | Limites et savoirs |
 |---|---|---|
 | Hasol | Retire mais conserve l’anneau de Ray `L2-V10-ACC001` ; porte l’anneau d’Orven `L2-V10-ACC002`. Devient marraine de la fille de Yoon, rêve de sa mort et fait prévenir le drame ; reçoit les fleurs et confie ses cauchemars à Yoon | Accessoires distincts des runes, données dans `runes.md` ; aucun recalcul. Émotion inexpliquée devant le bébé, pas souvenir conscient du I. Aucun don de runes effectif, aucun retour temporel |
-| Ténébria | Vit chez les Shun après le saccage du palais et le retour avec Carmela ; sévices dévoilés. Autonomie d’adulte, réconciliation avec Zio ; rapprochement choisi avec Ray, premier éclat de rire et confidence à Hasol ; révèle ses cauchemars à Yoon | Ray déjà connu au raid ; romance non officialisée. DEC-245 autorise de remplacer les trois rires antérieurs concernés du 12 par sourire/amusement ; pas d’effacement général de ses émotions |
+| Ténébria | Vit chez les Shun après le saccage du palais et le retour avec Carmela ; sévices dévoilés. Autonomie d’adulte, réconciliation avec Zio ; rapprochement choisi avec Ray, premier éclat de rire et confidence à Hasol ; aide Hasol à prévenir Yoon | **Aucun cauchemar prémonitoire ni Vision**, correction auteur 7461 validée 7556. Ray déjà connu au raid ; romance non officialisée. DEC-245 autorise de remplacer les trois rires antérieurs concernés du 12 par sourire/amusement ; pas d’effacement général de ses émotions |
 | Ray | Retrouvailles et recherches à la bibliothèque avec Ténébria, rencontre de la famille, préparatifs de raids | **Mage de feu Commun**, cinq points, selon arbitrage local « Mage » ; trois libellés Stratège du 13 à corriger, aucune évolution racontée |
-| Yoon | Accouche d’une fille avec Steve Ardi ; suit l’avertissement d’Hasol, intervient la nuit et obtient de l’aide, enfant sauvée. Informe des témoignages contre Zio | Apprend les cauchemars prémonitoires des deux sœurs, pas le nom/mécanisme de Vision ; demande à être avertie de tout nouveau rêve concernant sa famille |
+| Yoon | Accouche d’une fille avec Steve Ardi ; suit l’avertissement d’Hasol, intervient la nuit et obtient de l’aide, enfant sauvée. Informe des témoignages contre Zio | Apprend les cauchemars prémonitoires **d’Hasol seule**, pas le nom/mécanisme de Vision ; demande à être avertie de tout nouveau rêve concernant sa famille |
 | Fille de Yoon et Steve | Naît au 13, section XIII, Hasol marraine ; crise respiratoire rapportée et survie à la section XVI | Prénom, date et cause médicale inconnus ; aucun équipement reçu ; promesse de runes à seize ans = dialogue, pas condition système |
 | Zio | Torturé pour le départ de Ténébria, incapable de combattre, procès en attente pendant les mois du 13 ; visite des sœurs, réconciliation et souhait de combattre avec Yoon | Yoon lui a appris la découverte familiale ; ignorait filiation et punitions de Ténébria. Pas libéré, pas rétabli ni condamné au 13 |
 | Carmela | Découvre les sévices, ramène Ténébria et ses affaires ; entreprend les démarches pour Zio, prévient qu’une confrontation aggraverait son cas | Sa réussite limitée à éviter la mort relève du futur 14, pas du 13 |
 | Armin et Iseria | Accueillent leur fille ; Armin maîtrise sa colère sans nouvelle compétence mentale | Aucun nouveau dévoilement de classe d’Iseria ; les détails de divination ne sont pas ajoutés au 13 final, placement ouvert |
 
-**Futurs distincts, DEC-244 :** culpabilité de Zio puis peine en délibération,
+**Préparation historique du 14, DEC-244, désormais racontée au 14 reçu :** culpabilité de Zio puis peine en délibération,
 abandon de Yoon et de sa fille par Steve, affectation forcée dans une autre ville,
 perpétuité malgré l’intervention de Carmela ; sanglots Yoon/Hasol et retour prévu
-en fin de vie 10 au 14. Aucun 14 complet transmis ni rédaction autorisée.
-Le drame déjà établi de vie 11 (Zio mort, Yoon survivante, funérailles) n’est pas
-supprimé par une proposition de redéfinition de ChatGPT.
+en fin de vie 10 au 14. Le GO du 1er décembre autorise désormais son import.
+Le drame ancien de vie 11 (Zio mort, Yoon survivante, funérailles) est remplacé
+par la séparation de Ténébria dans le chapitre 15 retenu ; voir l’addendum prioritaire.
 
 ## Continuité prioritaire — chapitres 8–12 du II, lot du 30 novembre 2026
 
@@ -102,11 +159,11 @@ Ordre des colonnes : **PV / Attaque / Défense / Vitesse / Mana / Puissance arca
 - **Ray :** Mage de feu **Commun**, cinq points, conservé dans les chapitres 8–12 ; érudition et faiblesse d'endurance en Mana maintenues, gains d'équipement ne changent pas sa classe. Recherches complices avec Hasol, bague conservée malgré l'interdiction du mariage. Futur Stratège runique rare et couple avec Ténébria restent documentaires, sans date nouvellement imposée.
 - **Samia :** Marcheuse du voile **Commune**, cinq points jusqu'au III ; deuils et réserve ne sont pas un passage astral raconté. Huit cercles au 59 = instantané personnel, pas norme des communes. Elle reste l'amie bienveillante, organisatrice des raids et partenaire d'analyse des cauchemars ; rien ne lui donne le nom ou la mécanique de Vision.
 - **Zio :** Gardien **Rare**, dix points ; aucune mémoire consciente ou conjugale du I. Son devoir auprès de Ténébria et leur mésentente n'empêchent ni protection loyale ni évolution de confiance. Au 10, tentative de Dernier Rempart à 3 % conservés échouée sans sacrifice ; au 11, ressources mieux gérées, ultime non utilisé. Niveau courant, XP et équipement runique complet non exposés ; **ne pas copier automatiquement sa fiche du I**.
-- **Équipes :** les cinq héros valent toujours **65 points de raid**, non un groupe permanent admissible à 50. Deux groupes au 9–10 ; avec Ténébria, **90 points répartis entre plusieurs groupes** au 11. Hasol/Ténébria ensemble valent 50 points mais ne contournent pas le minimum de trois en donjon ; leur projet commun au 12 n'atteste pas une entrée effective à deux.
+- **Équipes :** les cinq héros valent toujours **65 points de raid**, non un groupe permanent admissible à 50. Deux groupes au 9–10 ; avec Ténébria, **90 points répartis entre plusieurs groupes** au 11. Hasol/Ténébria ensemble valent 50 points et peuvent entrer en duo en tant que chasseuses expérimentées (DEC-246) ; leur projet commun au 12 n'atteste pas une entrée effective à deux.
 - **Ténébria :** classe actuelle **Mage astrale**, rang **Astral**, 25 points ; « Mage Noir » des anciennes préparations est historique, pas nom de classe actif. Ressemblance d'Hasol sauf yeux blancs, passion des livres, tenues sombres jusqu'au III. Quatre actifs présentés au 11, tous **Ténèbres** : **Orbe astral** monocible instantané 300 % PA ; **Pluie astrale** zone 600 % PA en cinq vagues de 120 % ; **Rayon astral** canalisé cinq secondes, 1 000 % PA total/200 % par seconde ; **Sang astral** sur elle-même ou **un allié à la fois**, Vol de vie temporaire cumulable aux ensembles. Coûts, recharges, portées, durée exacte de Sang et coefficients individuels du cumul non fixés ; seul total 100 % sur Hasol avec deux ensembles est établi. La mort au spectral concerne **vie 9** ; au 12/vie 10, famille retrouvée, vivante.
 - **Iseria/Armin :** elle a utilisé Emprise mentale **à sa demande/avec son consentement**, après enlèvement de Ténébria et risque qu'il s'en prenne à l'empereur. La levée aux retrouvailles était convenue ; Armin retrouve effectivement les souvenirs au 12. **Au chapitre 12 X, vie 10, Hasol lui dit l'avoir vu dans un cauchemar au milieu d'une tempête de sable** (`docs/conversation/30_11_2026.txt:42185–42195`) : confidence limitée reçue par Armin, pas connaissance de tous les rêves, de prémonitions prouvées, des retours, de Vision ou de son mécanisme ; ne pas étendre ce savoir aux autres participants par déduction. Compétence nommée connue des deux filles à cette scène, pas fiche de classe réelle d'Iseria. Elle demeure officiellement Clerc terrestre Rare et réellement Prophète Astral, **révélation de classe au lecteur au III uniquement**, distincte du nom de Vision secret jusqu'à la conclusion du II. Connaissance de l'enlèvement et des origines acquise au 12 n'est ni mémoire parfaite ni connaissance des sévices de Ténébria.
 - **Carmela :** grand-mère d'Hasol déjà connue depuis le 7, aide logistique et politique aux 8–11, sait la parenté des sœurs mais ne la leur révèle pas au 11. Son ignorance des maltraitances n'est pas remplacée par une complicité inventée. Aucune disponibilité universelle, pouvoir de lever toutes les lois ou succès garanti face à son fils.
-- **Griffons :** serviteurs des Astrea et ravisseurs de Ténébria ; explication consciente au 12 seulement. Les formulations historiques du I gardent leur focalisation ignorante ; nom exact encore réservé **d'Argent / ardent**, ne pas créer deux guildes ou relier le séisme à elles.
+- **Griffons :** serviteurs des Astrea et ravisseurs de Ténébria ; explication consciente au 12 seulement. Les formulations historiques du I gardent leur focalisation ignorante ; nom canonique **Griffon d’Argent**, DEC-239, une seule guilde, sans lien déduit avec le séisme.
 - **Futurs séparés, DEC-235 :** carnet collectif au III ; disparition/retour de Ténébria avec Carmela, sévices révélés à la famille, installation, Zio torturé et procès à venir : préparation du **13**, pas faits acquis au 12 ni issue de procès fixée. Révélation des âmes/raretés avec Ray au III conservée ; sanglots privés du 12 constituent une exception ciblée au rappel « de marbre », pas suppression de toute scène émotionnelle future.
 
 **Limites de livraison de cette synchronisation :** inventaire complet transcrit dans `runes.md`, porteurs et savoirs synchronisés ici ; les générations de fenêtres, tests de manuscrit et illustrations relèvent du lot d'intégration séparé et ne sont pas attestés par cette note. Aucun manuscrit, archive, visuel original ou livre I modifié par cette intervention ; aucun commit/push.
@@ -369,7 +426,7 @@ Les anciennes réserves sur les cheveux argentés et les deux cercles de Samia s
 - **Armin/Iseria :** en vie 6, Hasol le convainc d’annuler le voyage commercial pour des vacances tous les trois ; Iseria révèle seulement le lien du Griffon avec sa famille. Armin est maintenu vivant dans les vies ultérieures pour gérer les affaires Shun, réduisant la charge administrative d’Hasol. **CONTRADICTION :** « Ardent » dans l’apport, « d’Argent » dans le I ; arbitrage requis. Iseria a effacé de la mémoire d’Armin toute existence de Ténébria. En vie 9, son frère empereur découvre qu’Hasol est sa seconde fille astrale cachée, considère le pacte rompu et fait exécuter Iseria. En vie 10, Hasol convainc Carmela Astrea d’intervenir ; Iseria survit.
 - **Famille impériale Astrea :** Carmela Astrea est l’épouse de l’ancien empereur, la mère d’Iseria et de l’empereur actuel, la grand-mère d’Hasol et Ténébria, la matriarche et la garante du pacte. L’empereur a obtenu le trône par une manœuvre au détriment d’un frère initialement destiné à régner ; ce frère ignore la vérité. Carmela peut contraindre son fils en menaçant d’exposer ce secret à une noblesse susceptible de se rebeller.
 - **Équipes :** Yoon légendaire vaut 20 points ; Ray Stratège runique rare en vie 4 en vaut 10. Avec Hasol astrale 25, leur trio atteindrait 55 et n’est pas admissible. Formations réelles à construire ; ni plafonds relevés, ni vétéran obligatoire adopté.
-- **Limites :** aucun portail rouge au II ; rouges réservés au III. Tous les drames du plan II sont fixés. Le duo des sœurs au donjon reste incompatible avec le minimum actuel de trois membres. Runes astrales : douze uniques de clôture, même effet, douze usages chacune, prérequis d’obtention différents à préparer au plan III ; autres limites et ressources au cas par cas.
+- **Limites :** aucun portail rouge au II ; rouges réservés au III. Tous les drames du plan II sont fixés. Le duo expérimenté des sœurs au donjon est admis à 50 points (DEC-246) ; le minimum de trois est académique. Runes astrales : douze uniques de clôture, même effet, douze usages chacune, prérequis d’obtention différents à préparer au plan III ; autres limites et ressources au cas par cas.
 
 ## État courant — fin du livre I et épilogue, DEC-110 à DEC-116
 

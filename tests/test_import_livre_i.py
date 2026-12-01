@@ -10,6 +10,7 @@ from lecture_support import (
     before_approved_rune_corrections, before_invisible_rune_ids_and_dec181,
     compact, digest, manifest, historical_prefix, before_bubble_presentation,
 )
+from revision_livre_i_support import before_revision
 
 
 ROOT = Path(__file__).resolve().parents[1]
@@ -116,7 +117,8 @@ class ImportLivreITests(unittest.TestCase):
     def test_section_xi_13_conserve_la_source_narrative(self):
         start = self.archive.index("XI. La nuit où tout a changé")
         end = self.archive.index("Fin du chapitre 13", start)
-        section = self.parts[13].split("## XI. La nuit où tout a changé", 1)
+        historical_parts = chapters(before_revision(self.source))
+        section = historical_parts[13].split("## XI. La nuit où tout a changé", 1)
         self.assertEqual(len(section), 2)
         assert_narrative_conserved(self, self.archive[start:end], section[1])
 

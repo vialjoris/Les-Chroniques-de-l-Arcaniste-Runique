@@ -126,31 +126,31 @@ class ImportLivreIITests(unittest.TestCase):
     def setUpClass(cls):
         cls.source = SOURCE.read_text(encoding="utf-8")
         cls.document = Document(cls.source)
-        cls.parts = chapters(before_bubble_presentation(historical_book_ii(cls.source), book=2))
-        cls.parts.update({n: body for n, body in chapters(cls.source).items() if n >= 4})
+        cls.parts = chapters(cls.source)
         cls.windows = {window.attrs["data-window-id"]: window
                        for window in cls.document.windows}
 
-    def test_sommaire_ancres_et_treize_chapitres_structures(self):
+    def test_sommaire_ancres_et_seize_chapitres_structures(self):
         titles = re.findall(r"^## (Chapitre (\d+) — [^\n]+)$", self.source, re.M)
-        self.assertEqual([number for _, number in titles], list(map(str, range(1, 14))))
+        self.assertEqual([number for _, number in titles], list(map(str, range(1, 17))))
         links = re.findall(r"^(\d+)\. \[([^\n]+)\]\(#chapitre-(\d+)\)$", self.source, re.M)
         self.assertEqual(links, [(number, title, number) for title, number in titles])
         self.assertEqual(re.findall(r'<span id="chapitre-(\d+)"></span>', self.source),
-                         list(map(str, range(1, 14))))
+                         list(map(str, range(1, 17))))
         expected = {1: 9, 2: 12, 3: 18, 4: 12, 5: 13, 6: 13, 7: 16,
-                    8: 15, 9: 20, 10: 20, 11: 27, 12: 14, 13: 18}
+                    8: 15, 9: 20, 10: 20, 11: 27, 12: 14, 13: 18, 14: 12, 15: 21, 16: 18}
         for number, count in expected.items():
             sections = re.findall(r"^### ([IVX]+)\.", self.parts[number], re.M)
             self.assertEqual(len(sections), count)
             roman = ("I II III IV V VI VII VIII IX X XI XII XIII XIV XV XVI XVII XVIII "
                      "XIX XX XXI XXII XXIII XXIV XXV XXVI XXVII").split()
             self.assertEqual(sections, roman[:count])
-        self.assertEqual(sum(expected.values()), 207)
-        self.assertNotRegex(self.source, r"(?im)^#+\s*(?:\*\*)?Chapitre\s+14\b")
+        self.assertEqual(sum(expected.values()), 258)
+        self.assertNotRegex(self.source, r"(?im)^#+\s*(?:\*\*)?Chapitre\s+17\b")
 
     def test_chapitre_1_valide_reste_identique_a_la_reference_preexistante(self):
-        self.assertEqual(hashlib.sha256(self.parts[1].encode()).hexdigest(),
+        historical = chapters(before_bubble_presentation(historical_book_ii(self.source), book=2))
+        self.assertEqual(hashlib.sha256(historical[1].encode()).hexdigest(),
                           "999491e2506c8e92ac6f4b44f3e2676207b2eef175d85b636c82f8c366ec145a")
 
     def test_isolation_historique_refuse_mutations_des_trois_chapitres_et_du_sommaire(self):
@@ -204,7 +204,9 @@ class ImportLivreIITests(unittest.TestCase):
                 accessible = document.root.text() + " ".join(
                     node.attrs.get("alt", "") + node.attrs.get("title", "")
                     for node in document.root.descendants())
-                self.assertNotRegex(accessible, r"(?i)rune\s+(?:de\s+)?vision|proph[eè]t(?:e|esse)")
+                self.assertNotRegex(accessible, r"(?i)proph[eè]t(?:e|esse)")
+                before_revelation = body.split("### X. Le dernier ouvrage", 1)[0] if number == 16 else body
+                self.assertNotRegex(before_revelation, r"(?i)rune\s+(?:de\s+)?vision")
                 self.assertNotRegex(accessible, r"(?i)(?:visions?|usages?)\s+restant[es]*\s*[:=]?\s*\d")
 
     def test_proche_de_carmela_non_nomme_et_sans_sexe_ou_fonction_imposes(self):
@@ -232,8 +234,9 @@ class ImportLivreIITests(unittest.TestCase):
 
     def test_chapitre_2_preserve_les_ancres_narratives_hors_retouches_autorisees(self):
         archive = archive_chapter_2((ROOT / "docs/conversation/archive_2.txt").read_text(encoding="utf-8"))
+        historical = chapters(before_bubble_presentation(historical_book_ii(self.source), book=2))
         destination = compact(Document(load_generator().extraire_source_fenetres(
-            self.parts[2])).root.text())
+            historical[2])).root.text())
         retouched_topics = (
             "Samia", "Yoon", "Bénédiction", "Croissance", "Ranger", "rune", "Rune",
             "Orven", "cercle", "Cercle", "boss", "Boss", "gobelin", "portail", "Portail",

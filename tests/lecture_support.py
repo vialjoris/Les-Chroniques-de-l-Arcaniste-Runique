@@ -239,6 +239,11 @@ def historical_book_ii(source):
     Longueur issue de livre-II-avant.md, identique à HEAD avant intégration.
     L'empreinte existante du journal de bulles reste la preuve, sans nouvelle baseline.
     """
+    from donjons_academiques_support import before_dec246
+    try:
+        source = before_dec246(source, 2)
+    except ValueError as error:
+        raise ValueError(f"Chapitres 1–3 ou sommaire historique II altérés : {error}") from error
     boundary = re.search(r'\n---\n\n<span id="chapitre-4"></span>\n\n## Chapitre 4 — ', source)
     if boundary is None:
         return source
@@ -265,6 +270,8 @@ def historical_book_ii(source):
 
 def before_rempart_explanation(source):
     """Inverser les trois seules lignes explicatives autorisées de C16-F04 au I."""
+    from donjons_academiques_support import before_dec246
+    source = before_dec246(source, 1)
     added = ('  <p>PV conservés</p>\n'
              '  <h3>0&nbsp;%</h3>\n'
              '  <p>Taux de sacrifice</p>\n'
@@ -294,6 +301,8 @@ def before_rempart_explanation(source):
 
 def before_bubble_presentation(source, book=1):
     """Inversion fermée pour appliquer les anciennes preuves, jamais pour le rendu courant."""
+    from donjons_academiques_support import before_dec246
+    source = before_dec246(source, book)
     if book == 1:
         source = before_rempart_explanation(source)
     if "data-rarity=" not in source:

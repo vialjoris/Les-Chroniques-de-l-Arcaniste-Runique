@@ -1,0 +1,624 @@
+{
+  "before_sha256": "17ad1c8042a744ca4d5221ea05d09ccd9cdd0332477fe2057e0c551e953abc3e",
+  "after_sha256": "63266c370bc5b2ed16cf566510661aa232a02065fff8b4a02cffa513be76679d",
+  "edits": [
+    {
+      "before_start": 23687,
+      "after_start": 23687,
+      "before": "\nElle ignorait encore que ce jour, qui aurait dû être le plus heureux de sa jeunesse, marquait également le commencement de trois années de souffrance.\n",
+      "after": ""
+    },
+    {
+      "before_start": 37127,
+      "after_start": 36975,
+      "before": "Elle ne savait pas encore que ces deux runes rares à six étoiles deviendraient les témoins silencieux des années les plus difficiles de sa vie.\n\n",
+      "after": ""
+    },
+    {
+      "before_start": 58923,
+      "after_start": 58626,
+      "before": "Hasol sentit quelque chose se briser doucement en elle.\n\nIl y a longtemps.\n",
+      "after": "*Il y a longtemps.*\n"
+    },
+    {
+      "before_start": 59255,
+      "after_start": 58903,
+      "before": "Mais les mots restèrent coincés dans sa gorge.\n",
+      "after": "Elle ne lui rappela rien de tout cela.\n"
+    },
+    {
+      "before_start": 66916,
+      "after_start": 66556,
+      "before": "Pendant des mois, elle avait espéré que Ray prononce quelques mots pour la défendre.\n\nCe jour-là, un garçon qui la connaissait à peine l’avait fait à sa place.\n\nEt il avait même osé dire à Ray ce qu’elle n’avait jamais trouvé le courage de lui reprocher.\n\nElle n’oublia jamais cette journée.\n\nNi les paroles de son ancien ami.\n\nNi son silence lorsqu’elle avait eu besoin de lui.\n\nNi le regard tranquille de Zio Notos lorsqu’il lui avait dit de continuer à avancer.\n\nCe fut l’un des rares souvenirs réconfortants de ses années à l’Académie.\n\nEt, bien des années plus tard, lorsqu’elle repenserait à cette journée, elle se souviendrait surtout d’une chose :\n\nZio avait été le premier à lui montrer qu’on pouvait défendre quelqu’un sans rien attendre en retour.\n",
+      "after": "Elle avait attendu ces mots de Ray pendant des mois. Ils étaient venus d’un garçon qui la connaissait à peine et qui était reparti sans rien lui demander.\n\nLes paroles de Ray resteraient. Mais en rouvrant ce carnet, elle pourrait aussi retrouver celles de Zio : *Alors continue.*\n"
+    },
+    {
+      "before_start": 74699,
+      "after_start": 73860,
+      "before": "Son corps accumulait de quoi nourrir une puissance qu’aucun geste appris ne parvenait à façonner. On lui parlait de potentiel, de réserves remarquables, d’une évolution que les instructeurs ne savaient pas expliquer entièrement. Mais lorsqu’elle demandait ce qu’elle pouvait en faire, les mots devenaient plus prudents.\n",
+      "after": "On lui parlait de potentiel, de réserves remarquables. Mais lorsqu’elle demandait ce qu’elle pouvait en faire, les mots devenaient plus prudents.\n"
+    },
+    {
+      "before_start": 93033,
+      "after_start": 92020,
+      "before": "Chaque rune pouvait renforcer une ou plusieurs caractéristiques.\n\nCertaines augmentaient l’Attaque.\n\nD’autres la Défense.\n\nD’autres encore la Vitesse ou les Points de vie.\n\nEt les runes appartenant à un même ensemble pouvaient activer des bonus supplémentaires.\n",
+      "after": "Attaque, Défense, Vitesse, Points de vie : les runes pouvaient lui apporter ce qui lui manquait, avec des bonus supplémentaires si elle réunissait les ensembles nécessaires.\n"
+    },
+    {
+      "before_start": 106140,
+      "after_start": 105039,
+      "before": "Hasol sentit sa gorge se serrer de nouveau.\n\n— Huit paliers, maman.\n",
+      "after": "— Huit paliers, maman, reprit-elle.\n"
+    },
+    {
+      "before_start": 124315,
+      "after_start": 123182,
+      "before": "Hasol regarda les ressources consommées, celles qui restaient, puis la Fatal rare, trois étoiles, désormais +3. L’échec n’avait pas disparu parce qu’elle avait fini par réussir. Il faisait partie du prix payé pour obtenir ce résultat.\n\nElle comprenait mieux pourquoi sa mère avait parlé de moyens de travailler.\n",
+      "after": "Hasol regarda les ressources consommées, celles qui restaient, puis la Fatal rare, trois étoiles, désormais +3. Il avait fallu puiser dans les réserves une fois de plus qu’elle ne l’aurait voulu.\n"
+    },
+    {
+      "before_start": 139295,
+      "after_start": 138046,
+      "before": "Elle regarda les marques sur ses vêtements. L’exercice ne disait pas que son corps n’avait plus de force ou que ses PV étaient épuisés. Il disait quelque chose de plus simple et de plus difficile à accepter : elle avait encore laissé passer trois attaques en moins d’une minute.\n",
+      "after": "Elle regarda les marques sur ses vêtements. Il lui restait des forces, ses PV n’étaient pas épuisés. Mais elle avait encore laissé passer trois attaques en moins d’une minute.\n"
+    },
+    {
+      "before_start": 155762,
+      "after_start": 154410,
+      "before": "Cette fois, Hasol sentit les larmes monter. Elle les retint, non pour les cacher, mais parce qu’elle essayait encore de comprendre ce qui lui faisait si mal dans ces mots.\n\nElle avait passé trois ans à attendre une preuve.\n\nMaintenant qu’elle en possédait une, elle avait peur qu’elle ne suffise pas.\n",
+      "after": "Cette fois, Hasol sentit les larmes monter. Elle avait enfin une preuve, après trois ans d’attente, et craignait encore qu’elle ne suffise pas.\n"
+    },
+    {
+      "before_start": 161465,
+      "after_start": 159956,
+      "before": "Pourtant, cette fois, elle avait retenu ce pas inutile. Elle pouvait se rappeler le moment précis, le pied qui n’avait pas quitté le sol. Ce n’était pas seulement un nombre plus agréable dans une fenêtre.\n",
+      "after": "Pourtant, cette fois, elle avait retenu ce pas inutile. Elle se rappelait le moment précis, le pied qui n’avait pas quitté le sol.\n"
+    },
+    {
+      "before_start": 176197,
+      "after_start": 174614,
+      "before": "Hasol sentit revenir cette attente dangereuse, celle qui lui faisait chercher dans un visage la promesse que tout allait changer. Orven posa pourtant la plume sur la table et passa à une question pratique.\n",
+      "after": "Hasol chercha dans son visage ce qu’il pensait de cette découverte. Orven posa la plume sur la table.\n"
+    },
+    {
+      "before_start": 181717,
+      "after_start": 180030,
+      "before": "Hasol se pencha. Son cœur battait jusque dans sa gorge, mais les lignes de l’interface étaient nettes. Elle les lut, confirma le maintien à +1, contrôla la principale et l’absence de secondaire. Rien n’avait changé.\n",
+      "after": "Hasol se pencha. Les lignes de l’interface étaient nettes. Elle les lut, confirma le maintien à +1, contrôla la principale et l’absence de secondaire. Rien n’avait changé.\n"
+    },
+    {
+      "before_start": 187573,
+      "after_start": 185842,
+      "before": "Hasol regarda la bourse. À l’Académie, le mot *épreuve* signifiait qu’on attendait un résultat d’elle. Elle n’avait pas pensé qu’il pût se terminer par ce geste, une somme posée devant elle plutôt qu’une appréciation à emporter.\n",
+      "after": "Hasol regarda la bourse. Elle s’était préparée à une appréciation, comme à l’Académie. Pas à recevoir un salaire.\n"
+    },
+    {
+      "before_start": 207463,
+      "after_start": 205617,
+      "before": "La circulation se forma sous ses mains. Hasol eut conscience du bruit du magasin, de l’artisan près de son épaule, et dut ramener son attention aux lignes qu’elle accompagnait. Le flux ne demandait pas qu’elle oublie le client ; il demandait qu’elle cesse de deviner son visage pendant qu’elle travaillait.\n",
+      "after": "La circulation se forma sous ses mains. Hasol entendait encore les pas du client dans la boutique. Elle ramena son attention aux lignes qu’elle accompagnait, à l’artisan près de son épaule.\n"
+    },
+    {
+      "before_start": 219885,
+      "after_start": 217922,
+      "before": "Hasol ramena sa main près de la fenêtre partagée. Les mêmes chiffres lui avaient si souvent laissé un goût amer après une montée de niveau. Elle savait, en entrant chez Orven, qu’ils pourraient servir au travail. Elle n’avait pas imaginé le plaisir de voir les commandes faites et de comprendre qu’il lui restait encore des moyens pour celles qui attendaient.\n",
+      "after": "Hasol ramena sa main près de la fenêtre partagée. Les mêmes chiffres lui avaient si souvent laissé un goût amer après une montée de niveau. Elle regarda les commandes terminées, puis celles qui attendaient encore dans leurs boîtes.\n"
+    },
+    {
+      "before_start": 231077,
+      "after_start": 228986,
+      "before": "— Pour devenir une bonne artisane… il faudra apprendre à faire tout cela sans vous avoir à côté chaque fois.\n",
+      "after": "— Un jour, il faudra que j’arrive à faire tout cela sans vous avoir à côté chaque fois.\n"
+    },
+    {
+      "before_start": 240996,
+      "after_start": 238884,
+      "before": "Elle avait préparé la place, repéré une information manquante et apporté sa question. La fierté qu’elle en éprouvait était tranquille, assez solide pour ne pas lui faire précipiter la suite.\n",
+      "after": "Elle regarda son poste préparé, le carnet ouvert près du manuel. Cette fois, elle n’avait pas attendu qu’Orven lui dise par où commencer.\n"
+    },
+    {
+      "before_start": 249863,
+      "after_start": 247698,
+      "before": "\nHasol ignorait encore qu’elle venait de rencontrer quelqu’un qui allait profondément changer ses prochaines années.\n",
+      "after": ""
+    },
+    {
+      "before_start": 256621,
+      "after_start": 254339,
+      "before": "Yoon ne cherchait pas seulement à être utile.\n\nElle voulait prendre part aux aventures de son équipe.\n",
+      "after": "Elle aussi aurait détesté attendre derrière un arbre.\n"
+    },
+    {
+      "before_start": 265125,
+      "after_start": 262795,
+      "before": "— Combien de nourriture as-tu emporté ?\n",
+      "after": "— Combien de nourriture as-tu emportée ?\n"
+    },
+    {
+      "before_start": 272140,
+      "after_start": 269811,
+      "before": "Hasol comprit alors toute l’utilité de la compétence.\n\nLe cercle continuait à soigner les alliés qui se trouvaient à l’intérieur.\n\nMais Yoon pouvait toujours attaquer.\n\nLa jeune Sage ne restait pas immobile à attendre que les autres combattent pour elle.\n",
+      "after": "Le cercle continuait à les soigner tandis que Yoon préparait son attaque. Hasol n’aurait pas à choisir entre ses soins et son aide contre le loup.\n"
+    },
+    {
+      "before_start": 279850,
+      "after_start": 277413,
+      "before": "Puis étouffa un rire.\n",
+      "after": "Un rire bref lui échappa, encore hésitant.\n"
+    },
+    {
+      "before_start": 281415,
+      "after_start": 278999,
+      "before": "Yoon éclata de rire.\n",
+      "after": "Yoon retrouva un sourire.\n"
+    },
+    {
+      "before_start": 296390,
+      "after_start": 293979,
+      "before": "Hasol sentit sa gorge se serrer.\n\nElle contempla son épée.\n\nPuis les deux Notos.\n",
+      "after": "Hasol contempla son épée, puis les deux Notos. Elle tarda à répondre.\n"
+    },
+    {
+      "before_start": 304098,
+      "after_start": 301676,
+      "before": "Elle venait de confier une partie importante de sa vie à deux personnes qu’elle commençait à apprécier.\n\nEt aucune d’elles ne l’avait regardée comme une curiosité à exploiter.\n",
+      "after": "Les deux Notos connaissaient désormais son secret. Elle n’avait pas eu à justifier chacun de ses emplacements.\n"
+    },
+    {
+      "before_start": 317400,
+      "after_start": 314913,
+      "before": "Ce silence était différent de celui que Hasol connaissait lorsqu’elle chassait seule.\n\nIl n’était pas vide.\n\nIl n’était pas pesant.\n\nElle pouvait simplement rester assise sans avoir à surveiller chaque bruit toute seule.\n",
+      "after": "Hasol écoutait l’eau. Pour une fois, elle n’était pas seule à guetter les bruits du bois.\n"
+    },
+    {
+      "before_start": 326863,
+      "after_start": 324245,
+      "before": "À un prix.\n\nUn prix considérable.\n\nUne rune.\n\nEntièrement détruite.\n",
+      "after": "Mais chaque activation lui prendrait une rune, définitivement.\n"
+    },
+    {
+      "before_start": 327323,
+      "after_start": 324700,
+      "before": "Une rune quelconque…\n\nPas nécessairement une rune rare.\n\nPas nécessairement une rune puissante.\n\nPas nécessairement une rune déjà améliorée.\n",
+      "after": "*Une rune quelconque…* Même une pierre faible, sans amélioration.\n"
+    },
+    {
+      "before_start": 328661,
+      "after_start": 325963,
+      "before": "Yoon relut la fenêtre.\n\n— Sur ton arme…\n\nSon doigt descendit.\n\n— Ou celle d’un allié…\n\nPuis elle atteignit le coût.\n\nSon expression changea.\n\n— Deux cents Mana…\n\nElle continua.\n\nPuis resta silencieuse.\n\n— Une rune détruite…\n",
+      "after": "Yoon relut la fenêtre. Son doigt descendit des armes concernées jusqu’au coût.\n\n— Deux cents Mana et une rune détruite à chaque fois…\n"
+    },
+    {
+      "before_start": 333540,
+      "after_start": 330752,
+      "before": "Aujourd’hui, elle comprenait que ce n’était pas aussi simple.\n\nElle aurait encore peur.\n\nElle ferait encore des erreurs.\n\nElle rencontrerait des monstres bien plus dangereux que ceux des Crocs Gris.\n\nMais elle pourrait apprendre à les affronter autrement.\n\nEn comprenant ses runes.\n\nEn exploitant les faiblesses de ses adversaires.\n\nEn préparant ses combats.\n\nEt en faisant confiance à quelqu’un d’autre.\n",
+      "after": "La morsure lui faisait encore mal. Le week-end prochain, elles devraient préparer leur sortie, choisir leur terrain, se parler avant d’avancer. Elle y pensait déjà avec les questions qu’elle poserait à Yoon.\n"
+    },
+    {
+      "before_start": 334727,
+      "after_start": 331742,
+      "before": "Hasol franchit le seuil avec un sourire embarrassé.\n",
+      "after": "Hasol franchit le seuil en ramenant sa sacoche contre elle.\n"
+    },
+    {
+      "before_start": 352149,
+      "after_start": 349172,
+      "before": "Elle commençait à comprendre comment un artisan évaluait la valeur réelle d’une rune.\n\nPas seulement sa rareté.\n\nNi son nombre d’étoiles.\n\nMais ce qu’elle pouvait apporter à un utilisateur précis.\n",
+      "after": "Elle commençait à évaluer les pierres autrement : leur rareté et leur nombre d’étoiles ne suffisaient pas, il fallait encore trouver à qui elles pourraient servir.\n"
+    },
+    {
+      "before_start": 364842,
+      "after_start": 361832,
+      "before": "Elle resserra les doigts autour du fourreau.\n\nSon nouveau pouvoir était formidable.\n\nMais il lui faudrait apprendre à le mériter à chaque utilisation.\n",
+      "after": "Elle resserra les doigts autour du fourreau. Avant le prochain essai, il faudrait récupérer son Mana et payer une nouvelle pierre.\n"
+    },
+    {
+      "before_start": 430388,
+      "after_start": 427358,
+      "before": "Après tout, obtenir une valeur maximale était possible.\n\nCe n’était pas un événement impossible.\n\nSeulement…\n",
+      "after": "Après tout, obtenir une valeur maximale était possible. Seulement…\n"
+    },
+    {
+      "before_start": 453306,
+      "after_start": 450234,
+      "before": "Hasol sentit une chaleur agréable lui monter dans la poitrine.\n\nElle sourit.\n",
+      "after": "Hasol redressa les épaules. Elle avait franchi ces portes comme l’apprentie d’Orven ; on y attendrait désormais son travail.\n"
+    },
+    {
+      "before_start": 454435,
+      "after_start": 451411,
+      "before": "Il ne suffisait pas d’améliorer une rune.\n\nIl fallait respecter les délais.\n\nPréparer les ressources.\n\nIdentifier les lots.\n\nVérifier les consignes.\n\nEt parfois expliquer à un responsable pourquoi une amélioration avait nécessité davantage de tentatives que prévu.\n",
+      "after": "Aux améliorations s’ajoutaient les délais à respecter, les ressources à préparer, les lots à identifier et les consignes à vérifier. Il fallait parfois expliquer à un responsable pourquoi une pièce avait nécessité davantage de tentatives que prévu.\n"
+    },
+    {
+      "before_start": 510854,
+      "after_start": 507814,
+      "before": "Aucun nouvel effet ne s’était déclenché.\n\nAucune rune n’avait été sacrifiée.\n\nElle n’avait pas utilisé Aura runique.\n\n",
+      "after": ""
+    },
+    {
+      "before_start": 511216,
+      "after_start": 508058,
+      "before": "Hasol contempla le loup vaincu.\n\nSon Attaque restait importante pour les dégâts ordinaires de son épée.\n\nMais sa Puissance arcanique influençait désormais beaucoup plus directement l’efficacité de ses coups, grâce au système critique.\n\nC’était précisément ce qu’elle avait recherché en modifiant son équipement.\n\n",
+      "after": ""
+    },
+    {
+      "before_start": 513070,
+      "after_start": 509599,
+      "before": "Elle ne chercha pas à poursuivre l’animal blessé.\n\nC’était précisément ce genre de décision qui avait permis aux loups de la surprendre pendant leur première chasse.\n\nCette fois, elle conserva une position qui lui permettait de voir les deux adversaires.\n",
+      "after": "Elle laissa l’animal blessé reculer et conserva les deux adversaires dans son champ de vision.\n"
+    },
+    {
+      "before_start": 513967,
+      "after_start": 510336,
+      "before": "Hasol contempla les trois loups.\n\nQuelques semaines auparavant, des créatures semblables lui avaient infligé des blessures sérieuses.\n\nAujourd’hui, elle parvenait à mieux contrôler leurs mouvements.\n\nSes nouvelles runes lui permettaient de les vaincre plus efficacement.\n\nEt surtout, elle n’avait plus besoin de combattre comme si chaque adversaire représentait une urgence absolue.\n\nElle pouvait observer.\n\nChoisir.\n\nAttendre.\n\nPuis frapper.\n\nHasol sourit.\n",
+      "after": "Hasol contempla les trois loups. Elle avait pu attendre ses ouvertures sans céder à la panique de leurs premières sorties.\n"
+    },
+    {
+      "before_start": 532050,
+      "after_start": 528084,
+      "before": "Elle avait réussi.\n\nElle venait de bloquer une attaque qui, quelques semaines auparavant, l’aurait probablement projetée au sol.\n\nUn sourire traversa brièvement son visage.\n\nMais elle n’eut pas le temps de s’en réjouir.\n",
+      "after": "Quelques semaines auparavant, cette attaque l’aurait probablement projetée au sol. Elle n’eut pas le temps de s’en réjouir.\n"
+    },
+    {
+      "before_start": 533003,
+      "after_start": 528941,
+      "before": "Hasol comprit qu’elle n’avait pas besoin de se jeter désespérément entre elles pour la sauver.\n\nElle avait besoin d’agir correctement.\n",
+      "after": "Hasol retint l’élan qui l’aurait jetée entre les crocs et son amie. Yoon se dégageait déjà.\n"
+    },
+    {
+      "before_start": 533453,
+      "after_start": 529348,
+      "before": "Hasol sentit une bouffée de soulagement.\n\nCette fois, elle avait protégé son amie sans offrir son bras à l’adversaire.\n\nEt Yoon avait réussi à se mettre en sécurité sans attendre qu’on vienne la chercher.\n\nElles progressaient vraiment.\n",
+      "after": "Hasol put reprendre sa garde : Yoon était à l’abri, et son propre bras hors de portée des crocs.\n"
+    },
+    {
+      "before_start": 536844,
+      "after_start": 532600,
+      "before": "Hasol sentit une énergie nouvelle parcourir son équipement.\n\nElle connaissait déjà cette sensation.\n\nPourtant, cette fois, elle comprit immédiatement ce que cela impliquait.\n\nSa Puissance arcanique effective venait d’augmenter.\n\nSon taux critique aussi.\n\nEt ses dégâts critiques.\n",
+      "after": "Avec sa Puissance arcanique effective, son taux critique et ses dégâts critiques avaient augmenté. Hasol raffermit sa prise.\n"
+    },
+    {
+      "before_start": 538686,
+      "after_start": 534287,
+      "before": "Hasol sentit immédiatement la différence.\n\nCe n’était pas Infiltration runique.\n\nElle n’avait pas lancé Aura runique.\n\nAucune rune n’avait été détruite.\n\nIl s’agissait simplement d’un coup critique porté avec son épée.\n\nMais son taux critique augmenté lui avait donné davantage de chances de l’obtenir.\n\nEt ses dégâts critiques renforcés avaient rendu l’impact considérablement plus dangereux.\n",
+      "after": "Ce critique à l’épée avait creusé une blessure bien plus profonde que les coups précédents.\n"
+    },
+    {
+      "before_start": 539148,
+      "after_start": 534447,
+      "before": "Hasol sentit son cœur s’emballer.\n\nÇa fonctionne.\n\nSes investissements.\n\nSes deux nouvelles runes Arcanique rares bleues, 3★.\n\nSes améliorations jusqu’à +6.\n\nTout cela lui permettait de produire des coups bien plus dangereux qu’auparavant.\n\nLe résultat était enfin visible.\n\nEt pourtant, l’alpha ne tomba pas.\n",
+      "after": "Hasol avait payé cher ses deux nouvelles runes Arcanique rares bleues, 3★, et ses améliorations jusqu’à +6. La trace sur le flanc de l’alpha lui en montrait le résultat ; pourtant, il ne tomba pas.\n"
+    },
+    {
+      "before_start": 552574,
+      "after_start": 547761,
+      "before": "Elle repensa à leur stratégie.\n\nAu côté blessé de l’alpha.\n\nAux déplacements que Yoon avait repérés.\n\nÀ la manière dont elles avaient utilisé les rochers.\n\nEt au moment où Résonance runique avait renforcé son équipement.\n\nCe n’était pas seulement une question de statistiques.\n\nC’était la manière dont elles avaient appris à les exploiter.\n",
+      "after": "Elle repensa au côté blessé de l’alpha, aux déplacements repérés par Yoon, aux rochers et au moment choisi pour Résonance runique. Il lui restait à retrouver ces ouvertures autrement que dans l’urgence.\n"
+    },
+    {
+      "before_start": 555760,
+      "after_start": 550810,
+      "before": "Hasol sentit une chaleur agréable lui monter dans la poitrine.\n",
+      "after": "Hasol chercha le regard de son amie.\n"
+    },
+    {
+      "before_start": 561760,
+      "after_start": 556784,
+      "before": "Hasol comprit quelque chose.\n\nElle avait longtemps cru que devenir forte signifiait posséder suffisamment de puissance pour vaincre un ennemi par elle-même.\n\nMais aujourd’hui, elle avait découvert une force différente.\n\nCelle qui permettait de reconnaître ses limites.\n\nDe faire confiance à quelqu’un d’autre.\n\nEt de construire une victoire à partir de deux manières de combattre qui se complétaient.\n",
+      "after": "Autrefois, elle s’imaginait vaincre seule dès qu’elle aurait assez de puissance. Ce soir, en repassant le combat, elle entendait encore les avertissements de Yoon au milieu du fracas des coups.\n"
+    },
+    {
+      "before_start": 562704,
+      "after_start": 557521,
+      "before": "Mais elle avait vaincu un loup alpha de niveau douze avec Yoon.\n\nPas parce qu’elle avait soudainement reçu une compétence miraculeuse capable de résoudre tous ses problèmes.\n\nPas parce que ses dix runes la rendaient invincible.\n\nMais parce qu’elle avait appris à utiliser ce qu’elle possédait.\n\nEt parce qu’elle n’était plus seule.\n\nUn sourire apparut lentement sur son visage.\n",
+      "after": "Mais elle avait vaincu un loup alpha de niveau douze avec Yoon, à l’épée et avec les compétences qu’elles possédaient déjà. Ses blessures la tiraillaient encore lorsqu’elle bougeait ; elle les sentait sans honte ce soir.\n"
+    },
+    {
+      "before_start": 614999,
+      "after_start": 609659,
+      "before": "Elle pensa également à Infiltration runique.\n\nSi elle activait un jour Aura runique avec un succès critique, le minimum de dégâts garanti pendant la courte durée d'Infiltration serait lui aussi considérablement renforcé par sa nouvelle Puissance arcanique.\n\nCe n'était pas un effet qui s'activait simplement parce qu'un coup d'épée était critique.\n",
+      "after": "Elle pensa également au plancher de dégâts d'Infiltration runique, désormais renforcé si elle obtenait une activation critique d'Aura.\n"
+    },
+    {
+      "before_start": 623725,
+      "after_start": 618172,
+      "before": "Puis elle remarqua quelque chose.\n\n— Mais… tu n'as plus tes runes Énergie, la rare bleue et la peu commune verte, trois étoiles, +9.\n",
+      "after": "Puis elle remarqua l'absence des deux Énergie, la rare bleue et la peu commune verte, 3★.\n\n— Mais… où sont passées tes Énergie ?\n"
+    },
+    {
+      "before_start": 624063,
+      "after_start": 618506,
+      "before": "La jeune Sage les reconnut immédiatement.\n\n— Tes anciennes Énergie, la rare bleue et la peu commune verte, trois étoiles, +9 ?\n",
+      "after": "La jeune Sage reconnut immédiatement les deux Énergie, la rare bleue et la peu commune verte, 3★.\n\n— Tu les as gardées ?\n"
+    },
+    {
+      "before_start": 624745,
+      "after_start": 619182,
+      "before": "— Tu les as améliorées jusqu'à +9 !\n",
+      "after": "— Tu viens à peine de les améliorer !\n"
+    },
+    {
+      "before_start": 642797,
+      "after_start": 637236,
+      "before": "Yoon remarqua immédiatement son expression.\n\n— Hasol.\n",
+      "after": "Yoon attendit, sans regarder sa fiche.\n\n— Je ne te demande pas ton niveau, cette fois.\n\nHasol garda les yeux sur les chiffres.\n\n— Je suis contente pour toi !\n\n— Je sais.\n\nLa jeune Sage se rapprocha.\n\n— Mais tu es frustrée.\n\nHasol resta silencieuse.\n\nPuis acquiesça.\n\n— Un peu.\n\nYoon ne répondit pas tout de suite.\n\n— À cause de l'Académie ?\n\nHasol réfléchit longtemps avant de répondre.\n\n— Parce que j'ai déjà passé trois ans à regarder les autres progresser pendant que je restais derrière.\n\nLe sourire de Yoon s'effaça.\n\nHasol poursuivit :\n\n— Je sais que nos classes ne fonctionnent pas de la même manière. Je sais que tu peux gagner des niveaux plus rapidement.\n\nElle contempla ses mains.\n\n— Mais je n'ai plus envie de vivre ça.\n\nYoon resta silencieuse.\n\nPuis prit doucement sa main.\n\n— Hasol…\n"
+    },
+    {
+      "before_start": 642885,
+      "after_start": 638067,
+      "before": "— Quoi ?\n\n— Tu fais encore cette tête.\n\nHasol soupira.\n\n— Quelle tête ?\n",
+      "after": "— Tu sais que tu n'as pas besoin d'avoir un niveau supérieur au mien pour être forte ?\n\nHasol sourit faiblement.\n\n— Je sais.\n\n— Et tu sais que je suis heureuse chaque fois que tu progresses ?\n\nElle acquiesça.\n\n— Oui.\n"
+    },
+    {
+      "before_start": 642972,
+      "after_start": 638299,
+      "before": "— Celle que tu fais quand je monte de niveau.\n\nHasol détourna les yeux.\n\n— Je suis contente pour toi !\n",
+      "after": "— Alors pourquoi tu te mets autant de pression ?\n\nHasol fit courir son pouce sur le bord du banc.\n\n— Parce que je suis têtue.\n\n— Ça, je le savais déjà, répondit Yoon, sans lâcher sa main.\n\nHasol releva enfin les yeux.\n\n— Mais je ne vais pas arrêter.\n\nYoon pencha la tête.\n\n— De chasser ?\n\n— Oui.\n\nHasol sourit.\n\n— Je veux devenir assez forte pour me battre à tes côtés sans avoir l'impression de te ralentir.\n\nLa jeune Sage la contempla.\n\nPuis serra doucement sa main.\n\n— Tu ne me ralentis pas.\n\nHasol baissa les yeux.\n\nYoon poursuivit :\n\n— Tu m'as appris à anticiper. À utiliser le terrain. À faire confiance à quelqu'un pendant un combat.\n\nElle sourit.\n\n— Et maintenant, tu m'as donné des runes qui rendent mes soins beaucoup plus efficaces.\n\nHasol releva les yeux.\n\n— C'est différent.\n\n— Peut-être.\n\nYoon haussa les épaules.\n\n— Mais ce n'est pas moins important.\n\nHasol regarda leurs mains jointes.\n\n— Je vais quand même essayer de te rattraper.\n\n— Je continuerai à progresser, moi aussi.\n"
+    },
+    {
+      "before_start": 643088,
+      "after_start": 639304,
+      "before": "La jeune Sage se rapprocha.\n\n— Mais tu es frustrée.\n\nHasol resta silencieuse.\n\nPuis acquiesça.\n\n— Un peu.\n\nYoon lui adressa un sourire.\n\n— Pourquoi ?\n\nHasol réfléchit longtemps avant de répondre.\n\n— Parce que j'ai déjà passé trois ans à regarder les autres progresser pendant que je restais derrière.\n\nLe sourire de Yoon s'effaça.\n\nHasol poursuivit :\n\n— Je sais que nos classes ne fonctionnent pas de la même manière. Je sais que tu peux gagner des niveaux plus rapidement.\n\nElle contempla ses mains.\n\n— Mais je n'ai plus envie de vivre ça.\n\nYoon resta silencieuse.\n\nPuis prit doucement sa main.\n\n— Hasol…\n\nLa jeune femme releva les yeux.\n\n— Tu sais que tu n'as pas besoin d'avoir un niveau supérieur au mien pour être forte ?\n\nHasol sourit faiblement.\n\n— Je sais.\n\n— Et tu sais que je suis heureuse chaque fois que tu progresses ?\n\nElle acquiesça.\n\n— Oui.\n\nYoon sourit.\n\n— Alors pourquoi tu te mets autant de pression ?\n\nHasol réfléchit.\n\nPuis éclata d'un petit rire.\n\n— Parce que je suis têtue.\n\nLa jeune Sage resta immobile.\n\nPuis éclata de rire.\n\n— Ah ! Ça, je le savais déjà !\n\nHasol rit avec elle.\n\nPuis son expression se fit plus déterminée.\n\n— Mais je ne vais pas arrêter.\n\nYoon pencha la tête.\n\n— De chasser ?\n\n— Oui.\n\nHasol sourit.\n\n— Je veux devenir assez forte pour me battre à tes côtés sans avoir l'impression de te ralentir.\n\nLa jeune Sage la contempla.\n\nPuis serra doucement sa main.\n\n— Tu ne me ralentis pas.\n\nHasol baissa les yeux.\n\nYoon poursuivit :\n\n— Tu m'as appris à anticiper. À utiliser le terrain. À faire confiance à quelqu'un pendant un combat.\n\nElle sourit.\n\n— Et maintenant, tu m'as donné des runes qui rendent mes soins beaucoup plus efficaces.\n\nHasol releva les yeux.\n\n— C'est différent.\n\n— Peut-être.\n\nYoon haussa les épaules.\n\n— Mais ce n'est pas moins important.\n\nUn silence passa.\n\nPuis Hasol sourit.\n\n— Je vais quand même essayer de te rattraper.\n\nYoon éclata de rire.\n\n— Très bien !\n\nElle releva fièrement le menton.\n\n— Mais sache que je compte bien continuer à progresser.\n\nHasol sourit.\n\n— Moi aussi.\n\nLes deux amies se regardèrent.\n\nPuis éclatèrent de rire.\n",
+      "after": "Cette fois, Hasol ne rouvrit pas sa fiche. Elle resta près de Yoon, encore contrariée par l'écart, mais moins pressée de le justifier.\n"
+    },
+    {
+      "before_start": 686814,
+      "after_start": 681067,
+      "before": "Son pelage presque noir était parcouru de cicatrices. Une partie de son oreille gauche avait disparu, et une ancienne blessure déformait légèrement son museau.\n\nIl avançait lentement.\n\nComme s’il savait que ses proies ne pouvaient plus lui échapper.\n",
+      "after": "Son pelage presque noir était parcouru de cicatrices. Une partie de son oreille gauche avait disparu, et une ancienne blessure déformait légèrement son museau. Il avançait lentement ; derrière Ray, l’archer ne pouvait même pas se remettre debout.\n"
+    },
+    {
+      "before_start": 688871,
+      "after_start": 683121,
+      "before": "La jeune femme observa l’alpha.\n\nElle avait peur.\n\nPas cette inquiétude familière qui précédait un combat ordinaire.\n\nUne peur véritable, qui lui nouait l’estomac et rendait sa respiration trop courte.\n\nMais les trois chasseurs n’avaient aucune chance de s’échapper seuls.\n",
+      "after": "La jeune femme observa l’alpha, l’estomac noué, la respiration trop courte. Le guerrier qui l’avait raillée quelques minutes plus tôt tremblait derrière sa garde. Elle lui avait conseillé de vérifier avant d’attaquer ; avoir eu raison ne lui donnait aucune satisfaction.\n\nLes trois chasseurs n’avaient aucune chance de s’échapper seuls.\n"
+    },
+    {
+      "before_start": 690326,
+      "after_start": 684640,
+      "before": "Hasol recula, cherchant à conserver suffisamment d’espace pour manœuvrer.\n\nSon adversaire était immense.\n\nMais surtout, il était rapide.\n\nBien trop rapide pour qu’elle puisse simplement compter sur sa puissance.\n",
+      "after": "Hasol recula, cherchant à conserver suffisamment d’espace pour manœuvrer. Malgré sa taille, le loup la suivait trop vite ; derrière elle, Ray était encore à terre.\n"
+    },
+    {
+      "before_start": 695118,
+      "after_start": 689384,
+      "before": "Elle tourna les yeux vers Ray.\n",
+      "after": "Elle tourna les yeux vers Ray. Quelques minutes plus tôt, elle avait voulu s’éloigner de lui ; maintenant, il lui fallait compter sur sa réponse.\n"
+    },
+    {
+      "before_start": 699087,
+      "after_start": 693468,
+      "before": "Hasol contempla le corps de l’animal.\n\nSes mains tremblaient.\n\nSon épée lui semblait soudain terriblement lourde.\n",
+      "after": "Hasol contempla le corps de l’animal. Les trois chasseurs étaient encore vivants. Ses mains tremblaient pourtant, et son épée lui semblait soudain terriblement lourde.\n"
+    },
+    {
+      "before_start": 751750,
+      "after_start": 746185,
+      "before": "Il portait des vêtements ordinaires et une sacoche de cuir dans laquelle dépassait le coin d’un livre.\n",
+      "after": "Il portait des vêtements ordinaires et une sacoche de cuir de laquelle dépassait le coin d’un livre.\n"
+    },
+    {
+      "before_start": 780192,
+      "after_start": 774625,
+      "before": "Elle avait économisé.\n\nCompté.\n\nEt recommencé le lendemain.\n",
+      "after": "Elle avait compté ses économies, puis recommencé le lendemain.\n"
+    },
+    {
+      "before_start": 794121,
+      "after_start": 788557,
+      "before": "Mais ils étaient entrés ensemble.\n\nIls avaient commis des erreurs.\n\nAppris à les corriger.\n\nEt quitté le donjon tous les trois.\n",
+      "after": "Mais ils étaient entrés ensemble, avaient appris à corriger leurs erreurs et quitté le donjon tous les trois.\n"
+    },
+    {
+      "before_start": 796058,
+      "after_start": 790476,
+      "before": "Elle plaisantait.\n\nIntervenait lorsqu’un silence devenait gênant.\n\nEt savait changer de sujet lorsque Hasol se refermait.\n",
+      "after": "Elle plaisantait, intervenait lorsqu’un silence devenait gênant et savait changer de sujet lorsque Hasol se refermait.\n"
+    },
+    {
+      "before_start": 810740,
+      "after_start": 805155,
+      "before": "Jusqu’à présent, elle associait surtout sa rémunération à une amélioration réussie.\n\nUne rune remise au client.\n\nUn résultat visible.\n\nUn travail terminé.\n",
+      "after": "Jusqu’à présent, elle associait surtout sa rémunération à une amélioration réussie, à une rune remise au client une fois le travail terminé.\n"
+    },
+    {
+      "before_start": 830877,
+      "after_start": 825278,
+      "before": "Hasol sentit une chaleur agréable lui monter dans la poitrine.\n\n",
+      "after": ""
+    },
+    {
+      "before_start": 850048,
+      "after_start": 844385,
+      "before": "Elle ignorait qu’elle venait de regarder son père partir pour la dernière fois.\n\n",
+      "after": ""
+    },
+    {
+      "before_start": 855570,
+      "after_start": 849826,
+      "before": "Iseria se mit à pleurer.\n\nPas discrètement.\n\nPas comme lorsqu’une mauvaise nouvelle venait simplement troubler une journée.\n\nElle pleurait avec une douleur si profonde qu’Hasol ne l’avait jamais entendue dans sa voix.\n",
+      "after": "Iseria se mit à pleurer avec une douleur qu’Hasol ne lui avait jamais entendue dans la voix.\n"
+    },
+    {
+      "before_start": 871152,
+      "after_start": 865283,
+      "before": "Et cela ne changeait rien.\n\nSon père était toujours mort.\n\n",
+      "after": ""
+    },
+    {
+      "before_start": 873385,
+      "after_start": 867457,
+      "before": "Elle avait travaillé.\n\nChassé.\n\nSouffert.\n\nÉchoué.\n\nEt recommencé.\n",
+      "after": "Elle avait travaillé, chassé, souffert ; après chaque échec, elle avait recommencé.\n"
+    },
+    {
+      "before_start": 883664,
+      "after_start": 877753,
+      "before": "— Mais je crois que tu essaies de juger cette journée avec ce que tu sais maintenant.\n",
+      "after": "— À ta place, j’aurais cru avoir le temps, moi aussi.\n"
+    },
+    {
+      "before_start": 950528,
+      "after_start": 944585,
+      "before": "Et elle comprenait enfin pourquoi leur première défaite avait été nécessaire.\n\nIls n’avaient pas seulement manqué de puissance.\n\nIls avaient manqué d’un regard différent.\n\n",
+      "after": ""
+    },
+    {
+      "before_start": 954285,
+      "after_start": 948170,
+      "before": "Ce soir-là, elle comprit quelque chose qu’elle n’aurait pas su expliquer quelques mois auparavant.\n\nElle pouvait être heureuse.\n\nEt son père pouvait continuer à lui manquer.\n\nLes deux sentiments n’étaient pas obligés de s’effacer l’un l’autre.\n\n",
+      "after": ""
+    },
+    {
+      "before_start": 957263,
+      "after_start": 950903,
+      "before": "La vie reprit.\n\nAvec ses tâches ordinaires.\n\nSes difficultés.\n\nEt ses journées qui ne se déroulaient jamais exactement comme prévu.\n",
+      "after": "La vie reprit entre les rapports à corriger, les outils à réparer et les engagements de chacun.\n"
+    },
+    {
+      "before_start": 961249,
+      "after_start": 954853,
+      "before": "\nElle n’abandonnait pas les activités de son père.\n\nElle apprenait enfin à ne pas essayer de tout faire seule.\n",
+      "after": ""
+    },
+    {
+      "before_start": 970461,
+      "after_start": 963954,
+      "before": "Pour la première fois, elle comprit vraiment ce qu’il lui avait dit.\n\nLa confiance pouvait coûter une affaire à court terme.\n\nMais elle pouvait aussi construire quelque chose de beaucoup plus durable.\n\n",
+      "after": ""
+    },
+    {
+      "before_start": 973640,
+      "after_start": 966931,
+      "before": "\nL’absence d’Armin n’avait pas disparu.\n\nElle avait simplement trouvé une place dans les journées qu’Hasol continuait de vivre.\n",
+      "after": ""
+    },
+    {
+      "before_start": 1050969,
+      "after_start": 1044132,
+      "before": "L’absence de son père l’accompagna par instants. Elle ne remplit pas toute la journée. Hasol pensa à lui en voyant sa mère lever son verre, puis Zio lui demanda de lui passer un plat et elle revint au repas. Elle pouvait aimer ceux qui étaient là sans cesser d’aimer celui qui manquait.\n",
+      "after": "L’absence de son père l’accompagna par instants. Elle ne remplit pas toute la journée. Hasol pensa à lui en voyant sa mère lever son verre, puis Zio lui demanda de lui passer un plat et elle revint au repas.\n"
+    },
+    {
+      "before_start": 1063718,
+      "after_start": 1056802,
+      "before": "— Tu as peur de quelque chose que tu ne comprends pas. Ce n’est pas une honte.\n",
+      "after": "— Je ne sais pas non plus ce que j’aurais fait devant cette fenêtre.\n"
+    },
+    {
+      "before_start": 1064166,
+      "after_start": 1057240,
+      "before": "Il existait toujours un adversaire inconnu.\n\nUn combat mal préparé.\n\nUne décision dont on ne connaissait pas les conséquences.\n",
+      "after": "Il restait des adversaires inconnus, des combats mal préparés, des décisions dont on ne connaissait pas les conséquences.\n"
+    },
+    {
+      "before_start": 1072658,
+      "after_start": 1065727,
+      "before": "Elle ignorait encore que ce serait leur dernier petit déjeuner ensemble.\n\n",
+      "after": ""
+    },
+    {
+      "before_start": 1082580,
+      "after_start": 1075575,
+      "before": "Elle devait chercher.\n\nComme les autres.\n",
+      "after": "Elle devait chercher comme les autres.\n"
+    },
+    {
+      "before_start": 1085735,
+      "after_start": 1078728,
+      "before": "Mais cette victoire ne changea rien à ce qui s’était produit.\n\n",
+      "after": ""
+    },
+    {
+      "before_start": 1089754,
+      "after_start": 1082684,
+      "before": "Zio ne lui dit pas que sa colère était inutile.\n\nIl ne lui demanda pas de pardonner.\n\nIl ne prétendit pas que tout irait bientôt mieux.\n\nIl se contenta de prendre son propre équipement.\n",
+      "after": "Zio prit son propre équipement.\n"
+    },
+    {
+      "before_start": 1091786,
+      "after_start": 1084562,
+      "before": "\nEt toutes avaient atteint le niveau maximal d’amélioration.\n\n+15.\n",
+      "after": ""
+    },
+    {
+      "before_start": 1166428,
+      "after_start": 1159137,
+      "before": "Mais elle ne ressentait plus rien en l’entendant.\n",
+      "after": "Elle écoutait les éloges sans savoir quoi en faire.\n"
+    },
+    {
+      "before_start": 1169911,
+      "after_start": 1162622,
+      "before": "Le monde entier commençait enfin à la reconnaître comme une chasseuse légendaire.\n\nLa seule chose qu’elle aurait voulue, c’était que son père et sa mère soient encore là pour le voir.\n\n",
+      "after": ""
+    },
+    {
+      "before_start": 1176102,
+      "after_start": 1168628,
+      "before": "\nElle ne savait pas encore combien cette image lui manquerait.\n",
+      "after": ""
+    },
+    {
+      "before_start": 1223763,
+      "after_start": 1216226,
+      "before": "— Je sais qu'il y a une assiette devant toi.\n",
+      "after": "— J'aimerais manger avec vous. Il y a une assiette devant toi.\n"
+    },
+    {
+      "before_start": 1232586,
+      "after_start": 1225067,
+      "before": "Mais Zio lui interdit presque de passer la seconde nuit dans l'atelier.\n",
+      "after": "Mais Zio insista pour qu'elle ne passe pas la seconde nuit dans l'atelier.\n"
+    },
+    {
+      "before_start": 1233780,
+      "after_start": 1226264,
+      "before": "— Parce que quelqu'un doit réfléchir pendant que tu prépares ta prochaine attaque.\n",
+      "after": "— Parce que je m'accroche au plan. Ça m'aide.\n"
+    },
+    {
+      "before_start": 1234681,
+      "after_start": 1227128,
+      "before": "Ces chiffres n'étaient pas des effectifs.\n\nUne unité de quatre-vingts points pouvait rassembler des chasseurs de raretés différentes.\n\n",
+      "after": ""
+    },
+    {
+      "before_start": 1235659,
+      "after_start": 1227971,
+      "before": "Mais au lieu de ressentir de la fierté, elle se demanda seulement combien de personnes risquaient de ne pas rentrer chez elles.\n",
+      "after": "Elle se demanda combien de personnes risquaient de ne pas rentrer chez elles.\n"
+    },
+    {
+      "before_start": 1310935,
+      "after_start": 1303197,
+      "before": "— Suffisamment.\n",
+      "after": "— J'ai assez dormi.\n"
+    },
+    {
+      "before_start": 1313254,
+      "after_start": 1305520,
+      "before": "— Mais tu ne peux pas vivre à sa place.\n",
+      "after": "— Je voudrais qu'elle revienne aussi. Je ne sais pas comment l'aider à s'arrêter.\n"
+    },
+    {
+      "before_start": 1330260,
+      "after_start": 1322568,
+      "before": "Il ne s'agissait pas de quatre cents personnes.\n\nSeulement de quatre cents points de rareté, répartis entre plusieurs dizaines de combattants.\n",
+      "after": "Plusieurs dizaines de combattants allaient devoir coordonner leurs mouvements.\n"
+    },
+    {
+      "before_start": 1338320,
+      "after_start": 1330564,
+      "before": "\nHasol ne savait pas encore que c'était la dernière fois qu'ils la franchissaient ensemble.\n",
+      "after": ""
+    },
+    {
+      "before_start": 1365684,
+      "after_start": 1357836,
+      "before": "\nMais un Gardien ne choisissait pas toujours les batailles qu'il devait mener.\n\nParfois, il devait simplement décider ce qu'il refusait de laisser détruire.\n",
+      "after": ""
+    }
+  ]
+}

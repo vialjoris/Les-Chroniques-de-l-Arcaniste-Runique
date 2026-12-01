@@ -859,8 +859,6 @@ Hasol ferma les yeux.
 
 À cet instant, elle se sentit capable d’accomplir n’importe quoi.
 
-Elle ignorait encore que ce jour, qui aurait dû être le plus heureux de sa jeunesse, marquait également le commencement de trois années de souffrance.
-
 ---
 
 ## III. Les deux cadeaux
@@ -1164,8 +1162,6 @@ Il lui ébouriffa les cheveux.
 — Je n’en ai jamais douté.
 
 Cette nuit-là, Hasol s’endormit en imaginant les aventures qui l’attendaient.
-
-Elle ne savait pas encore que ces deux runes rares à six étoiles deviendraient les témoins silencieux des années les plus difficiles de sa vie.
 
 ---
 
@@ -1980,9 +1976,7 @@ Ray esquissa un sourire embarrassé.
 
 — Oui, mais c’était il y a longtemps.
 
-Hasol sentit quelque chose se briser doucement en elle.
-
-Il y a longtemps.
+*Il y a longtemps.*
 
 Elle aurait voulu lui rappeler qu’ils avaient encore parlé de leur future équipe quelques semaines avant la Révélation.
 
@@ -1990,7 +1984,7 @@ Qu’il lui avait promis de lui montrer ses premiers sorts.
 
 Qu’elle l’avait félicité lorsqu’il avait obtenu sa classe commune de mage.
 
-Mais les mots restèrent coincés dans sa gorge.
+Elle ne lui rappela rien de tout cela.
 
 Le guerrier éclata de rire.
 
@@ -2392,25 +2386,9 @@ Hasol resta seule près de l’entrée.
 
 Elle contempla longuement la couverture abîmée de son carnet.
 
-Pendant des mois, elle avait espéré que Ray prononce quelques mots pour la défendre.
+Elle avait attendu ces mots de Ray pendant des mois. Ils étaient venus d’un garçon qui la connaissait à peine et qui était reparti sans rien lui demander.
 
-Ce jour-là, un garçon qui la connaissait à peine l’avait fait à sa place.
-
-Et il avait même osé dire à Ray ce qu’elle n’avait jamais trouvé le courage de lui reprocher.
-
-Elle n’oublia jamais cette journée.
-
-Ni les paroles de son ancien ami.
-
-Ni son silence lorsqu’elle avait eu besoin de lui.
-
-Ni le regard tranquille de Zio Notos lorsqu’il lui avait dit de continuer à avancer.
-
-Ce fut l’un des rares souvenirs réconfortants de ses années à l’Académie.
-
-Et, bien des années plus tard, lorsqu’elle repenserait à cette journée, elle se souviendrait surtout d’une chose :
-
-Zio avait été le premier à lui montrer qu’on pouvait défendre quelqu’un sans rien attendre en retour.
+Les paroles de Ray resteraient. Mais en rouvrant ce carnet, elle pourrait aussi retrouver celles de Zio : *Alors continue.*
 
 ---
 
@@ -2540,7 +2518,7 @@ Il avait fallu quelques secondes avant qu’il réponde.
 
 Elle connaissait la distinction. Elle l’avait apprise dans les livres, puis retrouvée dans chacun de ses échecs. Pourtant, l’entendre formulée aussi simplement lui avait fait l’effet d’une porte refermée avec douceur.
 
-Son corps accumulait de quoi nourrir une puissance qu’aucun geste appris ne parvenait à façonner. On lui parlait de potentiel, de réserves remarquables, d’une évolution que les instructeurs ne savaient pas expliquer entièrement. Mais lorsqu’elle demandait ce qu’elle pouvait en faire, les mots devenaient plus prudents.
+On lui parlait de potentiel, de réserves remarquables. Mais lorsqu’elle demandait ce qu’elle pouvait en faire, les mots devenaient plus prudents.
 
 Il fallait attendre.
 
@@ -3284,15 +3262,7 @@ Dix emplacements runiques.
 
 Elle connaissait suffisamment les principes des runes pour comprendre ce que cela représentait.
 
-Chaque rune pouvait renforcer une ou plusieurs caractéristiques.
-
-Certaines augmentaient l’Attaque.
-
-D’autres la Défense.
-
-D’autres encore la Vitesse ou les Points de vie.
-
-Et les runes appartenant à un même ensemble pouvaient activer des bonus supplémentaires.
+Attaque, Défense, Vitesse, Points de vie, Mana, Puissance arcanique, Résistance et Précision : les runes pouvaient lui apporter ce qui lui manquait, avec des bonus supplémentaires si elle réunissait les ensembles nécessaires.
 
 Un chasseur ordinaire devait faire des choix difficiles.
 
@@ -3644,9 +3614,7 @@ Sa mère lut sans parler. Son regard s’arrêta sur la dernière phrase de l’
 
 — Tous ces slimes ont compté.
 
-Hasol sentit sa gorge se serrer de nouveau.
-
-— Huit paliers, maman.
+— Huit paliers, maman, reprit-elle.
 
 Elle fit apparaître une seconde fenêtre.
 
@@ -3965,9 +3933,7 @@ Sa mère posa une main sur son épaule.
 
 — Oui.
 
-Hasol regarda les ressources consommées, celles qui restaient, puis la Fatal rare, trois étoiles, désormais +3. L’échec n’avait pas disparu parce qu’elle avait fini par réussir. Il faisait partie du prix payé pour obtenir ce résultat.
-
-Elle comprenait mieux pourquoi sa mère avait parlé de moyens de travailler.
+Hasol regarda les ressources consommées, celles qui restaient, puis la Fatal rare, trois étoiles, désormais +3. Il avait fallu puiser dans les réserves une fois de plus qu’elle ne l’aurait voulu.
 
 — On continue jusqu’à +6 ? demanda-t-elle pourtant.
 
@@ -4173,7 +4139,7 @@ Elle avait espéré davantage. Pas nécessairement gagner, se dit-elle. Puis ell
 
 À la place, elle avait reçu trois touches.
 
-Elle regarda les marques sur ses vêtements. L’exercice ne disait pas que son corps n’avait plus de force ou que ses PV étaient épuisés. Il disait quelque chose de plus simple et de plus difficile à accepter : elle avait encore laissé passer trois attaques en moins d’une minute.
+Elle regarda les marques sur ses vêtements. Il lui restait des forces, ses PV n’étaient pas épuisés. Mais elle avait encore laissé passer trois attaques en moins d’une minute.
 
 Ses caractéristiques l’avaient aidée à tenir sa garde. Elles n’avaient pas repéré la feinte.
 
@@ -4514,11 +4480,7 @@ Hasol releva les yeux.
 
 — Tu n’as pas besoin de risquer ta vie pour que ce qui t’est arrivé soit réel. Tes dix cercles ne disparaîtront pas parce que tu prends le temps d’apprendre.
 
-Cette fois, Hasol sentit les larmes monter. Elle les retint, non pour les cacher, mais parce qu’elle essayait encore de comprendre ce qui lui faisait si mal dans ces mots.
-
-Elle avait passé trois ans à attendre une preuve.
-
-Maintenant qu’elle en possédait une, elle avait peur qu’elle ne suffise pas.
+Cette fois, Hasol sentit les larmes monter. Elle avait enfin une preuve, après trois ans d’attente, et craignait encore qu’elle ne suffise pas.
 
 Sa mère se rapprocha et la serra doucement contre elle, en évitant son bras.
 
@@ -4615,7 +4577,7 @@ Elle aurait préféré les lire debout.
 
 En se redressant sur son bras valide, elle aperçut le banc et son carnet resté ouvert. Elle avait passé le début de la matinée à reprendre les déplacements qu’elle connaissait depuis des années : garder les pieds assez écartés, déplacer la garde avec le corps, ne pas croiser les jambes pour aller plus vite. Sans adversaire, elle savait faire. Devant une arme, elle cherchait encore à réparer ses gestes après les avoir commencés.
 
-Pourtant, cette fois, elle avait retenu ce pas inutile. Elle pouvait se rappeler le moment précis, le pied qui n’avait pas quitté le sol. Ce n’était pas seulement un nombre plus agréable dans une fenêtre.
+Pourtant, cette fois, elle avait retenu ce pas inutile. Elle se rappelait le moment précis, le pied qui n’avait pas quitté le sol.
 
 Elle récupéra son épée et se tourna vers le mannequin. Son pouce chercha presque le réglage de départ. Alors la manche frotta contre le bandage déplacé et une douleur plus nette remonta de son avant-bras.
 
@@ -4858,7 +4820,7 @@ Orven se pencha pour lire les effets qu’elle lui montrait, puis revint aux emp
 
 — Je n’ai pas rencontré de cas pareil en plus de vingt-cinq ans de métier, dit-il enfin.
 
-Hasol sentit revenir cette attente dangereuse, celle qui lui faisait chercher dans un visage la promesse que tout allait changer. Orven posa pourtant la plume sur la table et passa à une question pratique.
+Hasol chercha dans son visage ce qu’il pensait de cette découverte. Orven posa la plume sur la table.
 
 — Qui est au courant ?
 
@@ -4943,7 +4905,7 @@ Il lui désigna le support.
 
 — Vérifie d’abord l’état.
 
-Hasol se pencha. Son cœur battait jusque dans sa gorge, mais les lignes de l’interface étaient nettes. Elle les lut, confirma le maintien à +1, contrôla la principale et l’absence de secondaire. Rien n’avait changé.
+Hasol se pencha. Les lignes de l’interface étaient nettes. Elle les lut, confirma le maintien à +1, contrôla la principale et l’absence de secondaire. Rien n’avait changé.
 
 Orven nota l’échec et les ressources utilisées.
 
@@ -5039,7 +5001,7 @@ Orven repoussa le tiroir de la hanche.
 
 — Cela ne signifie pas que ton temps ne vaut rien.
 
-Hasol regarda la bourse. À l’Académie, le mot *épreuve* signifiait qu’on attendait un résultat d’elle. Elle n’avait pas pensé qu’il pût se terminer par ce geste, une somme posée devant elle plutôt qu’une appréciation à emporter.
+Hasol regarda la bourse. Elle s’était préparée à une appréciation, comme à l’Académie. Pas à recevoir un salaire.
 
 Elle tendit la main. Le cuir gardait un pli sous ses doigts ; à travers, elle sentait le bord des pièces.
 
@@ -5313,7 +5275,7 @@ Orven s’installa à côté du support.
 
 Elle vérifia le niveau de départ de la Gardien commune blanche, deux étoiles, à +1. Puis elle commença.
 
-La circulation se forma sous ses mains. Hasol eut conscience du bruit du magasin, de l’artisan près de son épaule, et dut ramener son attention aux lignes qu’elle accompagnait. Le flux ne demandait pas qu’elle oublie le client ; il demandait qu’elle cesse de deviner son visage pendant qu’elle travaillait.
+La circulation se forma sous ses mains. Hasol entendait encore les pas du client dans la boutique. Elle ramena son attention aux lignes qu’elle accompagnait, à l’artisan près de son épaule.
 
 La résistance augmenta. Elle ajusta son geste, sentit une tension dans la nuque et expira sans retirer ses mains. L’éclat tint.
 
@@ -5491,7 +5453,7 @@ Il laissa la phrase en suspens. Hasol regarda les fiches terminées. Elle avait 
 
 — Pour récupérer, oui. C’est une bonne endurance. Je ne vais pas te donner une comparaison précise sur une seule journée et des commandes de ce genre, mais la marge est réelle.
 
-Hasol ramena sa main près de la fenêtre partagée. Les mêmes chiffres lui avaient si souvent laissé un goût amer après une montée de niveau. Elle savait, en entrant chez Orven, qu’ils pourraient servir au travail. Elle n’avait pas imaginé le plaisir de voir les commandes faites et de comprendre qu’il lui restait encore des moyens pour celles qui attendaient.
+Hasol ramena sa main près de la fenêtre partagée. Les mêmes chiffres lui avaient si souvent laissé un goût amer après une montée de niveau. Elle regarda les commandes terminées, puis celles qui attendaient encore dans leurs boîtes.
 
 — Je regardais surtout ce qu’il me manquait pour combattre, dit-elle. Je n’avais jamais travaillé assez longtemps comme cela pour voir ce que cette réserve permettait.
 
@@ -5678,7 +5640,7 @@ Orven rassembla les documents. Hasol suspendit enfin le tablier, dégagea son sa
 
 À la porte, elle se retourna.
 
-— Pour devenir une bonne artisane… il faudra apprendre à faire tout cela sans vous avoir à côté chaque fois.
+— Un jour, il faudra que j’arrive à faire tout cela sans vous avoir à côté chaque fois.
 
 Orven avait la main sur le verrou. Il ne répondit pas tout de suite.
 
@@ -5830,7 +5792,7 @@ Il alla chercher un manuel dont les coins portaient des réparations de papier. 
 
 Elle rit et ouvrit son carnet à la page marquée. Orven tourna les premiers feuillets jusqu’aux tables utiles. La lumière du matin glissait sur le bord de l’établi ; Hasol déplaça légèrement sa chaise pour ne pas lui faire d’ombre.
 
-Elle avait préparé la place, repéré une information manquante et apporté sa question. La fierté qu’elle en éprouvait était tranquille, assez solide pour ne pas lui faire précipiter la suite.
+Elle regarda son poste préparé, le carnet ouvert près du manuel. Cette fois, elle n’avait pas attendu qu’Orven lui dise par où commencer.
 
 Hasol posa sa plume près de la première ligne.
 
@@ -6177,8 +6139,6 @@ Zio leva les yeux au ciel.
 
 Ils s’installèrent sur un banc près de la fontaine.
 
-Hasol ignorait encore qu’elle venait de rencontrer quelqu’un qui allait profondément changer ses prochaines années.
-
 ## II. Une Sage pas comme les autres
 
 — Alors, tu fabriques vraiment des runes ?
@@ -6386,9 +6346,7 @@ Hasol lui adressa un sourire.
 
 Cette petite phrase lui plaisait.
 
-Yoon ne cherchait pas seulement à être utile.
-
-Elle voulait prendre part aux aventures de son équipe.
+Elle aussi aurait détesté attendre derrière un arbre.
 
 Un coup de vent souleva soudain les feuilles posées près de Yoon.
 
@@ -6756,7 +6714,7 @@ Puis un petit paquet de biscuits.
 
 Zio la regarda.
 
-— Combien de nourriture as-tu emporté ?
+— Combien de nourriture as-tu emportée ?
 
 — Le nécessaire.
 
@@ -7045,13 +7003,7 @@ Yoon rit.
 
 Elle leva aussitôt la main et commença l’incantation d’une nouvelle Vague runique.
 
-Hasol comprit alors toute l’utilité de la compétence.
-
-Le cercle continuait à soigner les alliés qui se trouvaient à l’intérieur.
-
-Mais Yoon pouvait toujours attaquer.
-
-La jeune Sage ne restait pas immobile à attendre que les autres combattent pour elle.
+Le cercle continuait à les soigner tandis que Yoon préparait son attaque. Hasol n’aurait pas à choisir entre ses soins et son aide contre le loup.
 
 Au fil de la matinée, leur coordination s’améliora.
 
@@ -7417,7 +7369,7 @@ Zio s’interrompit.
 
 Yoon leva la tête.
 
-Puis étouffa un rire.
+Un rire bref lui échappa, encore hésitant.
 
 Hasol sentit ses joues chauffer.
 
@@ -7451,7 +7403,7 @@ Hasol ouvrit la bouche.
 
 Puis la referma.
 
-Yoon éclata de rire.
+Yoon retrouva un sourire.
 
 — Il t’a eue !
 
@@ -8210,11 +8162,7 @@ Sa voix était plus basse qu’à l’ordinaire.
 
 — Mais je ne veux plus te voir te faire mordre à cause de moi.
 
-Hasol sentit sa gorge se serrer.
-
-Elle contempla son épée.
-
-Puis les deux Notos.
+Hasol contempla son épée, puis les deux Notos. Elle tarda à répondre.
 
 Elle n’avait pas l’habitude qu’on investisse autant dans ses capacités de chasseuse.
 
@@ -8569,9 +8517,7 @@ Elle sentit son cœur battre un peu plus vite.
 
 Mais cette fois, elle ne regrettait pas d’avoir parlé.
 
-Elle venait de confier une partie importante de sa vie à deux personnes qu’elle commençait à apprécier.
-
-Et aucune d’elles ne l’avait regardée comme une curiosité à exploiter.
+Les deux Notos connaissaient désormais son secret. Elle n’avait pas eu à justifier chacun de ses emplacements.
 
 Yoon resta silencieuse pendant quelques pas.
 
@@ -9221,13 +9167,7 @@ Elles mangèrent en écoutant le bruit de l’eau.
 
 Pendant quelques minutes, aucune des deux ne parla.
 
-Ce silence était différent de celui que Hasol connaissait lorsqu’elle chassait seule.
-
-Il n’était pas vide.
-
-Il n’était pas pesant.
-
-Elle pouvait simplement rester assise sans avoir à surveiller chaque bruit toute seule.
+Hasol écoutait l’eau. Pour une fois, elle n’était pas seule à guetter les bruits du bois.
 
 Yoon posa sa gourde.
 
@@ -9661,13 +9601,7 @@ La même sorte de puissance qui venait de leur permettre de combattre plus effic
 
 Elle pouvait désormais la créer elle-même.
 
-À un prix.
-
-Un prix considérable.
-
-Une rune.
-
-Entièrement détruite.
+Mais chaque activation lui prendrait une rune, définitivement.
 
 Hasol pensa immédiatement à ses dix emplacements.
 
@@ -9683,13 +9617,7 @@ Pas pour un enchantement de vingt-quatre heures.
 
 Son regard revint vers la fenêtre.
 
-Une rune quelconque…
-
-Pas nécessairement une rune rare.
-
-Pas nécessairement une rune puissante.
-
-Pas nécessairement une rune déjà améliorée.
+*Une rune quelconque…* Même une pierre faible, sans amélioration.
 
 Hasol fronça légèrement les sourcils.
 
@@ -9762,25 +9690,9 @@ Hasol regarda son épée.
 
 — Apparemment.
 
-Yoon relut la fenêtre.
+Yoon relut la fenêtre. Son doigt descendit des armes concernées jusqu’au coût.
 
-— Sur ton arme…
-
-Son doigt descendit.
-
-— Ou celle d’un allié…
-
-Puis elle atteignit le coût.
-
-Son expression changea.
-
-— Deux cents Mana…
-
-Elle continua.
-
-Puis resta silencieuse.
-
-— Une rune détruite…
+— Deux cents Mana et une rune détruite à chaque fois…
 
 Hasol acquiesça.
 
@@ -10018,23 +9930,7 @@ Quelques jours auparavant, elle y était rentrée seule après sa première chas
 
 Elle avait alors cru que progresser signifiait simplement devenir assez forte pour ne plus avoir peur.
 
-Aujourd’hui, elle comprenait que ce n’était pas aussi simple.
-
-Elle aurait encore peur.
-
-Elle ferait encore des erreurs.
-
-Elle rencontrerait des monstres bien plus dangereux que ceux des Crocs Gris.
-
-Mais elle pourrait apprendre à les affronter autrement.
-
-En comprenant ses runes.
-
-En exploitant les faiblesses de ses adversaires.
-
-En préparant ses combats.
-
-Et en faisant confiance à quelqu’un d’autre.
+La morsure lui faisait encore mal. Le week-end prochain, elles devraient préparer leur sortie, choisir leur terrain, se parler avant d’avancer. Elle y pensait déjà avec les questions qu’elle poserait à Yoon.
 
 Hasol tourna légèrement la tête.
 
@@ -10070,7 +9966,7 @@ Orven se tenait derrière son établi, une tasse fumante à la main. Il l’obse
 
 — Bonjour. Tu vas entrer, maintenant ?
 
-Hasol franchit le seuil avec un sourire embarrassé.
+Hasol franchit le seuil en ramenant sa sacoche contre elle.
 
 — Oui, pardon !
 
@@ -10837,13 +10733,7 @@ Ce travail exigeait beaucoup plus d’attention qu’elle ne l’avait imaginé.
 
 Mais elle y trouvait un plaisir particulier.
 
-Elle commençait à comprendre comment un artisan évaluait la valeur réelle d’une rune.
-
-Pas seulement sa rareté.
-
-Ni son nombre d’étoiles.
-
-Mais ce qu’elle pouvait apporter à un utilisateur précis.
+Elle commençait à évaluer les pierres autrement : leur rareté et leur nombre d’étoiles ne suffisaient pas, il fallait encore trouver à qui elles pourraient servir.
 
 — Et celle-ci ? demanda-t-elle.
 
@@ -11335,11 +11225,7 @@ Dépenser encore deux cents Mana.
 
 Et détruire une nouvelle rune.
 
-Elle resserra les doigts autour du fourreau.
-
-Son nouveau pouvoir était formidable.
-
-Mais il lui faudrait apprendre à le mériter à chaque utilisation.
+Elle resserra les doigts autour du fourreau. Avant le prochain essai, il faudrait récupérer son Mana et payer une nouvelle pierre.
 
 ## V. Des journées différentes
 
@@ -14010,11 +13896,7 @@ Elle avait déjà remarqué de bons résultats.
 
 Mais elle les avait attribués à la chance.
 
-Après tout, obtenir une valeur maximale était possible.
-
-Ce n’était pas un événement impossible.
-
-Seulement…
+Après tout, obtenir une valeur maximale était possible. Seulement…
 
 — Il y en a beaucoup, murmura-t-elle.
 
@@ -15037,9 +14919,7 @@ Il la regarda.
 
 — C’est toi qui as travaillé derrière.
 
-Hasol sentit une chaleur agréable lui monter dans la poitrine.
-
-Elle sourit.
+Hasol redressa les épaules. Elle avait franchi ces portes comme l’apprentie d’Orven ; on y attendrait désormais son travail.
 
 Puis Orven ajouta :
 
@@ -15081,17 +14961,7 @@ Mais les améliorations ordinaires représentaient déjà une quantité importan
 
 Et Hasol découvrit rapidement que les commandes d’une grande guilde possédaient leurs propres difficultés.
 
-Il ne suffisait pas d’améliorer une rune.
-
-Il fallait respecter les délais.
-
-Préparer les ressources.
-
-Identifier les lots.
-
-Vérifier les consignes.
-
-Et parfois expliquer à un responsable pourquoi une amélioration avait nécessité davantage de tentatives que prévu.
+Aux améliorations s’ajoutaient les délais à respecter, les ressources à préparer, les lots à identifier et les consignes à vérifier. Il fallait parfois expliquer à un responsable pourquoi une pièce avait nécessité davantage de tentatives que prévu.
 
 Un après-midi, un employé vint récupérer plusieurs coffrets.
 
@@ -17196,12 +17066,6 @@ Hasol observa sa lame.
 
 La lumière de l’aura de Terre restait identique.
 
-Aucun nouvel effet ne s’était déclenché.
-
-Aucune rune n’avait été sacrifiée.
-
-Elle n’avait pas utilisé Aura runique.
-
 — C’était un coup critique à l’épée, répondit-elle.
 
 Yoon sourit.
@@ -17209,14 +17073,6 @@ Yoon sourit.
 — Grâce à ton nouveau taux critique ?
 
 — En partie. Ma Puissance arcanique augmente mes chances d’en obtenir, et elle améliore aussi les dégâts lorsque le critique se produit.
-
-Hasol contempla le loup vaincu.
-
-Son Attaque restait importante pour les dégâts ordinaires de son épée.
-
-Mais sa Puissance arcanique influençait désormais beaucoup plus directement l’efficacité de ses coups, grâce au système critique.
-
-C’était précisément ce qu’elle avait recherché en modifiant son équipement.
 
 Yoon regarda l’animal.
 
@@ -17296,11 +17152,7 @@ Le premier revenait déjà.
 
 Hasol se repositionna immédiatement.
 
-Elle ne chercha pas à poursuivre l’animal blessé.
-
-C’était précisément ce genre de décision qui avait permis aux loups de la surprendre pendant leur première chasse.
-
-Cette fois, elle conserva une position qui lui permettait de voir les deux adversaires.
+Elle laissa l’animal blessé reculer et conserva les deux adversaires dans son champ de vision.
 
 Yoon resta derrière elle.
 
@@ -17344,25 +17196,7 @@ Puis elle désigna les animaux.
 
 — On a vraiment progressé.
 
-Hasol contempla les trois loups.
-
-Quelques semaines auparavant, des créatures semblables lui avaient infligé des blessures sérieuses.
-
-Aujourd’hui, elle parvenait à mieux contrôler leurs mouvements.
-
-Ses nouvelles runes lui permettaient de les vaincre plus efficacement.
-
-Et surtout, elle n’avait plus besoin de combattre comme si chaque adversaire représentait une urgence absolue.
-
-Elle pouvait observer.
-
-Choisir.
-
-Attendre.
-
-Puis frapper.
-
-Hasol sourit.
+Hasol contempla les trois loups. Elle avait pu attendre ses ouvertures sans céder à la panique de leurs premières sorties.
 
 — Oui.
 
@@ -18262,13 +18096,7 @@ Hasol recula d’un pas.
 
 Puis reprit immédiatement sa position.
 
-Elle avait réussi.
-
-Elle venait de bloquer une attaque qui, quelques semaines auparavant, l’aurait probablement projetée au sol.
-
-Un sourire traversa brièvement son visage.
-
-Mais elle n’eut pas le temps de s’en réjouir.
+Quelques semaines auparavant, cette attaque l’aurait probablement projetée au sol. Elle n’eut pas le temps de s’en réjouir.
 
 L’alpha pivota.
 
@@ -18310,9 +18138,7 @@ Elle se déplaçait.
 
 Elle cherchait déjà une nouvelle position.
 
-Hasol comprit qu’elle n’avait pas besoin de se jeter désespérément entre elles pour la sauver.
-
-Elle avait besoin d’agir correctement.
+Hasol retint l’élan qui l’aurait jetée entre les crocs et son amie. Yoon se dégageait déjà.
 
 Elle prit appui sur le sol ferme.
 
@@ -18332,13 +18158,7 @@ Le loup pivota vers elle.
 
 Yoon avait gagné de l’espace.
 
-Hasol sentit une bouffée de soulagement.
-
-Cette fois, elle avait protégé son amie sans offrir son bras à l’adversaire.
-
-Et Yoon avait réussi à se mettre en sécurité sans attendre qu’on vienne la chercher.
-
-Elles progressaient vraiment.
+Hasol put reprendre sa garde : Yoon était à l’abri, et son propre bras hors de portée des crocs.
 
 ## VII. La résonance
 
@@ -18451,17 +18271,7 @@ Mais les caractéristiques secondaires et les bonus d’ensemble restèrent inch
   </details>
 </div>
 
-Hasol sentit une énergie nouvelle parcourir son équipement.
-
-Elle connaissait déjà cette sensation.
-
-Pourtant, cette fois, elle comprit immédiatement ce que cela impliquait.
-
-Sa Puissance arcanique effective venait d’augmenter.
-
-Son taux critique aussi.
-
-Et ses dégâts critiques.
+Avec sa Puissance arcanique effective, son taux critique et ses dégâts critiques avaient augmenté. Hasol raffermit sa prise.
 
 Yoon leva les yeux.
 
@@ -18515,39 +18325,13 @@ La lame pénétra beaucoup plus profondément dans le flanc du loup.
 
 L’animal poussa un hurlement.
 
-Hasol sentit immédiatement la différence.
-
-Ce n’était pas Infiltration runique.
-
-Elle n’avait pas lancé Aura runique.
-
-Aucune rune n’avait été détruite.
-
-Il s’agissait simplement d’un coup critique porté avec son épée.
-
-Mais son taux critique augmenté lui avait donné davantage de chances de l’obtenir.
-
-Et ses dégâts critiques renforcés avaient rendu l’impact considérablement plus dangereux.
+Ce critique à l’épée avait creusé une blessure bien plus profonde que les coups précédents.
 
 Le loup recula brutalement.
 
 Une trace sombre marquait son flanc.
 
-Hasol sentit son cœur s’emballer.
-
-Ça fonctionne.
-
-Ses investissements.
-
-Ses deux nouvelles runes Arcanique rares bleues, 3★.
-
-Ses améliorations jusqu’à +6.
-
-Tout cela lui permettait de produire des coups bien plus dangereux qu’auparavant.
-
-Le résultat était enfin visible.
-
-Et pourtant, l’alpha ne tomba pas.
+Hasol avait payé cher ses deux nouvelles runes Arcanique rares bleues, 3★, et ses améliorations jusqu’à +6. La trace sur le flanc de l’alpha lui en montrait le résultat ; pourtant, il ne tomba pas.
 
 Il poussa un grondement si profond que Hasol sentit presque la vibration dans sa poitrine.
 
@@ -19250,19 +19034,7 @@ Hasol acquiesça.
 
 — Oui.
 
-Elle repensa à leur stratégie.
-
-Au côté blessé de l’alpha.
-
-Aux déplacements que Yoon avait repérés.
-
-À la manière dont elles avaient utilisé les rochers.
-
-Et au moment où Résonance runique avait renforcé son équipement.
-
-Ce n’était pas seulement une question de statistiques.
-
-C’était la manière dont elles avaient appris à les exploiter.
+Elle repensa au côté blessé de l’alpha, aux déplacements repérés par Yoon, aux rochers et au moment choisi pour Résonance runique. Il lui restait à retrouver ces ouvertures autrement que dans l’urgence.
 
 Yoon posa doucement son épaule contre celle de Hasol, du côté qui n’était pas blessé.
 
@@ -19430,7 +19202,7 @@ Yoon baissa légèrement les yeux.
 
 — Ça m’a fait plaisir.
 
-Hasol sentit une chaleur agréable lui monter dans la poitrine.
+Hasol chercha le regard de son amie.
 
 — Tu sais, Yoon…
 
@@ -19754,17 +19526,7 @@ Celui où elle avait lancé Résonance runique au bon instant.
 
 Et enfin leur dernière manœuvre, lorsque le loup avait été contraint de tourner sur son côté affaibli.
 
-Hasol comprit quelque chose.
-
-Elle avait longtemps cru que devenir forte signifiait posséder suffisamment de puissance pour vaincre un ennemi par elle-même.
-
-Mais aujourd’hui, elle avait découvert une force différente.
-
-Celle qui permettait de reconnaître ses limites.
-
-De faire confiance à quelqu’un d’autre.
-
-Et de construire une victoire à partir de deux manières de combattre qui se complétaient.
+Autrefois, elle s’imaginait vaincre seule dès qu’elle aurait assez de puissance. Ce soir, en repassant le combat, elle entendait encore les avertissements de Yoon au milieu du fracas des coups.
 
 Elle contempla son épée.
 
@@ -19790,17 +19552,7 @@ Aujourd’hui, elle était toujours une Arcaniste runique.
 
 Elle ne possédait toujours pas le sort offensif direct qu’elle avait tant espéré autrefois.
 
-Mais elle avait vaincu un loup alpha de niveau douze avec Yoon.
-
-Pas parce qu’elle avait soudainement reçu une compétence miraculeuse capable de résoudre tous ses problèmes.
-
-Pas parce que ses dix runes la rendaient invincible.
-
-Mais parce qu’elle avait appris à utiliser ce qu’elle possédait.
-
-Et parce qu’elle n’était plus seule.
-
-Un sourire apparut lentement sur son visage.
+Mais elle avait vaincu un loup alpha de niveau douze avec Yoon, à l’épée et avec les compétences qu’elles possédaient déjà. Ses blessures la tiraillaient encore lorsqu’elle bougeait ; elle les sentait sans honte ce soir.
 
 Elle ouvrit son carnet.
 
@@ -21735,11 +21487,7 @@ Mais elles avaient désormais bien davantage de chances de devenir critiques.
 
 Et lorsqu'un critique survenait, son multiplicateur de dégâts était plus élevé.
 
-Elle pensa également à Infiltration runique.
-
-Si elle activait un jour Aura runique avec un succès critique, le minimum de dégâts garanti pendant la courte durée d'Infiltration serait lui aussi considérablement renforcé par sa nouvelle Puissance arcanique.
-
-Ce n'était pas un effet qui s'activait simplement parce qu'un coup d'épée était critique.
+Elle pensa également au plancher de dégâts d'Infiltration runique, désormais renforcé si elle obtenait une activation critique d'Aura.
 
 Mais cette possibilité rendait ses quatre Arcanique — les deux premières rares bleues, 3★, et les deux nouvelles, une rare bleue et une peu commune verte, 2★ — encore plus intéressantes.
 
@@ -21926,9 +21674,9 @@ Yoon sourit.
 
 — Je crois que c'est déjà le cas.
 
-Puis elle remarqua quelque chose.
+Puis elle remarqua l'absence des deux Énergie, la rare bleue et la peu commune verte, 3★.
 
-— Mais… tu n'as plus tes runes Énergie, la rare bleue et la peu commune verte, trois étoiles, +9.
+— Mais… où sont passées tes Énergie ?
 
 Hasol sourit.
 
@@ -21946,9 +21694,9 @@ Hasol l'ouvrit.
 
 Deux pierres lumineuses reposaient à l'intérieur.
 
-La jeune Sage les reconnut immédiatement.
+La jeune Sage reconnut immédiatement les deux Énergie, la rare bleue et la peu commune verte, 3★.
 
-— Tes anciennes Énergie, la rare bleue et la peu commune verte, trois étoiles, +9 ?
+— Tu les as gardées ?
 
 Hasol acquiesça.
 
@@ -21998,7 +21746,7 @@ Hasol cligna des yeux.
 
 — Je sais.
 
-— Tu les as améliorées jusqu'à +9 !
+— Tu viens à peine de les améliorer !
 
 — Je sais aussi.
 
@@ -22699,25 +22447,11 @@ Son niveau était inférieur.
 
 Encore.
 
-Yoon remarqua immédiatement son expression.
+Yoon attendit, sans regarder sa fiche.
 
-— Hasol.
+— Je ne te demande pas ton niveau, cette fois.
 
-La jeune femme releva les yeux.
-
-— Quoi ?
-
-— Tu fais encore cette tête.
-
-Hasol soupira.
-
-— Quelle tête ?
-
-Yoon sourit.
-
-— Celle que tu fais quand je monte de niveau.
-
-Hasol détourna les yeux.
+Hasol garda les yeux sur les chiffres.
 
 — Je suis contente pour toi !
 
@@ -22733,9 +22467,9 @@ Puis acquiesça.
 
 — Un peu.
 
-Yoon lui adressa un sourire.
+Yoon ne répondit pas tout de suite.
 
-— Pourquoi ?
+— À cause de l'Académie ?
 
 Hasol réfléchit longtemps avant de répondre.
 
@@ -22775,21 +22509,13 @@ Yoon sourit.
 
 — Alors pourquoi tu te mets autant de pression ?
 
-Hasol réfléchit.
-
-Puis éclata d'un petit rire.
+Hasol fit courir son pouce sur le bord du banc.
 
 — Parce que je suis têtue.
 
-La jeune Sage resta immobile.
+— Ça, je le savais déjà, répondit Yoon, sans lâcher sa main.
 
-Puis éclata de rire.
-
-— Ah ! Ça, je le savais déjà !
-
-Hasol rit avec elle.
-
-Puis son expression se fit plus déterminée.
+Hasol releva enfin les yeux.
 
 — Mais je ne vais pas arrêter.
 
@@ -22829,27 +22555,15 @@ Yoon haussa les épaules.
 
 — Mais ce n'est pas moins important.
 
-Un silence passa.
-
-Puis Hasol sourit.
+Hasol regarda leurs mains jointes.
 
 — Je vais quand même essayer de te rattraper.
 
-Yoon éclata de rire.
+— Je continuerai à progresser, moi aussi.
 
-— Très bien !
+— Je sais.
 
-Elle releva fièrement le menton.
-
-— Mais sache que je compte bien continuer à progresser.
-
-Hasol sourit.
-
-— Moi aussi.
-
-Les deux amies se regardèrent.
-
-Puis éclatèrent de rire.
+Cette fois, Hasol ne rouvrit pas sa fiche. Elle resta près de Yoon, encore contrariée par l'écart, mais moins pressée de le justifier.
 
 ***
 
@@ -24485,11 +24199,7 @@ Sa robe de mage gris foncé était déchirée à l’épaule. Une coupure au fro
 
 Face à lui se dressait un loup gigantesque.
 
-Son pelage presque noir était parcouru de cicatrices. Une partie de son oreille gauche avait disparu, et une ancienne blessure déformait légèrement son museau.
-
-Il avançait lentement.
-
-Comme s’il savait que ses proies ne pouvaient plus lui échapper.
+Son pelage presque noir était parcouru de cicatrices. Une partie de son oreille gauche avait disparu, et une ancienne blessure déformait légèrement son museau. Il avançait lentement ; derrière Ray, l’archer ne pouvait même pas se remettre debout.
 
 Hasol concentra son regard.
 
@@ -24547,15 +24257,9 @@ Yoon lui saisit brièvement le bras.
 
 — Hasol, il est beaucoup plus fort que les monstres de ce matin.
 
-La jeune femme observa l’alpha.
+La jeune femme observa l’alpha, l’estomac noué, la respiration trop courte. Le guerrier qui l’avait raillée quelques minutes plus tôt tremblait derrière sa garde. Elle lui avait conseillé de vérifier avant d’attaquer ; avoir eu raison ne lui donnait aucune satisfaction.
 
-Elle avait peur.
-
-Pas cette inquiétude familière qui précédait un combat ordinaire.
-
-Une peur véritable, qui lui nouait l’estomac et rendait sa respiration trop courte.
-
-Mais les trois chasseurs n’avaient aucune chance de s’échapper seuls.
+Les trois chasseurs n’avaient aucune chance de s’échapper seuls.
 
 Elle regarda son amie.
 
@@ -24621,13 +24325,7 @@ Elle n’eut pas le temps de répondre.
 
 Le loup attaqua de nouveau.
 
-Hasol recula, cherchant à conserver suffisamment d’espace pour manœuvrer.
-
-Son adversaire était immense.
-
-Mais surtout, il était rapide.
-
-Bien trop rapide pour qu’elle puisse simplement compter sur sa puissance.
+Hasol recula, cherchant à conserver suffisamment d’espace pour manœuvrer. Malgré sa taille, le loup la suivait trop vite ; derrière elle, Ray était encore à terre.
 
 — Ray ! appela Yoon.
 
@@ -24873,7 +24571,7 @@ Hasol acquiesça.
 
 — Oui.
 
-Elle tourna les yeux vers Ray.
+Elle tourna les yeux vers Ray. Quelques minutes plus tôt, elle avait voulu s’éloigner de lui ; maintenant, il lui fallait compter sur sa réponse.
 
 — Tu peux encore lancer un sort ?
 
@@ -25067,11 +24765,7 @@ Le monstre ne bougea plus.
   </details>
 </div>
 
-Hasol contempla le corps de l’animal.
-
-Ses mains tremblaient.
-
-Son épée lui semblait soudain terriblement lourde.
+Hasol contempla le corps de l’animal. Les trois chasseurs étaient encore vivants. Ses mains tremblaient pourtant, et son épée lui semblait soudain terriblement lourde.
 
 Elle voulut faire un pas.
 
@@ -27425,7 +27119,7 @@ Et, pour la première fois depuis la visite de Ray, elle sentit son esprit s’a
 
 Ray arriva au Griffon d’Argent le lendemain matin.
 
-Il portait des vêtements ordinaires et une sacoche de cuir dans laquelle dépassait le coin d’un livre.
+Il portait des vêtements ordinaires et une sacoche de cuir de laquelle dépassait le coin d’un livre.
 
 Hasol le remarqua immédiatement.
 
@@ -27656,7 +27350,7 @@ La fenêtre de confirmation apparut devant eux.
   <hr>
   <p class="lit-window__row"><strong>Membres :</strong> <span class="lit-window__value">3 / 5</span></p>
   <p class="lit-window__row"><strong>Points de classe :</strong> <span class="lit-window__value">35 / 50</span></p>
-  <p class="success-text">Condition de nombre de membres pour accéder aux donjons remplie.</p>
+  <p class="success-text">Condition de nombre de membres pour les expéditions de l’Académie remplie.</p>
   </details>
 </div>
 
@@ -28463,7 +28157,7 @@ Elle regarda l’anneau.
 
 Elle releva les yeux.
 
-— Et maintenant que nous sommes trois, nous pouvons enfin entrer dans les donjons.
+— Et maintenant que nous sommes trois, nous pouvons enfin participer aux expéditions en donjon de l’Académie.
 
 Iseria acquiesça.
 
@@ -28791,11 +28485,7 @@ Des heures passées à trier les pierres de l’atelier d’Orven, à examiner l
 
 Grâce à leur arrangement, elle avait pu acquérir ces dernières à leur valeur de récupération, parfois en compensant une partie du prix par du travail supplémentaire.
 
-Elle avait économisé.
-
-Compté.
-
-Et recommencé le lendemain.
+Elle avait compté ses économies, puis recommencé le lendemain.
 
 Aucune de ces runes ne lui avait été offerte.
 
@@ -29453,13 +29143,7 @@ Ils n’avaient pas réalisé une expédition exceptionnelle.
 
 Ils n’avaient pas découvert de trésor fabuleux ni vaincu un boss particulièrement redoutable.
 
-Mais ils étaient entrés ensemble.
-
-Ils avaient commis des erreurs.
-
-Appris à les corriger.
-
-Et quitté le donjon tous les trois.
+Mais ils étaient entrés ensemble, avaient appris à corriger leurs erreurs et quitté le donjon tous les trois.
 
 Pour une première expédition, cela lui suffisait.
 
@@ -29545,11 +29229,7 @@ Pourtant, l’idée de passer une journée entière avec Ray sans son amie à le
 
 Au cours de leurs expéditions à trois, Yoon avait souvent facilité les conversations.
 
-Elle plaisantait.
-
-Intervenait lorsqu’un silence devenait gênant.
-
-Et savait changer de sujet lorsque Hasol se refermait.
+Elle plaisantait, intervenait lorsqu’un silence devenait gênant et savait changer de sujet lorsque Hasol se refermait.
 
 Sans elle, les choses seraient différentes.
 
@@ -30130,13 +29810,7 @@ Puis acquiesça lentement.
 
 Elle n’avait jamais envisagé les choses de cette manière.
 
-Jusqu’à présent, elle associait surtout sa rémunération à une amélioration réussie.
-
-Une rune remise au client.
-
-Un résultat visible.
-
-Un travail terminé.
+Jusqu’à présent, elle associait surtout sa rémunération à une amélioration réussie, à une rune remise au client une fois le travail terminé.
 
 Mais ce qu’elle faisait maintenant pouvait avoir de la valeur avant même qu’une seule pierre de mana soit consommée.
 
@@ -31065,8 +30739,6 @@ Elle releva la tête avec une expression indignée.
 — Je n’ai rien dit, ma princesse.
 
 Mais il souriait encore.
-
-Hasol sentit une chaleur agréable lui monter dans la poitrine.
 
 Cela faisait longtemps qu’elle n’avait pas entendu son père rire aussi naturellement lorsqu’elle racontait ses entraînements.
 
@@ -32030,8 +31702,6 @@ Elle se contenta de retourner vers son lit.
 
 Une absence comme il y en avait déjà eu tant d’autres.
 
-Elle ignorait qu’elle venait de regarder son père partir pour la dernière fois.
-
 ## VIII. La nouvelle
 
 Les premiers jours passèrent presque normalement.
@@ -32318,13 +31988,7 @@ Puis elle attira brusquement sa fille contre elle.
 
 Hasol sentit ses bras se refermer autour de ses épaules.
 
-Iseria se mit à pleurer.
-
-Pas discrètement.
-
-Pas comme lorsqu’une mauvaise nouvelle venait simplement troubler une journée.
-
-Elle pleurait avec une douleur si profonde qu’Hasol ne l’avait jamais entendue dans sa voix.
+Iseria se mit à pleurer avec une douleur qu’Hasol ne lui avait jamais entendue dans la voix.
 
 La jeune femme resta d’abord immobile.
 
@@ -33014,10 +32678,6 @@ C’était le même type de construction qui l’avait projetée au sol lorsqu�
 
 Aujourd’hui, elle venait de vaincre un adversaire bien plus puissant.
 
-Et cela ne changeait rien.
-
-Son père était toujours mort.
-
 Hasol sentit sa gorge se serrer.
 
 Elle aurait voulu courir à la maison.
@@ -33114,15 +32774,7 @@ Elle aurait dû être heureuse.
 
 Elle avait tout fait pour devenir la chasseuse dont elle rêvait.
 
-Elle avait travaillé.
-
-Chassé.
-
-Souffert.
-
-Échoué.
-
-Et recommencé.
+Elle avait travaillé, chassé, souffert ; après chaque échec, elle avait recommencé.
 
 Elle avait fini par gagner.
 
@@ -33684,7 +33336,7 @@ Hasol le regarda.
 
 Il poursuivit :
 
-— Mais je crois que tu essaies de juger cette journée avec ce que tu sais maintenant.
+— À ta place, j’aurais cru avoir le temps, moi aussi.
 
 Hasol resta immobile.
 
@@ -36809,12 +36461,6 @@ Ils étaient cinq.
 
 Cette fois, réellement cinq.
 
-Et elle comprenait enfin pourquoi leur première défaite avait été nécessaire.
-
-Ils n’avaient pas seulement manqué de puissance.
-
-Ils avaient manqué d’un regard différent.
-
 ## VII. Ce que chacun apporte
 
 Le retour à la capitale se fit dans une bonne humeur qu’Hasol n’avait pas connue depuis longtemps.
@@ -36975,14 +36621,6 @@ Hasol lui adressa un petit sourire.
 
 Puis elle reprit son repas.
 
-Ce soir-là, elle comprit quelque chose qu’elle n’aurait pas su expliquer quelques mois auparavant.
-
-Elle pouvait être heureuse.
-
-Et son père pouvait continuer à lui manquer.
-
-Les deux sentiments n’étaient pas obligés de s’effacer l’un l’autre.
-
 En rentrant, Hasol trouva Iseria dans le salon.
 
 Sa mère avait ouvert un livre, mais son regard se portait surtout vers le jardin.
@@ -37109,13 +36747,7 @@ Yoon devait terminer plusieurs engagements personnels.
 
 Et Zio leur rappela qu’une seule victoire ne suffisait pas pour se considérer prêts à affronter n’importe quel donjon.
 
-La vie reprit.
-
-Avec ses tâches ordinaires.
-
-Ses difficultés.
-
-Et ses journées qui ne se déroulaient jamais exactement comme prévu.
+La vie reprit entre les rapports à corriger, les outils à réparer et les engagements de chacun.
 
 Mais quelque chose avait changé.
 
@@ -37270,10 +36902,6 @@ Hasol resta longtemps à examiner les colonnes.
 Puis prit sa plume.
 
 Elle commença à répartir les responsabilités différemment.
-
-Elle n’abandonnait pas les activités de son père.
-
-Elle apprenait enfin à ne pas essayer de tout faire seule.
 
 Le changement ne fut pas immédiat.
 
@@ -37611,12 +37239,6 @@ Hasol éclata de rire.
 
 Elle contempla le registre de la commande.
 
-Pour la première fois, elle comprit vraiment ce qu’il lui avait dit.
-
-La confiance pouvait coûter une affaire à court terme.
-
-Mais elle pouvait aussi construire quelque chose de beaucoup plus durable.
-
 Les années suivantes, cette réputation commença à dépasser le Griffon d’Argent.
 
 D’autres guildes entendirent parler d’une jeune artisane capable de sélectionner des runes avec une précision inhabituelle.
@@ -37720,10 +37342,6 @@ Elle s’interrompait alors.
 Un sourire triste apparaissait sur ses lèvres.
 
 Puis elle reprenait la conversation.
-
-L’absence d’Armin n’avait pas disparu.
-
-Elle avait simplement trouvé une place dans les journées qu’Hasol continuait de vivre.
 
 À l’atelier, sa situation était devenue presque méconnaissable.
 
@@ -39873,7 +39491,7 @@ Le rire de sa mère lui parvint de l’autre côté de la table.
 
 Hasol tourna la tête. Iseria lui adressa un sourire, un peu triste et profondément heureux. Elle le lui rendit.
 
-L’absence de son père l’accompagna par instants. Elle ne remplit pas toute la journée. Hasol pensa à lui en voyant sa mère lever son verre, puis Zio lui demanda de lui passer un plat et elle revint au repas. Elle pouvait aimer ceux qui étaient là sans cesser d’aimer celui qui manquait.
+L’absence de son père l’accompagna par instants. Elle ne remplit pas toute la journée. Hasol pensa à lui en voyant sa mère lever son verre, puis Zio lui demanda de lui passer un plat et elle revint au repas.
 
 Plus tard, Samia vint s’asseoir près d’elle, ses chaussures à la main.
 
@@ -40281,7 +39899,7 @@ Mais elle n’avait plus l’impression de devoir lutter seule contre elle.
 
 — Même si je ne sais pas encore ce que sont ces portails ?
 
-— Tu as peur de quelque chose que tu ne comprends pas. Ce n’est pas une honte.
+— Je ne sais pas non plus ce que j’aurais fait devant cette fenêtre.
 
 Hasol resta silencieuse.
 
@@ -40291,11 +39909,7 @@ Elle pensa à toutes les années passées à essayer de devenir plus forte.
 
 Elle avait désormais suffisamment d’expérience pour savoir que ce n’était pas ainsi que les choses fonctionnaient.
 
-Il existait toujours un adversaire inconnu.
-
-Un combat mal préparé.
-
-Une décision dont on ne connaissait pas les conséquences.
+Il restait des adversaires inconnus, des combats mal préparés, des décisions dont on ne connaissait pas les conséquences.
 
 Et parfois, une simple fenêtre du système suffisait à lui rappeler qu’elle ne comprenait pas encore tout de ce monde.
 
@@ -40709,8 +40323,6 @@ Iseria hocha la tête.
 — Comme toujours, ma chérie.
 
 Hasol lui sourit.
-
-Elle ignorait encore que ce serait leur dernier petit déjeuner ensemble.
 
 La guilde était en effervescence.
 
@@ -41132,9 +40744,7 @@ Depuis son apprentissage auprès de Samia, elle était capable de détecter cert
 
 Mais rien ne lui permettait de retrouver automatiquement une personne disparue.
 
-Elle devait chercher.
-
-Comme les autres.
+Elle devait chercher comme les autres.
 
 — Là, dit soudain Samia.
 
@@ -41331,8 +40941,6 @@ Lorsque les renforts arrivèrent, ils établirent un périmètre autour du porta
 Le boss fut finalement abattu.
 
 La brèche se referma.
-
-Mais cette victoire ne changea rien à ce qui s’était produit.
 
 Le rapport de la guilde confirma qu’aucune alerte n’avait été transmise pour cette forêt.
 
@@ -41552,13 +41160,7 @@ Des larmes coulèrent sur ses joues.
 
 — Alors je vais les tuer. Tous ceux que je pourrai.
 
-Zio ne lui dit pas que sa colère était inutile.
-
-Il ne lui demanda pas de pardonner.
-
-Il ne prétendit pas que tout irait bientôt mieux.
-
-Il se contenta de prendre son propre équipement.
+Zio prit son propre équipement.
 
 Hasol le regarda.
 
@@ -41647,10 +41249,6 @@ Quelques-unes avaient nécessité tant de tentatives qu’il se souvenait encore
 Toutes étaient des runes rares, bleues, six étoiles.
 
 À présent, toutes étaient améliorées à +15, sans avoir changé de rareté.
-
-Et toutes avaient atteint le niveau maximal d’amélioration.
-
-+15.
 
 Orven effleura l’une des pierres.
 
@@ -44293,7 +43891,7 @@ Et de son extraordinaire capacité à exploiter ses compétences.
 
 Hasol recevait enfin toute la reconnaissance qu’elle avait désirée pendant son adolescence.
 
-Mais elle ne ressentait plus rien en l’entendant.
+Elle écoutait les éloges sans savoir quoi en faire.
 
 Un soir, alors qu’elle quittait la guilde après une nouvelle intervention, un jeune chasseur l’attendait près de l’entrée.
 
@@ -44486,10 +44084,6 @@ Les meubles n’avaient presque pas changé.
 Mais deux voix manquaient désormais.
 
 Hasol ferma les yeux.
-
-Le monde entier commençait enfin à la reconnaître comme une chasseuse légendaire.
-
-La seule chose qu’elle aurait voulue, c’était que son père et sa mère soient encore là pour le voir.
 
 **Fin du chapitre 14 — Le centième boss**
 
@@ -44725,8 +44319,6 @@ Toujours en mouvement.
 Toujours capable de réchauffer les autres.
 
 Même après les journées les plus éprouvantes.
-
-Elle ne savait pas encore combien cette image lui manquerait.
 
 ## II. La couleur bleue
 
@@ -46713,7 +46305,7 @@ Elle leva les yeux.
 
 — Tu ne sais pas ce qu'ils contiennent.
 
-— Je sais qu'il y a une assiette devant toi.
+— J'aimerais manger avec vous. Il y a une assiette devant toi.
 
 Ray observa la table.
 
@@ -47066,7 +46658,7 @@ Les rues voisines des dépôts de la guilde demeurèrent animées pendant une gr
 
 Hasol participa elle-même à la vérification de certaines pierres.
 
-Mais Zio lui interdit presque de passer la seconde nuit dans l'atelier.
+Mais Zio insista pour qu'elle ne passe pas la seconde nuit dans l'atelier.
 
 — Nous partons demain, lui rappela-t-il.
 
@@ -47136,7 +46728,7 @@ Hasol baissa les yeux.
 
 — Pourtant, tu as toujours l'air si calme.
 
-— Parce que quelqu'un doit réfléchir pendant que tu prépares ta prochaine attaque.
+— Parce que je m'accroche au plan. Ça m'aide.
 
 Elle eut un petit rire.
 
@@ -47166,10 +46758,6 @@ Soixante-dix points de chasseurs offensifs, de soigneurs et de spécialistes du 
 
 Et une réserve mobile de cinquante points, destinée à intervenir sur les flancs ou à remplacer les unités épuisées.
 
-Ces chiffres n'étaient pas des effectifs.
-
-Une unité de quatre-vingts points pouvait rassembler des chasseurs de raretés différentes.
-
 L'ensemble représentait plusieurs dizaines de personnes, chacune avec son équipement, son expérience et son rôle.
 
 Les responsables de la guilde tenaient à ne pas dépasser le plafond, même pour un seul chasseur supplémentaire.
@@ -47186,7 +46774,7 @@ Elle avait longtemps été considérée comme une légendaire incapable de comba
 
 Aujourd'hui, une formation de deux cent cinquante points comptait sur elle pour affronter une menace majeure.
 
-Mais au lieu de ressentir de la fierté, elle se demanda seulement combien de personnes risquaient de ne pas rentrer chez elles.
+Elle se demanda combien de personnes risquaient de ne pas rentrer chez elles.
 
 ## XI. La bataille des deux cent cinquante points
 
@@ -50486,7 +50074,7 @@ Samia refusait presque toujours.
 
 — Tu n'as pas dormi depuis combien de temps ?
 
-— Suffisamment.
+— J'ai assez dormi.
 
 Yoon reconnaissait cette réponse.
 
@@ -50608,7 +50196,7 @@ Hasol contempla leurs mains.
 
 Il l'attira contre lui.
 
-— Mais tu ne peux pas vivre à sa place.
+— Je voudrais qu'elle revienne aussi. Je ne sais pas comment l'aider à s'arrêter.
 
 Hasol ferma les yeux.
 
@@ -51413,9 +51001,7 @@ Des spécialistes du contrôle et des déplacements.
 
 Des chasseurs habitués à coordonner de grandes opérations.
 
-Il ne s'agissait pas de quatre cents personnes.
-
-Seulement de quatre cents points de rareté, répartis entre plusieurs dizaines de combattants.
+Plusieurs dizaines de combattants allaient devoir coordonner leurs mouvements.
 
 Les autres unités chargées des évacuations, du ravitaillement et de la surveillance des routes demeuraient à l'extérieur de la formation engagée directement contre le portail.
 
@@ -51794,8 +51380,6 @@ Zio la serra une dernière fois contre lui.
 Puis ils quittèrent la demeure Shun.
 
 La porte se referma derrière eux.
-
-Hasol ne savait pas encore que c'était la dernière fois qu'ils la franchissaient ensemble.
 
 ## IX. L'ouverture
 
@@ -53119,10 +52703,6 @@ En lui apprenant à tenir une épée, si un jour il en avait envie.
 En lui racontant les aventures de sa mère.
 
 Il n'aurait jamais voulu devenir un souvenir.
-
-Mais un Gardien ne choisissait pas toujours les batailles qu'il devait mener.
-
-Parfois, il devait simplement décider ce qu'il refusait de laisser détruire.
 
 Zio ouvrit son interface.
 

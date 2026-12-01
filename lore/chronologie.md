@@ -1,5 +1,43 @@
 # Chronologie
 
+## Fin du livre II — chronologie prioritaire du 1er décembre 2026
+
+**GO local « ajoute les chapitres » :** dernières versions 14–16 et raccords
+ciblés du 13 intégrés ; **fidélité et continuité revues, 168 tests
+réussis**. Source `docs/conversation/30_11_2026_2.txt` ;
+[journal sourcé](../docs/continuite_fin_livre_2_2026_12_01.md).
+Les grilles plus bas restent historiques sur les placements remplacés ; aucun
+ancien âge/niveau/cercle de sauvegarde n’est interpolé dans la nouvelle suite.
+
+| Vie / chapitre | Point de départ et succession racontés | Clôture et limites |
+|---|---|---|
+| 10 / 13, raccords | Passé sentimental de Ténébria : contacts surveillés, chaperon, union avec le vieux fils du duc de Solem empêchée par Carmela à dix-huit ans. Répliques de tendresse entre sœurs. **Hasol seule a les cauchemars**, Yoon apprend les siens seulement | Auteur 7052/7150, correction 7461–7534 validée 7556 ; pas Vision de Ténébria, pas retour au 13 |
+| 10 / 14 « Le prix de la liberté » | Suite des témoins annoncés au 13 ; visite de Yoon/fille à Zio détenu, procès, témoignage de Ténébria ; culpabilité puis sanction différée. Steve abandonne Yoon/fille, affectation forcée dans une autre ville. Carmela évite la mort, pas perpétuité ; Hasol garde la filleule avec Iseria pendant la dernière audience puis reçoit Yoon | 7585–8441, **12 sections**, validé 8473 ; sanglots Yoon/Hasol, **12 DONG + 10 DING**. Ni exécution ni départ effectif de Yoon raconté |
+| 11 / 15 « Le prix d’une promesse », I–XIII | Réveil Hasol **34 ans**, Ténébria **38 ans**, lendemain du bouquet de Yoon : filleule née/sauvée et Zio torturé restent acquis. Cauchemar confié à Ténébria, négociation avec Carmela ; abandon des poursuites et obligations de Zio, maintien du titre/obligations de princesse. Libération quelques jours après ; mois de rééducation, rapprochement Hasol/Zio ; Ténébria refuse les portails mais fait les donjons en duo et lit avec Ray | 17975–19553, **21 sections** ; base validée 16521, révision Raven demandée 17779–17973. Steve reste avec Yoon ; incapacité de Zio non définitive après correction auteur 24543. Niveaux/cercles/XP des ellipses inconnus |
+| 11 / 15, XIV–XXI | Approche des quarante ans de Ténébria, rumeurs concernant Ray, pression de la noblesse ; projet d’union avec **duc Raven Morte**, même âge, épouse morte depuis quelques semaines, fils de six ans. Rencontre avec le père endeuillé et l’enfant. Menaces contre Ray, Carmela ne peut annuler le projet ; préparatifs du retour au palais et séparation de la famille | Séparation, **12 DONG + 11 DING** ; remplace l’ancien drame **Zio mort à 45 ans/funérailles**. Ni prince étranger, ni mariage accompli, ni décès de Zio dans cette vie |
+| 12 / 16 « Les douze vies oubliées », I–IX | Réveil avant séparation, Ténébria encore chez les Shun, pas point précis chiffré. Villageois vient prévenir ; Samia seule survivante de l’orange où elle remplaçait Ténébria, arc brisé/dague paternelle salvatrice, isolement/alcool/refus de combat persistant. Prophétie, divination, pacte et hostilité Shun/Astrea expliqués par les parents. Donjons en duo/artisanat ; après longs mois de rééducation, Zio rétabli choisit l’enseignement seul | 24561–26217, **18 sections**, fin narrative 26209 ; ajouts auteur 24220–24543 postérieurs à la validation de conclusion 23696/23720, inclus dans le GO local. Samia non rétablie ; classe réelle d’Iseria et histoire complète des clans non dévoilées |
+| 12 / 16, X–XV | Ténébria finit son vingt millième livre à la bibliothèque tandis qu’Hasol est en ville avec Yoon ; notification de transformation Vision/Mémoire parfaite pour Hasol. Souvenirs des douze existences, I/mariage avec Zio, grossesse puis dernière douleur abdominale, enfant jamais né. Instabilité, activation temporelle | **12 DONG + 12 DING**. Séisme des monts de Valdren et **jambe** amputée d’Elric dans le rappel, pas tempête de sable/bras. Bébé déclencheur initial non révélé à Hasol |
+| Début 13 / 16, XVI–XVIII | Matin de la Révélation : Hasol seize ans, tous ses souvenirs, notification de destruction de la Rune temporelle et questions Notos sans réponses. Même matin : Ténébria vingt ans au palais, fenêtre Mémoire parfaite et souvenirs de sa famille/Ray ; volonté de les rejoindre | **Battement de cœur avant les deux promesses** : Hasol « Cette fois, tout ira bien. », puis Ténébria « Cette fois-ci, je serai heureuse. ». Fin du II, pas scènes du III importées ; aucune explication inventée de l’obtention de Mémoire parfaite par Ténébria |
+
+**Futurs III, pas faits du II :** sauvetage de l’épouse de Raven Morte (17844),
+bassesse non attribuée au duc ; douleur abdominale d’Hasol au matin de Révélation,
+boisson proposée par Iseria et stress évoqué (20920). Secret d’auteur : bébé se
+sentant en danger et activant initialement la rune (20901), non expliqué à Hasol.
+Ténébria se souvient de l’ouverture, hésite à se confier et veut réparer
+(23663/24117). Livre expliquant les rouges dans la bibliothèque de l’ouverture,
+optimisation des cercles et donjon d’invocation infinie (24045–24199), sous
+contrôle des guildes et sans délai de réapparition inventé. Date exacte,
+contenu des scènes et gains restent à préparer ; aucun chapitre du III rédigé.
+
+## Accès aux donjons — arbitrage prioritaire DEC-246
+
+Le minimum de trois membres concerne le **cadre académique**, pas les chasseurs
+expérimentés. Le recrutement de Ray aux débuts du livre I conserve donc son
+motif ; Hasol et Ténébria expérimentées peuvent ensuite effectuer des donjons
+en duo à 50 points. Aucun âge, niveau, diplôme, date d’autorisation ou nouvelle
+expédition ajouté. Les anciens rappels d’un minimum universel sont remplacés
+sur ce seul champ ; les chapitres 14–16 restent non importés par cette correction.
+
 ## Suite active — chapitre 13 du II, DEC-240–245
 
 **CANON reçu et import local autorisé, recette distincte.** Dernière version
@@ -13,17 +51,17 @@
 | Jours suivants, V–VIII | Liberté quotidienne d’adulte ; Yoon annonce la torture de Zio ; visite et réconciliation, démarches de Carmela | Zio blessé, incapable de combattre, procès en attente |
 | Semaines, IX–XII | Retrouvailles Ray/Ténébria à la bibliothèque, premier éclat de rire et confidence du soir ; scène des deux princesses ; retrait conservatoire de l’anneau de Ray, port de celui d’Orven ; préparatifs de raids | Ray Mage de feu Commun ; trois rires concernés du 12 à retoucher en sourire/amusement selon DEC-245. Aucun raid nouveau raconté ni groupe permanent créé |
 | Plusieurs mois, XIII | Naissance de la fille de Yoon et Steve, Hasol marraine | Pas de date ni nouvel âge chiffré ; Zio absent et toujours détenu |
-| Quelques semaines après, XIV–XVIII | Cauchemar, avertissement, veille de Yoon, sauvetage de l’enfant ; fleurs, confidence des deux sœurs ; témoins contre Zio | Aucun retour au 13 ; aucune cause médicale ou rune donnée au bébé |
+| Quelques semaines après, XIV–XVIII | Cauchemar d’Hasol, avertissement avec l’aide de Ténébria, veille de Yoon, sauvetage de l’enfant ; fleurs, confidence sur les seuls cauchemars d’Hasol ; témoins contre Zio | Ténébria n’a pas Vision (7461/7556). Aucun retour au 13 ; aucune cause médicale ou rune donnée au bébé |
 
-**Futur 14 — auteur 2523/2610, DEC-244 :** premier jugement coupable, peine
+**Préparation historique du 14 — auteur 2523/2610, DEC-244, désormais racontée :** premier jugement coupable, peine
 en délibération ; abandon par Steve et affectation forcée de Yoon dans une autre
 ville ; Carmela évite la mort mais pas la perpétuité. Sanglots de Yoon contre
 Hasol, qui pleure aussi, puis DONG ; placement de travail en fin de vie 10
-(12 DONG + 10 DING), pas chapitre complet ni rédaction autorisée.
+(12 DONG + 10 DING) ; dernière version complète désormais reçue et import autorisé.
 La séparation forcée de Ténébria est remplacée comme drame prévu de vie 10 ;
-le drame de vie 11 (mort de Zio, Yoon survivante et funérailles) reste conservé
-faute de décision auteur le remplaçant. Les propositions de nouvelle grille
-globale ne font pas canon. Les états 8–12 ci-dessous gardent leur provenance.
+le drame de vie 11 (mort de Zio, Yoon survivante et funérailles) est désormais
+remplacé par la séparation forcée de Ténébria au 15 retenu. Les états 8–12
+ci-dessous gardent leur provenance, sans remplacer la suite prioritaire en tête.
 
 ## Chronologie active — réception du 30 novembre 2026, chapitres 8–12 validés
 
@@ -55,14 +93,14 @@ Sources des textes : 8 = **2967–4629** (validé 4796) ; 9 = **11424–13272** 
 - **Mémoire :** le don de deux Énergie à Yoon jeune est une exception onirique ciblée du I, validée 6507–6562, reprise au 10 ; Hasol ne reconnaît ni première vie ni mariage. Le geste au ventre du 11 reste inexpliqué pour elle. La restitution complète est réservée à la conclusion, pas anticipation de Mémoire parfaite.
 - **Ténébria au 11 :** Mage astrale, rang Astral, niveau 68/22 cercles ; coopération clandestine ignorée de l’empereur ; les deux ignorent leur parenté jusqu’au 12. Seuls leurs yeux les distinguent ; Ténébria apprend à Hasol que son prénom signifie soleil. Son interprétation de Zio comme espion est un point de vue, pas preuve d’une trahison.
 - **Au 12 :** Croissance Astrea apparaît dès les carnets et la première lettre ; pas attente de retrouvailles, ni d’anniversaire ou de gain de niveau. Hasol ne lit pas les trente-sept autres lettres. Emprise mentale a été **demandée/acceptée par Armin**, puis levée par Iseria à la réunion familiale ; remplace la variante unilatérale. Sa rancœur contre le Griffon persistait sans souvenir explicatif ; nom harmonisé en **Griffon d'Argent** selon DEC-239, sans seconde guilde inventée.
-- La divination est au service exclusif de la couronne, refus/dissimulation volontaire passible de mort (5002, validé 5068). Les faits d’enlèvement et la divination sont abordés dans XI corrigée ; **l’explication détaillée reste au futur 13**. Existence/nom/mécanisme de Vision cachés au lecteur jusqu’à la conclusion du II, classe réelle d’Iseria au III seulement.
+- La divination est au service exclusif de la couronne, refus/dissimulation volontaire passible de mort (5002, validé 5068). Les faits d’enlèvement et la divination sont abordés dans XI corrigée ; **l’explication détaillée figure finalement au 16 IV**, pas au 13 final. Existence/nom/mécanisme de Vision cachés au lecteur jusqu’à la conclusion du II, classe réelle d’Iseria au III seulement.
 - Les sanglots privés et retrouvailles du 12 **remplacent l’interdit absolu « de marbre pendant tout le II »**. La future scène de Ténébria avec Ray au III n’est pas annulée ; ne plus la qualifier de premier sanglot universel.
 
 ### Futurs réservés : pas de rédaction, pas de nouvelle grille 13–16
 
 Les scènes **42754–42998 et 43097–43215** sont préparatoires : disparition et retour avec Carmela, sévices révélés et installation chez les Shun ; Carmela ignorait les maltraitances. Zio torturé, inapte au combat et en attente de procès ; Yoon prévient Hasol. **Issue du procès, âges, nouvelle répartition précise des chapitres 13–16 et points sauvegardés non fixés par cet apport.**
 
-Conserver les futurs non remplacés des vies 11–12 (Zio mort/Yoon survivante et retour aux funérailles ; transformation finale Vision/Mémoire parfaite, ultime retour à seize ans, notification et promesses, battement de cœur à raccorder) comme **planification**, pas états racontés. Au III : carnet collectif Hasol/Ténébria/Samia et souvenirs complémentaires ; mémoire exacte sans interprétation infaillible. Les secrets de clans, Héritage et fins du III restent documentés plus bas sans nouvelle scène intégrée.
+**État historique du lot 8–12, remplacé par la suite prioritaire en tête :** ancien drame Zio mort/Yoon survivante et funérailles abandonné pour la vie 11 ; séparation au 15, transformation finale Vision/Mémoire parfaite, ultime retour à seize ans, notification et promesses désormais reçus. Battement de cœur placé avant les deux promesses. Au III : carnet collectif Hasol/Ténébria/Samia et souvenirs complémentaires ; mémoire exacte sans interprétation infaillible. Secrets de clans, Héritage et fins du III restent documentaires, sans nouvelle scène intégrée.
 
 ## Réceptions et grilles antérieures — historique sur les champs remplacés ci-dessus
 

@@ -3,6 +3,7 @@
 import re
 
 from lecture_support import digest
+from donjons_academiques_support import before_dec246
 
 
 # Empreinte du membre ./livre_2_le_vertige_des_vies_oubliees.md de
@@ -26,6 +27,7 @@ def before_chapter13_import(source):
     Le hash antérieur contrôle chaque autre octet ; le corps du 13 est contrôlé
     séparément contre la transmission, jamais utilisé comme nouvelle baseline.
     """
+    source = before_dec246(source, 2)
     if digest(source) == BEFORE_IMPORT_SHA256:
         return source
     numbers = re.findall(r"^## Chapitre (\d+) — ", source, re.M)

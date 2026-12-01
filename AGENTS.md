@@ -1,5 +1,98 @@
 # Les Chroniques de l’Arcaniste Runique — Guide des agents
 
+**Validation locale des propositions du II — 1er décembre 2026 :** l’auteur
+confirme « j'ai lu je valide toutes les propositions ». Les **37 propositions
+A01–A11, B01–B07, C01–C09 et D01–D10** du dossier
+`docs/revision_editoriale_livre_2_2026_12_01.md` sont validées ; leur application
+locale exacte est autorisée, sans nouvelle reformulation ni résolution des
+points restés à arbitrer. **Application exacte réalisée et revue indépendamment** ;
+la recette finale des tests reste en cours, non encore attestée.
+Le livre I, ses retouches M/F encore à relire, les archives et les fenêtres
+restent hors périmètre. Aucun commit/push ou publication.
+
+**Propositions éditoriales du II — demande précisée le 1er décembre 2026 :**
+après la lecture critique, l’auteur demande de tout consigner dans un Markdown
+et de proposer les corrections du point de vue d’un auteur. Fournir des
+**AVANT / APRÈS PROPOSÉ**, identifiés et justifiés, à valider avant application ;
+**aucune modification du manuscrit du II à ce stade**. Événements, vies, données,
+fenêtres et secrets préservés ; aucun fait médical ou politique nouveau déduit
+pour répondre à la critique. Document :
+`docs/revision_editoriale_livre_2_2026_12_01.md`. Livre I hors périmètre,
+aucune validation globale, commit/push ou publication déduite.
+**Dossier livré : 37 propositions A01–A11, B01–B07, C01–C09 et D01–D10**,
+relues indépendamment ; manuscrit du II inchangé. Attendre la validation de
+l’auteur par identifiant avant toute application.
+
+**Validation de la révision du I — E01–E29 :** l’auteur valide les retouches
+E01–E06 et E08–E29, et retient E07 avec ajout de **Mana, Puissance arcanique,
+Résistance et Précision**
+dans l’énumération du chapitre 1 XII. Ce seul complément de prose est autorisé ;
+aucune donnée, acquisition, règle ou fenêtre ne change. Les 29 retouches E sont
+validées dans cette version complétée ; **M01–M31 et F01–F37 restent à relire**,
+sans validation déduite. Suivi : `docs/revision_editoriale_livre_1_2026_12_01.md`.
+Aucun commit/push ou publication.
+
+**Priorité du 1er décembre 2026 — DEC-247–252, fin du II :** l’auteur autorise
+**« ajoute les chapitres »** après réception intégrale répartie de
+`docs/conversation/30_11_2026_2.txt` (26 230 lignes). Import local **réalisé,
+fidélité et continuité revues ; 168 tests réussis** : 14, 7585–8441 (12 sections) ; 15 dernière version,
+17975–19553 (21 sections) ; 16 dernière version, 24561–26209 (18 sections,
+hors habillage final). **16 chapitres / 258 sections / 203 fenêtres / 406 SVG**.
+Aucun commit/push ou publication. Manifeste :
+`docs/reception_fin_livre_2_2026_12_01.md`. Les anciennes interdictions des
+14–16 et « aucun texte complet » ci-dessous sont historiques sur ce champ.
+Preuves et limites : `docs/controle_fin_livre_2_2026_12_01.md` ; anciennes fenêtres,
+archives et fixtures conservées, révision parallèle du I préservée.
+
+**Corrections prioritaires :** Hasol seule reçoit les cauchemars prémonitoires ;
+Ténébria n’a **pas Vision** (auteur 7461, correction validée 7556). Corriger
+XIV/XVII du 13 et ajouter sa confidence sentimentale demandée 7052/7150,
+sans remanier le reste. DEC-242 est remplacée sur le savoir des deux sœurs.
+Au 15, Zio libéré par négociation contre maintien du titre impérial de
+Ténébria ; son retour forcé pour épouser le duc **Raven Morte** remplace la
+mort de Zio de l’ancien plan de vie 11. Duc du même âge, veuf, fils de six ans,
+pas prince étranger. Zio finit par se rétablir et choisit exclusivement
+l’enseignement (auteur 24543), pas une incapacité définitive. Samia au début
+du 16 : unique survivante du portail orange, arc brisé, dague paternelle ;
+traumatisme, isolement, alcool et refus du combat jusqu’à la fin du II.
+Changement d’arme réservé au III. Duo expérimenté admis selon DEC-246.
+
+**Conclusion :** fin validée 23696/23720 puis ajouts auteur, pas nouvelle
+validation globale inventée après la dernière version. Vision → Mémoire
+parfaite pour Hasol après le vingt millième livre de Ténébria ; ultime retour,
+notification de destruction, Hasol seize ans / Ténébria vingt ans avec Mémoire
+parfaite. Origine de cette compétence chez Ténébria **À DÉFINIR**, aucune
+Vision rétroactive. Battement de cœur avant les deux promesses. Rappel du décès
+d’Armin au 16 : **séisme des monts de Valdren** ; rêve symbolique sable/enlèvement
+du 12 inchangé. Elric au rappel du 16 : **jambe**, pas bras perdu.
+
+**Révision éditoriale locale du livre I — demande du 1er décembre 2026 :**
+après la lecture critique, l’auteur demande de faire les ajustements et de
+consigner les modifications. Ce GO autorise les retouches de langue, style,
+rythme, répétitions et dialogues des seize chapitres et de l’épilogue, sans
+changer l’intrigue, les scènes, leur issue, les données LitRPG, les secrets,
+les relations ni la chronologie. Fenêtres et archives préservées, livre II
+hors périmètre ; aucun commit/push ou publication. Journal et réception :
+`docs/revision_editoriale_livre_1_2026_12_01.md`. Les retouches stylistiques
+restent à relire par l’auteur ; ce mandat ne remet pas en cause la validation
+des événements et des chapitres existants.
+
+**Réception de cette révision du I :** 97 groupes de retouches documentés,
+relecture indépendante favorable ; 153 fenêtres et épilogue inchangés, lecteur
+régénéré. Preuve inversible nouvelle sans remplacement des fixtures historiques ;
+suite complète réexécutée : **168 tests réussis**. Les modifications concurrentes
+du II sont conservées et relèvent de leur propre journal.
+
+**Arbitrage local prioritaire — DEC-246, accès aux donjons :** l’auteur précise
+que le minimum de trois membres concerne le **cadre académique**, pas les
+chasseurs expérimentés. Hasol et Ténébria, expérimentées, peuvent donc effectuer
+des donjons en duo : deux Astrales, **50 points**. Les plafonds de **cinq membres
+et cinquante points** et les conditions de Croissance restent inchangés. Aucun
+âge, niveau, diplôme ou seuil chiffré d’expérience ajouté. Les rappels ci-dessous
+imposant trois membres à tout donjon sont historiques sur ce seul champ.
+Autorisation actuelle : corrections ciblées de cette règle et des passages
+concernés, pas import des chapitres 14–16, commit/push ou publication.
+
 **Suite prioritaire — DEC-240–245 :** `docs/conversation/30_11_2026_2.txt` lu
 intégralement (7 046 lignes). Un seul nouveau chapitre : **13 « La liberté
 retrouvée », 5656–7010, 18 sections, validé 7025**. Import local autorisé par la

@@ -6,6 +6,7 @@ import re
 import unittest
 import xml.etree.ElementTree as ET
 
+from donjons_academiques_support import before_dec246
 from lecture_support import (Document, compact, digest, visual_text, before_bubble_presentation,
                              historical_book_ii, before_rempart_explanation)
 from test_fenetres_github import load_generator
@@ -102,6 +103,7 @@ class ConservationBullesTests(unittest.TestCase):
     def test_inversion_bornee_retrouve_les_deux_baselines_sans_fichier_temporaire(self):
         for book, (name, reference) in enumerate(REFERENCE["books"].items(), 1):
             source = (ROOT / name).read_bytes().decode("utf-8")
+            source = before_dec246(source, book)
             if book == 2:
                 source = historical_book_ii(source)
             restored = before_bubble_presentation(source, book)

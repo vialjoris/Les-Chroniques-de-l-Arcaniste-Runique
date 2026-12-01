@@ -8,6 +8,14 @@ Projet de roman de fantasy LitRPG en **trilogie**. Les livres I et II sont prév
 
 ## Documents de référence
 
+**Suite locale du 1er décembre — import et recette achevés :** les
+chapitres **14–16** sont ajoutés dans leurs dernières versions reçues, avec les
+raccords ciblés du 13 et de la continuité : **16 chapitres / 258 sections /
+203 fenêtres / 406 SVG**, **168 tests réussis**. [Manifeste et statuts](docs/reception_fin_livre_2_2026_12_01.md),
+[contrôle de livraison](docs/controle_fin_livre_2_2026_12_01.md).
+Le bilan ci-dessous est celui du lot précédent, pas celui de cette recette.
+Aucun commit/push ou publication autorisé par cette intégration locale.
+
 **Suite locale du 30 novembre :** chapitre 13 « La liberté retrouvée » validé
 et intégré, **143 tests réussis sur sources stables**. État contrôlé : 13 chapitres /
 207 sections / 199 fenêtres / 398 SVG ; le bilan 12/189 ci-dessous reste celui
@@ -16,7 +24,7 @@ ou publication autorisés. [Réception et manifeste](docs/reception_suite_30_11_
 [contrôle de clôture distinct](docs/controle_suite_30_11_2026.md).
 
 - [`livre_1_l_ascension_d_une_legende_oubliee.md`](livre_1_l_ascension_d_une_legende_oubliee.md) : manuscrit unique du livre I, *L’Ascension d’une légende oubliée* ; chaque chapitre conserve son statut de validation propre.
-- [`livre_2_le_vertige_des_vies_oubliees.md`](livre_2_le_vertige_des_vies_oubliees.md) : manuscrit unique du livre II, *Le Vertige des vies oubliées*. Dernière suite reçue : chapitre 13 validé, selon l’état et les limites ci-dessus. Les [versions 8–12](docs/plan_integration_conversation_30_11_2026.md) et les anciennes notes des chapitres [1](docs/integration_livre_2_chapitre_1.md), [2](docs/integration_livre_2_chapitre_2.md) et [3](docs/integration_livre_2_chapitre_3.md) restent des historiques de leurs lots.
+- [`livre_2_le_vertige_des_vies_oubliees.md`](livre_2_le_vertige_des_vies_oubliees.md) : manuscrit unique du livre II, *Le Vertige des vies oubliées*. Dernière suite reçue : chapitres 14–16, intégration locale autorisée selon l’état et les limites ci-dessus. Les [versions 8–12](docs/plan_integration_conversation_30_11_2026.md) et les anciennes notes des chapitres [1](docs/integration_livre_2_chapitre_1.md), [2](docs/integration_livre_2_chapitre_2.md) et [3](docs/integration_livre_2_chapitre_3.md) restent des historiques de leurs lots.
 - [`PLAN_DIRECTEUR.md`](PLAN_DIRECTEUR.md) : plan narratif, jalons validés et questions ouvertes.
 - [`PLAN_LIVRE_II.md`](PLAN_LIVRE_II.md) : plan validé en seize chapitres pour les vies 2–12, avec une courte conclusion en vie 13 ; paramètres de mise en scène encore à préparer.
 - [`docs/integration_livre_2.md`](docs/integration_livre_2.md) : audit de la nouvelle transmission mobile, décisions retenues et limites.

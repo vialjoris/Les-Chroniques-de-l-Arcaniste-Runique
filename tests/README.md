@@ -1,5 +1,122 @@
 # Tests de la refonte de lecture
 
+## Complément E07 validé — contrôle borné du 1er décembre 2026
+
+`E07_COMPLEMENT` dans `revision_livre_i_support.py` décrit une seule édition,
+à la position Unicode 92020 du chapitre 1 XII : ajout de « Mana, Puissance
+arcanique, Résistance et Précision » dans l'énumération, sans autre retouche.
+Le SHA complet avant est
+`63266c370bc5b2ed16cf566510661aa232a02065fff8b4a02cffa513be76679d`
+(vérifié dans `/tmp/opencode/validation-e07-2026-12-01/avant.tar`) ; après :
+`14cc1840dbaac2910617237510e2add2d7439ddbb7911a5c70d3e63b8f5f2ea8`.
+Le tar n'est pas nécessaire aux tests permanents.
+
+L'inverse réutilise `apply_revision` et précède la projection historique des
+97 groupes, dont la fixture et l'empreinte ci-dessous restent intactes. Aucune
+nouvelle preuve globale ne les remplace. Les assertions métier et `Document`
+continuent de lire la source courante. Deux tests supplémentaires contrôlent
+la phrase exacte, unique et localisée, l'aller-retour des fichiers complets,
+les fenêtres/titres/épilogue inchangés et le refus des altérations, suppressions,
+duplications, déplacements et ajouts hors périmètre, dans les deux sens.
+Les omissions de chacune des quatre caractéristiques et l'inversion de
+Résistance/Précision sont également refusées. Le complément conserve
+une seule édition, sans étage intermédiaire.
+Cette preuve technique ne valide pas les retouches M/F encore à relire.
+Recette précédente avant l'ajout de Résistance/Précision : **170 tests réussis**, avec
+`PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -q` ; journal
+local : `/tmp/opencode/tests-validation-e07.log`. Aucun fichier de production
+ni fixture historique modifié par ce complément de tests.
+Recette finale après ajout de Résistance/Précision et régénération du lecteur :
+**170 tests réussis en 32,293 s**, réexécution par l'orchestrateur avec la même
+commande ; trace `/tmp/opencode/validation-e07-resistance-precision/tests-finaux.log`.
+La phrase finale et ses quatre ajouts sont couverts par les 14 tests dédiés.
+
+## Révision autorisée du livre I — preuve fermée du 1er décembre 2026
+
+`fixtures/revision_livre1_20261201.json` conserve **103 éditions machine**,
+issues d'un diff par lignes des 97 groupes éditoriaux approuvés. Les lignes
+gardent leur LF ; les offsets cumulés sont des positions de **caractères Unicode**,
+pas des octets. Chaque entrée donne `before_start`, `after_start`, `before`, `after`.
+Le schéma est fermé : aucune normalisation, recherche approximative ou exemption
+de prose ne remplace la comparaison exacte des tranches et des fichiers complets.
+
+- Avant : `17ad1c8042a744ca4d5221ea05d09ccd9cdd0332477fe2057e0c551e953abc3e`,
+  membre I de `/tmp/opencode/revision-livre1-2026-12-01/avant.tar`.
+- Après stabilisation et GO explicite :
+  `63266c370bc5b2ed16cf566510661aa232a02065fff8b4a02cffa513be76679d`.
+- SHA-256 du journal :
+  `f215faa09d4966755a793a19487f4c0728c948652947803ee2ca5a5c46cb1d73`.
+
+Le tar a servi uniquement à produire la fixture ; **aucun test permanent ne le lit**.
+Les huit fixtures historiques présentes dans l'instantané des tests sont inchangées.
+`revision_livre_i_support.py` exige le SHA complet d'entrée, valide ordre,
+non-chevauchement et décalages, applique les remplacements en ordre décroissant,
+puis exige le SHA complet de sortie. L'aller-retour reconstruit chaque octet UTF-8.
+Une future révision nécessite un nouveau mandat et une nouvelle preuve, pas un
+renouvellement automatique de ce journal ni des anciennes empreintes.
+
+La projection est réservée aux comparaisons historiques : **révision → DEC-246 →
+Rempart → bulles → identifiants/DEC-181 → DEC-179**. La comparaison de la source
+mobile de XI du chapitre 13 et l'aller-retour DEC-246 utilisent l'état pré-révision.
+Les lectures de fichiers, `Document`, les contrats métier courants et la génération
+du lecteur continuent de recevoir la source actuelle, jamais la source historique.
+
+`test_revision_livre_i.py` couvre corruption/troncature, ordre/chevauchement/bornes,
+suppression/duplication/déplacement, mutations hors journal, préfixes/suffixes/LF,
+ainsi que les mutations de fenêtres, titres, ancres, commentaires et épilogue.
+Indépendamment du journal, les **153 fenêtres complètes** (avec 153 `picture` et
+153 `details`), **195 titres**, ancres/sommaire, **5 commentaires** et l'épilogue
+entier restent identiques à l'avant. Les douze tests dédiés réussissent.
+
+Recette ciblée exécutée : **88 tests réussis**, sans écriture dans les sources :
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 PYTHONPATH=tests python3 -m unittest test_revision_livre_i test_import_livre_i test_runes_livre_i test_lecture test_fenetres_github test_donjons_academiques test_securite_documents -v
+```
+
+Ces preuves ne remplacent ni la relecture stylistique de l'auteur ni une validation
+visuelle. Aucun commit/push et aucune modification du journal humain central.
+Recette globale finale : **168 tests réussis** (`python3 -m unittest discover
+-s tests -v`), après les adaptations II livrées par la session concurrente ;
+aucune correction de ce lot II n'a été effectuée dans le lot révision I.
+
+## Fin du livre II — contrat courant du 1er décembre 2026
+
+**168 tests réussis** après intégration des dernières versions 14–16 et des
+raccords ciblés du 13 : **16 chapitres / 258 sections / 203 fenêtres / 406 SVG**.
+Les bilans datés ci-dessous restent historiques, y compris les anciens minima
+universels d’effectif et l’attribution de cauchemars aux deux sœurs.
+
+`test_import_fin_livre_ii.py` et `import_fin_livre_ii_support.py` sélectionnent les
+finales par bornes sémantiques et empreintes des blocs ; l’archive mobile peut
+être étendue sans figer son empreinte globale. La prose entière est comparée
+strictement après les seules transformations autorisées : titres, quatre
+notifications HTML, raccords du 13 et substitutions Zio/Elric/Armin journalisées.
+La projection inverse retrouve exactement l’empreinte préimport **b66b35fc…**,
+sans modifier les fixtures ou preuves historiques. Les 199 anciennes fenêtres
+restent identiques ; les quatre nouvelles ne reprennent que le contenu reçu.
+
+Mutations refusées : mauvaise variante, troncature ou duplication, notes de
+conversation, HTML masquant une phrase hors fenêtres, rune ou notification
+altérée, classe de Ray remplacée, incapacité irréversible de Zio réintroduite,
+bras d’Elric ou tempête au rappel du 16. Le sable symbolique du 12 n’est pas
+supprimé. Le contrat documentaire du 13 exige désormais les cauchemars
+d’**Hasol seule**, sans Vision pour Ténébria.
+
+DEC-246 reste couverte par `test_donjons_academiques.py` : quatre retouches
+bornées aux passages autorisés, minimum de trois académique, maximum cinq
+membres et cinquante points inchangé. Les projections historiques s’enchaînent
+sans accepter d’autres changements de prose. La révision parallèle du I et ses
+fixtures demeurent séparées de ce lot.
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -q
+```
+
+Preuves et limites : [`../docs/controle_fin_livre_2_2026_12_01.md`](../docs/controle_fin_livre_2_2026_12_01.md).
+Ces tests ne constituent pas une nouvelle validation littéraire ni une
+autorisation de commit/push ou publication.
+
 ## Suite du 30 novembre — chapitre 13 et continuité documentaire
 
 `test_import_chapitre13.py` compare le **corps brut entier** à la finale validée

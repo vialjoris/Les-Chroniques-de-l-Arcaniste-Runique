@@ -1,5 +1,46 @@
 # Inventaire runique
 
+## Fin du livre II — journal matériel prioritaire, 1er décembre 2026
+
+**Import local des dernières versions 14–16 et raccords du 13 réalisé ; fidélité
+et continuité revues, 168 tests réussis.** Source :
+`docs/conversation/30_11_2026_2.txt`, 14 **7585–8441**, 15 **17975–19553**,
+16 **24561–26217** (fin narrative 26209). Provenances et limites dans
+[`../docs/continuite_fin_livre_2_2026_12_01.md`](../docs/continuite_fin_livre_2_2026_12_01.md).
+Le suivi des porteuses/porteurs et compétences est synchronisé dans `personnages.md`.
+
+| Chapitre / vie | État, opération ou objet raconté | Identité et données disponibles |
+|---|---|---|
+| 14 / vie 10 | Hasol reste dans la continuité du 13 ; promesse à la filleule concernant ses futures runes (8297), pas fabrication ni don effectif | Anneau d’Orven `L2-V10-ACC002` porté, anneau de Ray `L2-V10-ACC001` retiré/conservé selon l’état connu ; aucune transition individuelle de rune ni nouvelle fiche chiffrée |
+| 15 / vie 11, réveil après le bouquet | État du point sauvegardé, pas transport des objets adultes de la fin de vie 10 ; Hasol conserve le port de l’anneau d’Orven établi avant ce point | `L2-V11-ACC002` = anneau d’Orven porté ; `L2-V11-ACC001` = anneau de Ray retiré/conservé. IDs documentaires propres à cette vie pour les accessoires correspondants, pas nouvelles acquisitions racontées. Aucune caractéristique, rareté, étoile ou amélioration attribuée à ces bijoux |
+| 15 VI/VIII–IX et 16 V | Hasol améliore des runes à l’atelier ; Ténébria les examine et les repose. Les sœurs obtiennent des butins en donjon et poursuivent l’artisanat | Lots non individualisés, quantités et fiches absentes : **À DÉFINIR**. Ni don des pièces à Ténébria, ni équipement automatique de tout butin, ni remplacement des pierres portées déduit |
+| 15 IX / vie 11 | Deux ensembles Vol de vie sur Hasol, Sang astral de Ténébria : récupération de 100 % des dégâts infligés dans cette configuration | Composition partielle, pas bilan complet. Aucun ID de rune de vie 9/10 réemployé par analogie ; raretés/couleurs, étoiles, améliorations et affixes des pièces non réexposées **À DÉFINIR** |
+| 15 XI / vie 11 | Ancien équipement de combat de Zio et bouclier rangé ; incapacité pendant la rééducation, non définitive selon l’auteur à 24543 | Équipement physique ≠ retrait de toutes ses runes ; aucun transfert, vente ou destruction de pierres établi. Pas de copie de l’inventaire du I |
+| 16 / vie 12, I et V | Retour avant séparation des sœurs ; au V, anneau d’Orven explicitement porté (25059–25081), pas nouvel héritage ni décès du maître | `L2-V12-ACC002` = anneau d’Orven porté ; `L2-V12-ACC001` = anneau de Ray retiré/conservé dans l’état antérieur connu. Identités propres à vie 12 ; détails des bijoux non fixés. Visite à Orven proposée, pas rencontre déjà accomplie |
+| 16 II–III / vie 12 | **Arc de Samia brisé** dans l’orange ; dague de son père lui sauvant la vie, gardée en sortant de la taverne | Armes physiques, pas runes identifiées ; aucun bonus runique, rareté ou affixe inventé. Pas nouvel équipement à la dague ni reprise du combat : Samia le refuse jusqu’à la fin du II |
+| 16 V–VI / vie 12 | Donjons, butins, améliorations ; deux ensembles Vol de vie d’Hasol et Sang astral toujours évoqués ; Zio rétabli devient enseignant par choix | Aucun total final de niveau, cercles, pierres portées ou affixes publié par interpolation ; choix d’enseignement ne prouve pas une vente ou un retrait runique |
+| 16 X / vie 12 | Notification **Rune de Vision → Mémoire parfaite** après le vingt millième livre de Ténébria | Transformation en compétence passive chez Hasol ; pas rune ordinaire équipée, aucun emplacement, affixe, étoile ou stock créé. Ténébria n’a **pas** Vision |
+| 16 XV–XVII / vie 12 → 13 | Dernière activation temporelle ; notification de destruction de la Rune temporelle au réveil d’Hasol à seize ans ; Mémoire parfaite affichée aussi chez Ténébria à vingt ans | Pas conservation physique des anneaux ou runes adultes au retour ; les IDs des vies 11/12 restent historiques. Rune temporelle distincte d’Arcanique ; pas nouvelle fiche ordinaire ni explication de provenance depuis le seul logo Notos. Mécanisme de Mémoire parfaite pour Ténébria **À DÉFINIR**, aucune transmission matérielle imaginée |
+
+Les numéros `ACC001/002` suivent la convention documentaire du 13, non un ordre
+de butin. Aucun événement ne permet de dresser un équipement exhaustif nouveau
+pour les vies 11/12 : les lots restent collectifs et les pièces non identifiables
+ne reçoivent pas de faux IDs individuels. Les tables des vies antérieures
+demeurent des instantanés de ces vies, **pas quarante-quatre/vingt-deux pierres
+transportées ni une fiche finale du II**. Les seules nouvelles identités ci-dessus
+sont les correspondants documentaires des deux accessoires explicitement suivis.
+
+**Futurs distincts :** donjon d’invocation pour optimiser les cercles, livre des
+portails rouges, changement d’arme de Samia et sauvetage de la duchesse au III ne
+constituent ici ni acquisition de rune ni nouveau butin. Le bébé déclencheur
+initial reste secret d’auteur (20901), non identification obtenue par Hasol.
+
+**DEC-246 — précision d’accès, sans transition matérielle :** le minimum de trois
+en donjon concerne le cadre académique ; le duo expérimenté Hasol/Ténébria est
+admis à 50 points. Cette précision ne raconte aucun butin, acquisition,
+amélioration ou changement d’équipement ; tous les identifiants, fiches et états
+ci-dessous restent inchangés. Suivi des porteuses dans `personnages.md`.
+
 ## Accessoires au chapitre 13 du II — DEC-240/243
 
 **Texte validé, synchronisation documentaire ; import/recette à attester.**

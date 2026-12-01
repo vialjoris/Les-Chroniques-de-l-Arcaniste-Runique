@@ -1,6 +1,7 @@
 """Chapitre 13 : fidélité à la finale validée, raccord minimal et refus des débordements."""
 
 from pathlib import Path
+from import_fin_livre_ii_support import before_fin_import
 import re
 import unittest
 
@@ -23,11 +24,34 @@ MAGE_EDITS = (
     ("Le Stratège runique semblait particulièrement intéressé par les nouvelles possibilités offertes par leur coopération.",
      "Le Mage semblait particulièrement intéressé par les nouvelles possibilités offertes par leur coopération."),
 )
+# Ancienne archive suivie, lignes 5656–7010 : chaque octet du bloc reste contrôlé.
+FINAL_BLOCK_SHA256 = "8a3d479f351d17fe5831c75dd1292dc4cc50a9553ce016763401d96d04967dd8"
+
+
+def archived_final_chapter13(archive):
+    title = f"# **{TITLE}**\n"
+    starts = [match.start() for match in re.finditer(rf"(?m)^{re.escape(title)}", archive)]
+    selected = []
+    for start, stop in zip(starts, starts[1:] + [len(archive)]):
+        candidate = archive[start:stop]
+        end = candidate.find("\n*Fin du chapitre 13.*\n")
+        if end < 0:
+            continue
+        block = candidate[:end]
+        if digest(block) == FINAL_BLOCK_SHA256:
+            validation = candidate[end:end + 1800]
+            if not all(marker in validation for marker in (
+                    "**18 sections**", "\nje valide\n",
+                    f"**{TITLE} : validé.**")):
+                raise ValueError("Validation de la finale absente ou déplacée")
+            selected.append(block)
+    if len(selected) != 1:
+        raise ValueError("Finale historique absente, altérée ou dupliquée")
+    return selected[0]
 
 
 def selected_chapter13(archive):
-    lines = archive.splitlines(keepends=True)
-    block = "".join(lines[5655:7010])
+    block = archived_final_chapter13(archive)
     if not block.startswith(f"# **{TITLE}**\n") or block.count("Stratège runique") != 3:
         raise ValueError("Finale de transmission déplacée ou altérée")
     for before, after in MAGE_EDITS:
@@ -59,17 +83,25 @@ def assert_chapter13(case, source, expected):
 class ImportChapitre13Tests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
-        cls.source = SOURCE.read_text(encoding="utf-8")
+        cls.current = SOURCE.read_text(encoding="utf-8")
+        cls.source = before_fin_import(SOURCE.read_text(encoding="utf-8"))
         cls.archive = ARCHIVE.read_text(encoding="utf-8")
         cls.expected = selected_chapter13(cls.archive)
 
-    def test_archive_intacte_et_validation_de_la_finale_en_dix_huit_sections(self):
-        self.assertEqual(digest(self.archive),
-                         "15156991e5af2b1c1bc1f0d8db1d1572af8cf77fb129ff5c521ea5ac2e0330fc")
-        lines = self.archive.splitlines()
-        self.assertEqual(len(lines), 7046)
-        self.assertEqual(lines[7024], "je valide")
-        self.assertEqual(lines[7011], "*Fin du chapitre 13.*")
+    def test_bloc_historique_intact_et_validation_de_la_finale_en_dix_huit_sections(self):
+        self.assertEqual(digest(archived_final_chapter13(self.archive)), FINAL_BLOCK_SHA256)
+
+    def test_selection_archive_tolere_insertions_mais_refuse_finale_alteree_ou_dupliquee(self):
+        block = archived_final_chapter13(self.archive)
+        self.assertEqual(archived_final_chapter13("Préambule utilisateur\n" + self.archive), block)
+        mutations = (
+            self.archive.replace(block, block.replace("Elle avait sauvé sa filleule.", "Elle avait perdu sa filleule.", 1), 1),
+            self.archive + "\n" + block + "\n*Fin du chapitre 13.*\n**18 sections**\nje valide\n" + f"**{TITLE} : validé.**\n",
+            self.archive.replace("\nje valide\n", "\nà relire\n"),
+        )
+        for mutated in mutations:
+            with self.subTest(), self.assertRaises(ValueError):
+                archived_final_chapter13(mutated)
 
     def test_finale_fidele_sauf_les_trois_appellations_mage(self):
         assert_chapter13(self, self.source, self.expected)
@@ -122,7 +154,7 @@ class ImportChapitre13Tests(unittest.TestCase):
                 assert_chapter13(self, prefix + BOUNDARY + mutated, self.expected)
 
     def test_anneaux_distincts_ancien_conserve_sans_statistiques_inventees(self):
-        body = chapters(self.source)[13]
+        body = chapters(self.current)[13]
         section = body.split("### XII. Combattre par choix", 1)[1].split("### XIII.", 1)[0]
         paragraph = next(p for p in section.split("\n\n") if "retirer l'anneau" in p)
         self.assertEqual(paragraph, next(p for p in self.expected.split("\n\n") if "retirer l'anneau" in p))
@@ -137,7 +169,7 @@ class ImportChapitre13Tests(unittest.TestCase):
         self.assertEqual(len(current.windows), 199)
         self.assertEqual([self.source[w.start:w.end] for w in current.windows],
                          [baseline[w.start:w.end] for w in old.windows])
-        self.assertEqual(len(list((ROOT / "assets/fenetres-livre-2").glob("*.svg"))), 398)
+        self.assertEqual(len(list((ROOT / "assets/fenetres-livre-2").glob("*.svg"))), 406)
 
 
 if __name__ == "__main__":

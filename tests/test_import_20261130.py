@@ -109,7 +109,7 @@ class Import30NovembreTests(unittest.TestCase):
     @classmethod
     def setUpClass(cls):
         cls.source = SOURCE.read_bytes().decode("utf-8")
-        cls.parts = chapters(before_chapter13_import(cls.source))
+        cls.parts = chapters(cls.source)
         cls.archive = ARCHIVE.read_bytes().decode("utf-8")
         cls.lines = cls.archive.splitlines(keepends=True)
 
@@ -182,9 +182,10 @@ class Import30NovembreTests(unittest.TestCase):
 
     def test_corps_1_a_7_octet_identiques_sauf_insertion_impot_exacte(self):
         baseline = json.loads((ROOT / "tests/fixtures/import_20261130_preimport.json").read_text())
+        historical = chapters(before_chapter13_import(self.source))
         for number, checksum in baseline["chapters"].items():
             with self.subTest(chapitre=number):
-                body = body_through_end(self.parts[int(number)])
+                body = body_through_end(historical[int(number)])
                 if number == "7":
                     body = reverse_tax(body)
                 self.assertEqual(digest(body), checksum)
@@ -209,6 +210,7 @@ class Import30NovembreTests(unittest.TestCase):
                 body_through_end(mutation)
 
     def test_narration_des_versions_retenues_conservee_dans_son_ordre(self):
+        historical = chapters(before_chapter13_import(self.source))
         for number in RANGES:
             with self.subTest(chapitre=number):
                 anchors = []
@@ -217,7 +219,7 @@ class Import30NovembreTests(unittest.TestCase):
                     if len(text) >= 100 and not re.search(r"[\d|]", paragraph):
                         anchors.append(text)
                 self.assertGreaterEqual(len(anchors), 10)
-                ordered_anchors(self, anchors, normalized(self.parts[number]))
+                ordered_anchors(self, anchors, normalized(historical[number]))
 
     def test_section_xi_du_12_est_la_correction_complete_et_non_la_variante(self):
         section = re.search(r"^### XI\.[^\n]*\n(.*?)^### XII\.", self.parts[12], re.M | re.S)
@@ -237,7 +239,8 @@ class Import30NovembreTests(unittest.TestCase):
             with self.subTest(chapitre=number):
                 self.assertNotRegex(self.parts[number],
                                     r"(?im)^\s*(?:#+\s*)?(?:\*\*)?(?:Notes avant validation|Illustration|Afficher|Passage corrigé)\b")
-        self.assertNotRegex(self.source, r"(?im)^#+\s*(?:\*\*)?Chapitre\s+14\b")
+        from import_fin_livre_ii_support import before_fin_import
+        self.assertNotRegex(before_fin_import(self.source), r"(?im)^#+\s*(?:\*\*)?Chapitre\s+14\b")
         for phrase in ("Zio avait été torturé", "Zio a été torturé"):
             self.assertNotIn(phrase, self.parts[12])
 

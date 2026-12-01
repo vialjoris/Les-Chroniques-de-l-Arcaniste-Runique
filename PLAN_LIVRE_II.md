@@ -1,5 +1,52 @@
 # Le Vertige des vies oubliées — Plan du livre II en seize chapitres
 
+## Priorité du 1er décembre 2026 — DEC-247–252, fin intégrée localement
+
+**[VALIDÉ] Autorisation locale « ajoute les chapitres » ; import et revues de
+fidélité/continuité achevés, 168 tests réussis.** État : **16 chapitres /
+258 sections / 203 fenêtres / 406 SVG**. Archive étendue : 26 230 lignes ;
+[manifeste](docs/reception_fin_livre_2_2026_12_01.md). Les anciennes mentions
+« 14 futur », « pas de texte complet », « mort de Zio au 15 » et les
+interdictions d’import des 14–16 sont remplacées sur ces seuls champs.
+Aucun commit/push ou publication autorisé.
+
+- **13 :** corrections validées 7556 : Hasol seule reçoit les cauchemars,
+  Ténébria confidente sans Vision ; passé sentimental, chaperon, tentative
+  d’union à dix-huit ans avec le fils du duc de Solem empêchée par Carmela,
+  plaisanterie des vieilles filles et bonheur d’être ensemble. Raccords ciblés.
+- **14 « Le prix de la liberté » :** 7585–8441, 12 sections, validé 8473 ;
+  perpétuité de Zio, abandon de Steve, affectation de Yoon ; 12 DONG / 10 DING.
+- **15 « Le prix d’une promesse » :** dernière version 17975–19553, 21 sections,
+  base validée 16521 puis retouches demandées par l’auteur. Départ vie 11,
+  Hasol 34 / Ténébria 38 ; libération négociée de Zio contre maintien du titre
+  impérial. Donjons en duo admis (DEC-246), retrait des portails de Ténébria,
+  rapprochements sans mariage conclu. Rumeurs, pression nobiliaire et retour
+  forcé pour épouser Raven Morte, duc du même âge, veuf, fils de six ans ;
+  rencontre du père et de l’enfant. 12 DONG / 11 DING.
+- **16 « Les douze vies oubliées » :** dernière version 24561–26209,
+  18 sections, fin validée 23696/23720 puis ajouts auteur Samia/Zio.
+  Samia unique survivante du portail orange, arc brisé, dague paternelle,
+  traumatisme et alcool ; pas de reprise du combat au II. Zio rétabli choisit
+  l’enseignement exclusivement ; corriger le caractère définitif du 15.
+  Prophétie, pacte et hostilité Shun/Astrea expliqués sans histoire complète
+  des clans ni classe réelle d’Iseria révélée. Hasol retrouve ses souvenirs
+  après le vingt millième livre lu par Ténébria ; ultime retour 12 DONG /
+  12 DING, destruction notifiée au réveil à seize ans. Ténébria vingt ans
+  reçoit Mémoire parfaite sans origine expliquée et sans Vision antérieure.
+  Battement avant les deux promesses ; souvenir d’Armin raccordé à Valdren.
+- **III futur :** Ténébria sauvera l’épouse de Raven Morte (auteur 17844).
+  Cause du décès et méthode non fixées. Changement d’arme de Samia futur,
+  aucune reprise effective au II.
+
+## Arbitrage prioritaire — donjons, DEC-246
+
+**CANON, précision directe locale :** minimum de trois membres dans le **cadre
+académique** seulement ; Hasol et Ténébria sont expérimentées et peuvent effectuer
+des donjons en duo, **50 points**. Plafonds de cinq membres et cinquante points,
+conditions de Croissance inchangés. Aucun seuil chiffré d’expérience inventé.
+Les anciennes réserves d’accès du duo sont levées sur ce champ uniquement ;
+cette correction n’importe pas les chapitres 14–16 et n’ajoute aucun gain.
+
 ## Suite prioritaire — chapitre 13 validé, DEC-240–245
 
 **Import local et recette achevés : 143 tests réussis sur sources stables.** Dernière version
@@ -30,8 +77,9 @@ du 14, commit/push ou publication. État contrôlé : 13 chapitres / 207 section
   et les états « aucun texte du 13 » décrivent la préparation précédente.
 
 Croissance exige même groupe, pas même raid seulement. Deux Astrales font
-50 points et deux membres ; ajouter Ray dépasserait 50, minimum donjon trois
-maintenu : modalités ouvertes, aucun groupe permanent ou gain déduit.
+50 points et deux membres ; ajouter Ray dépasserait 50. Le minimum de trois
+est académique (DEC-246) : le duo expérimenté est admis, sans groupe permanent
+ou gain déduit.
 
 ## Référence active — réception du 30 novembre 2026, chapitres 8–12
 
@@ -534,7 +582,7 @@ Les numéros de chapitre, titres, ordre et répartition des vies ci-dessous sont
 1. **Résolu — DEC-145 :** les drames des vies 7 et 10 sont désormais fixés ; aucun des quatre anciens emplacements dramatiques ne reste ouvert.
 2. Appliquer **Griffon d'Argent** (nom résolu par DEC-239) ; encadrer les révélations maternelles sans réviser rétroactivement le I.
 3. Préciser les compétences du Stratège runique rare de Ray, les détails de Samia et la version initiale de Présage ; définir les compétences de Yoon légendaire.
-4. Fixer les formations réelles, les âges et les ellipses ; décider ou non la nouvelle doctrine d’Académie et l’encadrement vétéran. Préserver le minimum de trois membres tant que non arbitré.
+4. Fixer les formations réelles, les âges et les ellipses ; décider ou non la nouvelle doctrine d’Académie et l’encadrement vétéran. Appliquer DEC-246 : minimum de trois membres dans le cadre académique, pas pour le duo expérimenté des sœurs ; ne pas inventer de seuil d’expérience.
 5. Préciser le partage familial de Croissance, ses compteurs/report entre vies et la coopération future des deux sœurs au III, incompatible en duo avec l’accès actuel aux donjons. **DEC-170 : douze Runes astrales uniques de clôture, même effet, douze usages chacune**, unicité conservée ; définir leurs **prérequis d’obtention différents lors du plan III**. Ressources et autres paramètres restent ouverts au cas par cas, sans acquisition ni victoire déduite.
 6. **Résolu — DEC-129 :** titre *Le Vertige des vies oubliées* et source `livre_2_le_vertige_des_vies_oubliees.md`. Ne pas confondre validation du titre et GO de rédaction.
 7. Préparer avant chaque chapitre une fiche vérifiée : connaissances vécues, chronologie, niveaux/XP, cercles et compteurs séparés, équipement identifié, blessures, ressources, compétences disponibles, proches autonomes. Les inconnues chiffrées ne se résolvent pas par interpolation.
