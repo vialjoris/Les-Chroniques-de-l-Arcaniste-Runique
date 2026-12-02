@@ -4,6 +4,14 @@
 
 **Auteur : Joris VIAL.**
 
+## Lire les livres
+
+Le [sommaire de la trilogie](roman.md) donne accès aux manuscrits :
+
+1. [Livre I — L’Ascension d’une légende oubliée](livre_1_l_ascension_d_une_legende_oubliee.md)
+2. [Livre II — Le Vertige des vies oubliées](livre_2_le_vertige_des_vies_oubliees.md)
+3. Livre III — À venir.
+
 Projet de roman de fantasy LitRPG en **trilogie**. Les livres I et II sont prévus en seize chapitres chacun. Les dernières décisions de l’auteur et les états par vie figurent dans les références actives du livre II ; les anciens plans restent des traces historiques lorsqu’un arbitrage les remplace. Le nombre de chapitres du livre III reste à définir.
 
 ## Documents de référence
@@ -62,7 +70,7 @@ Les chapitres du II utilisent la même charte, avec leurs transcriptions HTML da
 
 Pour lire hors de GitHub ou préparer une impression, ouvrir [`lecture.html`](lecture.html) dans un navigateur, en conservant [`style.css`](style.css) à côté : la feuille n’est pas copiée dans le lecteur. Télécharger ces fichiers avant ouverture ; le lien vers le HTML dans le dépôt ne constitue pas un site de lecture. `livre_1_l_ascension_d_une_legende_oubliee.md` reste la source unique du livre I ; le lecteur est un dérivé à régénérer, jamais à modifier manuellement.
 
-Chaque livre possède son propre manuscrit Markdown nommé selon son titre validé, et non un manuscrit commun à la trilogie. Le titre du II est validé et sa source est `livre_2_le_vertige_des_vies_oubliees.md`. Ne pas créer de fichier de remplacement `roman.md` ni déduire de cette organisation ou de DEC-130 une autorisation de chapitre II. Les générateurs actuels ciblent le livre I.
+Chaque livre possède son propre manuscrit Markdown nommé selon son titre validé, et non un manuscrit commun à la trilogie. Le titre du II est validé et sa source est `livre_2_le_vertige_des_vies_oubliees.md`. `roman.md` sert uniquement de sommaire entre les livres, sans remplacer ni dupliquer leurs manuscrits. Cette organisation n’autorise aucune rédaction nouvelle. Les générateurs actuels ciblent le livre I.
 
 Depuis la racine, avec Python 3 et `venv` disponibles :
 

@@ -1,5 +1,15 @@
 # Les Chroniques de l’Arcaniste Runique — Guide des agents
 
+**Navigation et fusion — demande du 2 décembre 2026 :** l’auteur demande la
+fusion de `livre2` dans la branche principale existante `main` et le maintien
+de `roman.md` comme sommaire entre les livres. Ce fichier de navigation est
+autorisé, sans contenu narratif dupliqué ; les manuscrits par livre restent
+les sources uniques et les générateurs conservent leurs cibles actuelles.
+Les anciennes interdictions de recréer `roman.md` concernent un manuscrit
+commun ou concurrent, pas ce sommaire. La demande autorise la fusion et son
+complément de navigation locaux, pas un push ni une nouvelle validation
+éditoriale. La branche `livre2` est conservée.
+
 **Validation locale des propositions du II — 1er décembre 2026 :** l’auteur
 confirme « j'ai lu je valide toutes les propositions ». Les **37 propositions
 A01–A11, B01–B07, C01–C09 et D01–D10** du dossier
