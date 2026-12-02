@@ -15,8 +15,9 @@ livraison initiale du dossier, antérieure à cet accord. Elles ne décrivent
 plus l’état actuel des 37 entrées. Les preuves et les 170 tests mentionnés
 dans cet historique portent uniquement sur les sources alors inchangées,
 pas sur le manuscrit après application. La clôture d’application figure en fin
-de document ; l’application exacte est revue indépendamment, la recette des
-tests reste à terminer.
+de document ; l’application exacte est revue indépendamment et la recette
+finale est achevée : **181 tests réussis**. Les détails et le complément local
+postérieur au commit de l’auteur sont consignés en fin de document.
 
 Le livre I demeure hors périmètre : **M01–M31 et F01–F37 ne sont pas validés**
 par cet accord sur le II. Aucun commit, push ni publication.
@@ -1757,7 +1758,7 @@ Ce document traite les remarques de la lecture critique sans prétendre être
 une certification orthotypographique exhaustive. Aucune réécriture de la trame,
 nouvelle scène du III, publication ou mise en production n’est incluse.
 
-## Clôture de l’application locale — Tests finaux en attente
+## Clôture de l’application locale et des tests
 
 Les 37 entrées validées ont produit exactement **38 substitutions de prose**
 par patchs contextuels dans `livre_2_le_vertige_des_vies_oubliees.md`.
@@ -1809,7 +1810,7 @@ visé et reste inchangée ; aucun remplacement global n’a été effectué.
 ne constituent ni une recette globale ni une certification littéraire nouvelle.
 La preuve fermée, les tests et les contrôles des dérivés sont laissés à
 l’agent test-writer, sans remplacement des fixtures historiques.
-Aucun commit, push, déploiement ou publication effectué.
+Aucun commit, push, déploiement ou publication exécuté par les agents.
 
 ### Revue indépendante de l’application
 
@@ -1854,7 +1855,67 @@ ne correspond plus à la finale importée historiquement au chapitre 15.
 Ce constat n’est pas un écart d’application ; il interdit de réutiliser le bilan
 « 170 tests réussis » de l’étape de propositions comme recette postapplication.
 
-L’agent test-writer prépare une preuve inverse fermée des 38 substitutions,
+Le test-writer a préparé une preuve inverse fermée des 38 substitutions,
 placée avant les seules projections historiques, sans remplacer de fixture ni
-projeter les assertions métier hors de la source courante. Résultat final à
-consigner après sa livraison et réexécution par l’orchestrateur.
+projeter les assertions métier hors de la source courante. Après interruption
+de ce sous-agent, l’orchestrateur a repris la vérification du code présent et
+la recette finale, sans retoucher les manuscrits.
+
+**Réception finale : 181 tests réussis en 32,016 s**, avec :
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -q
+```
+
+Trace :
+`/tmp/opencode/application-propositions-livre2-2026-12-01/tests-cloture-finale.log`.
+Les erreurs intermédiaires de fidélité historique signalées plus haut sont
+levées ; aucun test n’a été désactivé et aucune fixture historique renouvelée.
+
+### Relevé technique livré
+
+- `tests/fixtures/revision_livre2_20261201.json` : 38 éditions exactes, 37
+  identifiants, provenance du dossier approuvé et positions Unicode ;
+- `tests/revision_livre_ii_support.py` : validation stricte du schéma, des
+  identifiants et des empreintes indépendantes ; réutilisation du moteur
+  d’éditions existant, sans nouvelle dépendance ;
+- `tests/test_revision_livre_ii.py` : **11 tests supplémentaires**, couvrant
+  aller-retour, paires du journal humain, B05 au seul 7 XVI, les deux B06,
+  suppressions/duplications/altérations/déplacements réels, hors-périmètre,
+  fins de ligne, schéma/ordre/chevauchement/bornes, corruption coordonnée et
+  intégrité du livre I, des fenêtres, titres, ancres, carillons et promesses ;
+- `tests/README.md` : protocole et empreintes de cette nouvelle étape ;
+- adaptations ciblées des comparaisons historiques et des assertions de prose
+  courante ; la classe commune de Samia reste contrôlée dans sa formulation
+  validée. Les vérifications de fin de chapitre isolent l’ancre du chapitre
+  suivant, sans supprimer les assertions de clôture.
+
+SHA-256 de la nouvelle fixture :
+`1c39eb1995e8568f5703156f57e8cc1b69a2d9f8c430b84b6a57004e920b7207`.
+Contrôle supplémentaire de l’orchestrateur : l’inverse restitue exactement le
+membre du tar avant application, et le rejeu reconstruit chaque octet du
+manuscrit final. Les **neuf fixtures antérieures** ont été comparées directement
+au snapshot : toutes identiques. Les tests permanents ne dépendent pas du tar.
+
+Les manuscrits restent aux empreintes finales ci-dessus : I `14cc1840…5f2ea8`,
+II `565db734…39d7e`. Les contrôles sans écriture des générateurs ont été relancés
+avec succès : I **153/306**, II **203/406**, lecteur du I à jour. Aucun dérivé,
+calcul, règle, secret, donnée runique ou nouvelle scène n’a été ajouté par la
+clôture technique. Les contrôles de sécurité des documents et SVG font partie
+de la suite réussie ; aucune ressource distante ou contenu actif nouveau.
+
+### Reprise mobile et publication par l’auteur
+
+L’auteur annonce qu’il effectue lui-même le commit et le push pour reprendre
+sur son téléphone et demande de poursuivre séparément le relevé technique.
+Cette consigne n’autorise aucune nouvelle retouche de prose ni action Git des
+agents : aucun ajout à l’index, commit, push, changement de branche ou reset.
+La suite du travail est limitée à la preuve fermée, aux tests et à leur compte
+rendu. Ce complément peut rester local après la publication de l’auteur ; sa
+présence dans le dépôt distant ne sera pas supposée à partir du seul état local.
+
+Le commit local observé après cette annonce est `9073645` (« add chapitre
+14;15;16 »). Il n’a été ni créé ni modifié par les agents ; l’annonce de push
+vient de l’auteur. La clôture ne constitue pas un nouveau push : les changements
+techniques restants sont laissés dans l’arbre de travail pour une publication
+ultérieure décidée par lui. Les deux manuscrits restent figés pour sa relecture.

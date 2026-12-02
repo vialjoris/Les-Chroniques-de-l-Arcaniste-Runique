@@ -1,5 +1,61 @@
 # Tests de la refonte de lecture
 
+## Révision éditoriale du livre II — 37 propositions validées
+
+`fixtures/revision_livre2_20261201.json` conserve les **38 substitutions** des
+37 propositions A01–A11, B01–B07, C01–C09 et D01–D10 validées par l'auteur.
+Le périmètre est fermé : B06 comporte deux extraits ; B05 ne touche que le
+7 XVI, pas sa reprise identique au 8 I.
+
+- SHA-256 avant :
+  `b2bd15581116d37ae12d0d658f5422d7a17e8e0ca639c8d1e363953d3e10e01d`.
+- SHA-256 après :
+  `565db7341027917b28012c1cccd25576042b5fcfc91339a9efe0ce5a01f39d7e`.
+- SHA-256 du document approuvé avant mise à jour des statuts :
+  `83362c6f4697ad26d9af2bee1181b12a95a740f0300a2fffc2cdeae5418f6191`.
+- SHA-256 de la nouvelle fixture :
+  `1c39eb1995e8568f5703156f57e8cc1b69a2d9f8c430b84b6a57004e920b7207`.
+
+La provenance vient de
+`/tmp/opencode/application-propositions-livre2-2026-12-01/avant.tar` ; ce tar
+n'est pas nécessaire aux tests permanents. Les neuf fixtures antérieures,
+y compris celle de la révision du I, restent inchangées.
+
+`revision_livre_ii_support.py` réutilise le moteur strict d'éditions Unicode,
+verrouille les empreintes complètes et vérifie les identifiants/provenances.
+Son inverse intervient avant les seules comparaisons historiques d'import,
+notamment dans `import_fin_livre_ii_support.py`. Les contrats de données métier
+continuent de contrôler la source courante ; aucune lecture globale de fichier
+ni `Document` n'est remplacé par une source historique.
+
+`test_revision_livre_ii.py` contrôle l'aller-retour exact, les paires du journal
+humain, B05/B06, chaque substitution altérée/supprimée/dupliquée/déplacée, les
+changements hors journal et de fin de ligne, le schéma/ordre/chevauchement/bornes,
+la corruption coordonnée source-journal et l'absence de fixture. Les 203 fenêtres,
+`picture` et `details`, les titres, ancres, carillons et la clôture restent
+indépendamment comparés. Les mutations doivent réellement changer la source.
+
+Commande de recette complète :
+
+```sh
+PYTHONDONTWRITEBYTECODE=1 python3 -m unittest discover -s tests -q
+```
+
+Le résultat de clôture est consigné dans
+`docs/revision_editoriale_livre_2_2026_12_01.md` ; la preuve technique n'autorise
+aucune nouvelle retouche de prose ou publication. L'auteur gère lui-même ses
+commits ; les agents ne modifient pas l'index Git.
+
+**Recette finale après application : 181 tests réussis en 32,016 s**, suite
+complète exécutée par l'orchestrateur. Les 11 nouveaux tests du relevé s'ajoutent
+aux 170 existants, sans désactivation. Trace :
+`/tmp/opencode/application-propositions-livre2-2026-12-01/tests-cloture-finale.log`.
+Inverse et rejeu également comparés directement à la sauvegarde ; neuf fixtures
+antérieures vérifiées intactes. Les générateurs signalent I **153/306**, II
+**203/406** et lecteur du I à jour. Aucun manuscrit ni index Git modifié pendant
+cette clôture technique ; les modifications locales postérieures au commit
+`9073645` restent à publier par l'auteur s'il le décide.
+
 ## Complément E07 validé — contrôle borné du 1er décembre 2026
 
 `E07_COMPLEMENT` dans `revision_livre_i_support.py` décrit une seule édition,

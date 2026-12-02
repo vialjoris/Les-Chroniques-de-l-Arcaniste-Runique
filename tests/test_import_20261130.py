@@ -226,7 +226,7 @@ class Import30NovembreTests(unittest.TestCase):
         self.assertIsNotNone(section)
         corrected = "".join(self.lines[42703:42750])
         self.assertEqual(normalized(section[1]), normalized(corrected))
-        self.assertTrue(self.parts[12].rstrip().endswith("— Bonne nuit, petite sœur…"))
+        self.assertTrue(self.parts[12].split('\n---\n\n<span id="chapitre-13">', 1)[0].rstrip().endswith("— Bonne nuit, petite sœur…"))
 
     def test_retours_6_a_9_puis_dixieme_vie_sans_retour(self):
         for number, dings in ((8, 6), (9, 7), (10, 8), (11, 9), (12, 0)):

@@ -258,7 +258,7 @@ class ImportLivreIITests(unittest.TestCase):
         book_i = before_bubble_presentation(ROMANS[0].read_text(encoding="utf-8"))
         system = (ROOT / "lore/systeme.md").read_text(encoding="utf-8")
         text_ii = compact(Document(self.parts[2]).root.text())
-        self.assertIn("Samia Claire. Classe : Marcheuse du voile. Rang : Commun.", text_ii)
+        self.assertRegex(text_ii, r"Samia Claire\. Classe : Marcheuse du voile\. Plusieurs spectateurs se penchèrent en avant\. — Rang : Commun\.")
         self.assertIn("Marcheuse du voile commune, qui représente cinq points", text_ii)
         self.assertIn("Samia Claire : Éclaireuse, commune — 5 points", compact(Document(book_i).root.text()))
         self.assertIn("Zéphyr Claire", self.source)
@@ -336,7 +336,7 @@ class ImportLivreIITests(unittest.TestCase):
         self.assertNotRegex(alpha, r"\b(?:PV|dégâts|niveau)\s*[:=]?\s*\d")
         self.assertEqual(len(re.findall(r"\bDONG\b", self.parts[3])), 12)
         self.assertEqual(len(re.findall(r"\bDING\b", self.parts[3])), 2)
-        self.assertTrue(self.parts[3].rstrip().endswith(
+        self.assertTrue(self.parts[3].split('\n---\n\n<span id="chapitre-4">', 1)[0].rstrip().endswith(
             "*Fin du chapitre 3 — Celle qui n'était pas dans les bois.*"))
 
     def test_fenetres_decouvertes_par_chapitre_et_deux_svg_par_identifiant(self):

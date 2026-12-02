@@ -5,8 +5,11 @@ confirme « j'ai lu je valide toutes les propositions ». Les **37 propositions
 A01–A11, B01–B07, C01–C09 et D01–D10** du dossier
 `docs/revision_editoriale_livre_2_2026_12_01.md` sont validées ; leur application
 locale exacte est autorisée, sans nouvelle reformulation ni résolution des
-points restés à arbitrer. **Application exacte réalisée et revue indépendamment** ;
-la recette finale des tests reste en cours, non encore attestée.
+points restés à arbitrer. **Application exacte réalisée et revue indépendamment ;
+recette finale : 181 tests réussis**, relevé fermé de 38 substitutions et
+fixtures historiques préservées. Les 203 fenêtres / 406 SVG du II sont à jour.
+Le commit `9073645` de l’auteur est conservé ; le complément technique ultérieur
+reste local, sans ajout à l’index ni commit/push par les agents.
 Le livre I, ses retouches M/F encore à relire, les archives et les fenêtres
 restent hors périmètre. Aucun commit/push ou publication.
 
